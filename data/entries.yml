@@ -47078,6 +47078,7 @@ entries:
   - scriptwriting
   summary: An open-source scriptwriting and narrative co-creation system by Google DeepMind that utilizes hierarchical prompt chaining to generate character descriptions, story arcs, locations, and dialogue.
   summary_ja: Google DeepMindが開発したオープンソースの脚本・物語共創システム。階層的なプロンプトチェーンを用いて、キャラクター設定、ストーリー展開、場所記述、対話を一貫して生成する。
+  thumbnail: https://opengraph.githubassets.com/1/google-deepmind/dramatron
   date_added: '2026-11-28'
   source: agent
   arxiv_id: '2209.14958'
@@ -48320,6 +48321,33 @@ entries:
   date_added: '2026-07-12'
   source: agent
   arxiv_id: '2510.04862'
+- id: vipcgrl-human-aligned-procedural-level-generation-reinforcem-29e097
+  title: 'VIPCGRL: Human-Aligned Procedural Level Generation Reinforcement Learning'
+  area: text-design
+  task: pcg
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2508.09860
+    github: https://github.com/bic4907/VIPCGRL
+  authors:
+  - In-Chang Baek
+  - Seoyoung Lee
+  - Sung-Hyun Kim
+  - Geumhwan Hwang
+  - Kyung-Joong Kim
+  year: 2025
+  tags:
+  - level-generation
+  - multimodal
+  - pcgrl
+  - reinforcement-learning
+  summary: A vision- and text-instructed reinforcement learning framework for procedural level generation that aligns multi-modal representations across natural language prompts, tile levels, and visual sketches.
+  summary_ja: 自然言語プロンプト、タイルレベル、視覚的スケッチのマルチモーダル表現を統合・アライメントし、人間の意図に沿ったゲームレベルを強化学習で自動生成するフレームワーク。
+  thumbnail: https://opengraph.githubassets.com/1/bic4907/vipcgrl
+  date_added: '2026-11-29'
+  source: agent
+  arxiv_id: '2508.09860'
+  repo: bic4907/vipcgrl
 - id: word2minecraft-a0c63b
   title: Word2Minecraft
   area: text-design
@@ -50109,6 +50137,41 @@ entries:
   source: agent
   arxiv_id: '2401.03407'
   repo: zhengpeng7/birefnet
+- id: efficient-track-anything-efficienttam-35f187
+  title: Efficient Track Anything (EfficientTAM)
+  area: video
+  task: rotoscoping
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2411.18933
+    github: https://github.com/yformer/EfficientTAM
+  authors:
+  - Yunyang Xiong
+  - Chong Zhou
+  - Xiaoyu Xiang
+  - Lemeng Wu
+  - Chenchen Zhu
+  - Zechun Liu
+  - Saksham Suri
+  - Bala Varadarajan
+  - Ramya Akula
+  - Forrest Iandola
+  - Raghuraman Krishnamoorthi
+  - Bilge Soran
+  - Vikas Chandra
+  year: 2024
+  tags:
+  - rotoscoping
+  - sam
+  - tracking
+  - video-object-segmentation
+  summary: EfficientTAM combines lightweight Vision Transformers with an efficient memory cross-attention module, delivering low-latency video object tracking and segmentation across video sequences.
+  summary_ja: EfficientTAMは、軽量Vision Transformerと効率的なメモリクロスアテンションモジュールを組み合わせ、低遅延での動画オブジェクト追跡およびセグメンテーションを実現します。
+  thumbnail: https://opengraph.githubassets.com/1/yformer/efficienttam
+  date_added: '2026-11-29'
+  source: agent
+  arxiv_id: '2411.18933'
+  repo: yformer/efficienttam
 - id: grounded-sam-2-ground-and-track-anything-in-videos-7bb5cd
   title: 'Grounded SAM 2: Ground and Track Anything in Videos'
   area: video
@@ -51828,6 +51891,33 @@ entries:
   source: agent
   arxiv_id: '2406.08850'
   repo: wangjiangshan0725/cove
+- id: dive-taming-dino-for-subject-driven-video-editing-1b3d76
+  title: 'DIVE: Taming DINO for Subject-Driven Video Editing'
+  area: video
+  task: video-editing
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2412.03347
+    paper: https://arxiv.org/pdf/2412.03347
+  authors:
+  - Yi Huang
+  - Wei Xiong
+  - He Zhang
+  - Chaoqi Chen
+  - Jianzhuang Liu
+  - Mingfu Yan
+  - Shifeng Chen
+  year: 2024
+  tags:
+  - diffusion
+  - dino
+  - subject-driven
+  - video-editing
+  summary: A subject-driven video editing framework leveraging DINO features to preserve temporal consistency and subject identity during text- or image-guided video modification.
+  summary_ja: DINOの特徴表現を利用して、テキストや参照画像に基づいた動画編集時に時間的一貫性と対象のアイデンティティを保持するフレームワーク。
+  date_added: '2026-11-29'
+  source: agent
+  arxiv_id: '2412.03347'
 - id: effived-efficient-video-editing-via-text-instruction-diffusi-fc5657
   title: 'EffiVED: Efficient Video Editing via Text-instruction Diffusion Models'
   area: video
@@ -52291,6 +52381,34 @@ entries:
   source: agent
   arxiv_id: '2310.01107'
   repo: ground-a-video/ground-a-video
+- id: instructvideo-instructing-video-diffusion-models-with-human-1aab2b
+  title: 'InstructVideo: Instructing Video Diffusion Models with Human Feedback'
+  area: video
+  task: video-editing
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2312.12490
+    paper: https://arxiv.org/pdf/2312.12490
+  authors:
+  - Hangjie Yuan
+  - Shiwei Zhang
+  - Xiang Wang
+  - Yujie Wei
+  - Tao Feng
+  - Yining Pan
+  - Yingya Zhang
+  - Ziwei Liu
+  year: 2023
+  tags:
+  - diffusion
+  - human-feedback
+  - reward-finetuning
+  - video-editing
+  summary: A framework that applies reward fine-tuning with human feedback to text-to-video diffusion models, improving visual quality and prompt alignment in video generation and editing.
+  summary_ja: 報酬ファインチューニングと人間フィードバックを活用し、テキスト条件付け動画拡散モデルの生成品質とプロンプト適合性を向上させるフレームワーク。
+  date_added: '2026-11-29'
+  source: agent
+  arxiv_id: '2312.12490'
 - id: magicedit-04ad06
   title: MagicEdit
   area: video
@@ -54175,6 +54293,34 @@ entries:
   source: agent
   arxiv_id: '2305.13840'
   repo: weifeng-chen/control-a-video
+- id: diffsynth-latent-in-iteration-deflickering-for-realistic-vid-6c8d86
+  title: 'DiffSynth: Latent In-Iteration Deflickering for Realistic Video Synthesis'
+  area: video
+  task: video-style-transfer
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2308.03463
+    github: https://github.com/modelscope/DiffSynth-Studio
+  authors:
+  - Zhongjie Duan
+  - Lizhou You
+  - Chengyu Wang
+  - Cen Chen
+  - Ziheng Wu
+  - Weining Qian
+  - Jun Huang
+  year: 2023
+  tags:
+  - deflickering
+  - diffusion
+  - video-style-transfer
+  - video-synthesis
+  summary: DiffSynth introduces a latent in-iteration deflickering method for video synthesis and video-to-video style transfer, applying latent spatial-temporal attention and cross-frame smoothing to maintain temporal consistency without heavy retraining.
+  summary_ja: DiffSynthは、ビデオ合成およびスタイル変換向けに潜在インイテレーション・デフリッカリング手法を導入し、大規模な再学習なしでフレーム間の時系列一貫性を維持するフレームワークです。
+  date_added: '2026-11-29'
+  source: agent
+  arxiv_id: '2308.03463'
+  repo: modelscope/diffsynth-studio
 - id: fastblend-a-powerful-model-free-toolkit-making-video-styliza-24b6fb
   title: 'FastBlend: a Powerful Model-Free Toolkit Making Video Stylization Easier'
   area: video
