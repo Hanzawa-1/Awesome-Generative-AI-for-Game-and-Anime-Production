@@ -336,6 +336,24 @@ entries:
   summary_ja: バーチャルシネマトグラフィ、モーションキャプチャ編集、および複雑なキャラクターリグへのリアルタイムモーションリターゲットに使用される、業界標準の3Dキャラクターアニメーションソフトウェア。
   date_added: '2026-06-22'
   source: agent
+- id: cascadeur-retargeting-4af08f
+  title: Cascadeur Retargeting
+  area: animation
+  task: motion-retargeting
+  kind: proprietary
+  links:
+    website: https://cascadeur.com/
+  year: 2024
+  tags:
+  - 3d-character
+  - cascadeur
+  - keyframe-animation
+  - motion-retargeting
+  summary: AI-assisted 3D keyframe animation software with built-in retargeting that allows animators to copy and paste animations across humanoid and quadruped characters with differing skeletal structures while maintaining physical constraints.
+  summary_ja: 人型および四足歩行キャラクター間で異なる骨格構造や比率を持つモデル同士のモーションを物理制約を維持したまま簡単にコピー＆ペースト・移植できるAIアシスト付き3Dアニメーション制作ソフト。
+  thumbnail: https://cascadeur.com/storage/seo/images/seo_pic.png
+  date_added: '2026-11-30'
+  source: agent
 - id: plask-fcd31c
   title: Plask
   area: animation
@@ -353,6 +371,24 @@ entries:
   summary_ja: ビデオから3Dモーションを抽出し、カスタムキャラクターにリターゲットできる、ブラウザベースのAI搭載モーションキャプチャおよびアニメーションプラットフォーム。
   thumbnail: https://yxlzrcfyuirvdkwunvxu.supabase.co/storage/v1/object/public/content/OpenGraph/sub.png
   date_added: '2026-06-22'
+  source: agent
+- id: plask-motion-1fc4b6
+  title: Plask Motion
+  area: animation
+  task: motion-retargeting
+  kind: proprietary
+  links:
+    website: https://plask.ai/
+  year: 2024
+  tags:
+  - ai-mocap
+  - browser-tool
+  - motion-retargeting
+  - plask
+  summary: Web-based AI motion capture and animation platform that automatically extracts 3D motion from standard video and retargets it onto custom character models, VRM, and FBX rigs with Blender and Unreal Engine integrations.
+  summary_ja: 動画から3Dモーションを自動抽出し、カスタム3Dキャラクター、VRM、FBXリグへ直接モーションをリターゲティング・適用できるブラウザベースのAIモーションキャプチャ＆アニメーションプラットフォーム。
+  thumbnail: https://plask.ai/api/og?tenant=plask&path=&locale=en
+  date_added: '2026-11-30'
   source: agent
 - id: unreal-engine-ik-retargeter-8501d8
   title: Unreal Engine IK Retargeter

@@ -3615,6 +3615,30 @@ entries:
   date_added: '2026-10-19'
   source: agent
   repo: mwni/blender-animation-retargeting
+- id: contact-aware-retargeting-of-skinned-motion-7bc081
+  title: Contact-Aware Retargeting of Skinned Motion
+  area: animation
+  task: motion-retargeting
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2109.07431
+  authors:
+  - Ruben Villegas
+  - Duygu Ceylan
+  - Aaron Hertzmann
+  - Jimei Yang
+  - Jun Saito
+  year: 2021
+  tags:
+  - character-animation
+  - contact-aware
+  - iccv
+  - motion-retargeting
+  summary: An optimization-based motion retargeting approach (ICCV 2021) that explicitly preserves self-contacts and foot-ground contacts while preventing mesh interpenetration when transferring motion across characters with varying skeletal proportions.
+  summary_ja: 骨格プロポーションが異なる3Dキャラクターへの動作移植において、メッシュの自己干渉を防ぎつつ、手足の接触や接地状態を正確に維持する最適化ベースのモーションリターゲティング手法（ICCV 2021）。
+  date_added: '2026-11-30'
+  source: agent
+  arxiv_id: '2109.07431'
 - id: rokoko-studio-live-for-blender-cd12b7
   title: Rokoko Studio Live for Blender
   area: animation
@@ -6264,6 +6288,35 @@ entries:
   source: agent
   arxiv_id: '2304.03274'
   repo: jiawei-ren/diffmimic
+- id: discovering-fatigued-movements-for-virtual-character-animati-85b99a
+  title: Discovering Fatigued Movements for Virtual Character Animation
+  area: animation
+  task: procedural-animation
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2310.08583
+    paper: https://arxiv.org/abs/2310.08583
+  authors:
+  - Noshaba Cheema
+  - Rui Xu
+  - Nam Hee Kim
+  - Perttu Hämäläinen
+  - Vladislav Golyanik
+  - Marc Habermann
+  - Christian Theobalt
+  - Philipp Slusallek
+  year: 2023
+  tags:
+  - character-control
+  - fatigue-modeling
+  - physics-simulation
+  - reinforcement-learning
+  summary: This framework incorporates biomechanical fatigue modeling into physics-based reinforcement learning character controllers to synthesize natural, progressively fatigued movements dynamically without requiring specialized mocap datasets.
+  summary_ja: 本フレームワークは、バイオメカニクス的な疲労モデリングを物理ベースの強化学習キャラクターコントローラに組み込むことで、専用のモーションキャプチャデータを必要とせず、動的に進行する疲労動作を自然に合成する。
+  thumbnail: https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png
+  date_added: '2026-11-30'
+  source: agent
+  arxiv_id: '2310.08583'
 - id: interphys-synthesizing-physical-character-scene-interactions-ec17db
   title: 'InterPhys: Synthesizing Physical Character-Scene Interactions'
   area: animation
@@ -6341,6 +6394,27 @@ entries:
   source: agent
   arxiv_id: '2310.10198'
   repo: heyuanyao-pku/moconvq
+- id: openik-4c2631
+  title: OpenIK
+  area: animation
+  task: procedural-animation
+  kind: oss
+  links:
+    github: https://github.com/WouterApts/openik-unity
+  authors:
+  - Wouter Apts
+  year: 2023
+  tags:
+  - ik-solver
+  - inverse-kinematics
+  - procedural-animation
+  - unity
+  summary: OpenIK is an open-source Inverse Kinematics package for Unity featuring multiple solvers, joint limits, and procedural animation samples for interactive character posing and motion.
+  summary_ja: OpenIKは、インタラクティブなキャラクターのポージングや動作のために、複数のソルバー、関節制限、プロシージャルアニメーションサンプルを提供するUnity向けのオープンソース逆運動学（IK）パッケージである。
+  thumbnail: https://opengraph.githubassets.com/1/wouterapts/openik-unity
+  date_added: '2026-11-30'
+  source: agent
+  repo: wouterapts/openik-unity
 - id: padl-2ee30d
   title: PADL
   area: animation
@@ -7042,6 +7116,34 @@ entries:
   source: agent
   arxiv_id: '2502.02358'
   repo: diouo/motionlab
+- id: omnimotion-x-64fd0b
+  title: OmniMotion-X
+  area: animation
+  task: text-to-motion
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2510.19789
+    paper: https://arxiv.org/pdf/2510.19789
+  authors:
+  - Guowei Xu
+  - Yuxuan Bian
+  - Ailing Zeng
+  - Zhuo Chen
+  - Mingyi Shi
+  - Shaoli Huang
+  - Wen Li
+  - Lixin Duan
+  year: 2025
+  tags:
+  - motion-generation
+  - multimodal
+  - text-to-motion
+  - whole-body
+  summary: A multimodal autoregressive diffusion transformer for whole-body human motion generation, unifying text-to-motion, music-to-dance, and spatial-temporal motion control.
+  summary_ja: テキストからのモーション生成、音楽からのダンス生成、時空間的なモーション制御などを統合した、全身ヒューマンモーション生成のためのマルチモーダル自己回帰拡散 Transformer。
+  date_added: '2026-11-30'
+  source: agent
+  arxiv_id: '2510.19789'
 - id: personabooth-b5ec8a
   title: PersonaBooth
   area: animation
@@ -7148,6 +7250,29 @@ entries:
   source: agent
   arxiv_id: '2507.09122'
   repo: snap-research/snapmogen
+- id: tencent-hy-motion-1-0-d74150
+  title: Tencent HY-Motion 1.0
+  area: animation
+  task: text-to-motion
+  kind: oss
+  links:
+    github: https://github.com/Tencent-Hunyuan/HY-Motion-1.0
+    hf: https://huggingface.co/tencent/HY-Motion-1.0
+    website: https://hunyuan.tencent.com/motion
+  authors:
+  - Tencent Hunyuan Team
+  year: 2025
+  tags:
+  - 3d-animation
+  - dit
+  - motion-generation
+  - text-to-motion
+  summary: Tencent's open-source billion-parameter text-to-3D human motion generation model based on Diffusion Transformers (DiT) and Flow Matching, outputting downloadable skeleton-based 3D animations ready for game engines.
+  summary_ja: Diffusion Transformer (DiT) と Flow Matching をベースにした Tencent のオープンソース 10億パラメータ級テキスト to 3D モーション生成モデル。テキストプロンプトからゲームエンジンですぐに利用可能な 3D スケルトンアニメーションを生成する。
+  thumbnail: https://cdn-thumbnails.huggingface.co/social-thumbnails/models/tencent/HY-Motion-1.0.png
+  date_added: '2026-11-30'
+  source: agent
+  repo: tencent-hunyuan/hy-motion-1.0
 - id: tstmotion-training-free-scene-aware-text-to-motion-generatio-f8afa7
   title: 'TSTMotion: Training-free Scene-aware Text-to-motion Generation'
   area: animation
@@ -7659,6 +7784,35 @@ entries:
   source: agent
   arxiv_id: '2411.17335'
   repo: zeyuling/versatilemotion
+- id: humantomato-4e6483
+  title: HumanTOMATO
+  area: animation
+  task: text-to-motion
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2310.12978
+    github: https://github.com/IDEA-Research/HumanTOMATO
+    paper: https://arxiv.org/pdf/2310.12978
+  authors:
+  - Shunlin Lu
+  - Ling-Hao Chen
+  - Ailing Zeng
+  - Jing Lin
+  - Ruimao Zhang
+  - Lei Zhang
+  - Heung-Yeung Shum
+  year: 2023
+  tags:
+  - gestures
+  - motion-generation
+  - text-to-motion
+  - whole-body
+  summary: A text-driven whole-body motion generation framework that simultaneously synthesizes text-aligned body motions, hand gestures, and facial expressions.
+  summary_ja: テキスト記述に同期した身体動作だけでなく、手のジェスチャーや顔の表情までを同時に一括生成するテキスト駆動型全身モーション生成モデル。
+  date_added: '2026-11-30'
+  source: agent
+  arxiv_id: '2310.12978'
+  repo: idea-research/humantomato
 - id: intergen-diffusion-based-multi-human-motion-generation-under-ceaded
   title: 'InterGen: Diffusion-based Multi-human Motion Generation under Complex Interactions'
   area: animation
@@ -7767,6 +7921,33 @@ entries:
   source: agent
   arxiv_id: '2306.10900'
   repo: qiqiapink/motiongpt
+- id: omnicontrol-73c0a4
+  title: OmniControl
+  area: animation
+  task: text-to-motion
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2310.08580
+    github: https://github.com/neu-vi/omnicontrol
+    paper: https://arxiv.org/pdf/2310.08580
+  authors:
+  - Yiming Xie
+  - Varun Jampani
+  - Lei Zhong
+  - Deqing Sun
+  - Huaizu Jiang
+  year: 2023
+  tags:
+  - controlnet
+  - motion-generation
+  - spatial-control
+  - text-to-motion
+  summary: A diffusion-based text-to-motion framework that supports fine-grained, flexible spatial conditioning across any joint at any time step during human motion synthesis.
+  summary_ja: 人間モーション合成において、任意の関節および任意の時間ステップに対して柔軟な空間的制約を与えることができる、拡散モデルベースのテキスト to モーション制御手法。
+  date_added: '2026-11-30'
+  source: agent
+  arxiv_id: '2310.08580'
+  repo: neu-vi/omnicontrol
 - id: t2m-gpt-e5ddc9
   title: T2M-GPT
   area: animation
@@ -7986,6 +8167,32 @@ entries:
   source: agent
   arxiv_id: '2603.17355'
   repo: tsukasane/video-onlinehmr
+- id: opencap-monocular-ab1e80
+  title: OpenCap Monocular
+  area: animation
+  task: video-mocap
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2603.24733
+    github: https://github.com/utahmobl/opencap-monocular
+    paper: https://arxiv.org/pdf/2603.24733
+  authors:
+  - Selim Gilon
+  - Emily Y. Miller
+  - Scott D. Uhlrich
+  year: 2026
+  tags:
+  - kinematics
+  - monocular
+  - motion-capture
+  - pose-estimation
+  summary: OpenCap Monocular is an open-source algorithm that estimates 3D human skeletal kinematics and dynamics from a single smartphone video without requiring physical markers or specialized hardware.
+  summary_ja: OpenCap Monocularは、物理マーカーや専用ハードウェアを必要とせず、単一のスマートフォン動画から3D人間の骨格運動学および力学を推定するオープンソースアルゴリズムです。
+  thumbnail: https://opengraph.githubassets.com/1/utahmobl/opencap-monocular
+  date_added: '2026-11-30'
+  source: agent
+  arxiv_id: '2603.24733'
+  repo: utahmobl/opencap-monocular
 - id: sam-3d-body-c3b97c
   title: SAM 3D Body
   area: animation
@@ -8401,6 +8608,36 @@ entries:
   source: agent
   arxiv_id: '2403.17346'
   repo: yufu-wang/tram
+- id: whac-world-grounded-humans-and-cameras-300a9c
+  title: 'WHAC: World-grounded Humans and Cameras'
+  area: animation
+  task: video-mocap
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2403.12959
+    github: https://github.com/MotrixLab/WHAC
+    paper: https://arxiv.org/pdf/2403.12959
+  authors:
+  - Wanqi Yin
+  - Zhongang Cai
+  - Ruisi Wang
+  - Fanzhou Wang
+  - Chen Wei
+  - Haiyi Mei
+  - Weiye Xiao
+  - Zhitao Yang
+  year: 2024
+  tags:
+  - camera-pose
+  - mocap
+  - smpl-x
+  - world-grounded
+  summary: WHAC is a framework for recovering expressive 3D human meshes (SMPL-X) and camera trajectories in a world coordinate system from monocular video with accurate scale estimation.
+  summary_ja: WHACは、単一カメラ動画から正確なスケール推定を用いて世界座標系における表現力豊かな3Dヒューマンメッシュ（SMPL-X）とカメラ軌道を復元するフレームワークです。
+  date_added: '2026-11-30'
+  source: agent
+  arxiv_id: '2403.12959'
+  repo: motrixlab/whac
 - id: wilor-end-to-end-3d-hand-localization-and-reconstruction-in-0da6ba
   title: 'WiLoR: End-to-end 3D Hand Localization and Reconstruction in-the-wild'
   area: animation
@@ -54317,6 +54554,7 @@ entries:
   - video-synthesis
   summary: DiffSynth introduces a latent in-iteration deflickering method for video synthesis and video-to-video style transfer, applying latent spatial-temporal attention and cross-frame smoothing to maintain temporal consistency without heavy retraining.
   summary_ja: DiffSynthは、ビデオ合成およびスタイル変換向けに潜在インイテレーション・デフリッカリング手法を導入し、大規模な再学習なしでフレーム間の時系列一貫性を維持するフレームワークです。
+  thumbnail: https://opengraph.githubassets.com/1/modelscope/diffsynth-studio
   date_added: '2026-11-29'
   source: agent
   arxiv_id: '2308.03463'
