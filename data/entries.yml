@@ -11570,6 +11570,32 @@ entries:
   source: agent
   arxiv_id: '2603.19857'
   repo: leyrio/foleydirector
+- id: foleyforge-free-form-controllable-rectified-flow-editing-of-f9f3d0
+  title: 'FoleyForge: Free-form, Controllable, Rectified-flow Editing of Sound Effects'
+  area: audio
+  task: sfx-foley
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2611.08695
+  authors:
+  - Giovana Morais
+  - Hugo Flores García
+  - Prem Seetharaman
+  - Johannes Imort
+  - Justin Salamon
+  - Magdalena Fuentes
+  - Oriol Nieto
+  year: 2026
+  tags:
+  - audio-editing
+  - foley
+  - rectified-flow
+  - sfx
+  summary: A generative rectified-flow model designed for instruction-based sound effect editing and Foley audio modification while preserving original acoustic identity.
+  summary_ja: 元の音響的アイデンティティを保持したまま、テキスト指示に基づく効果音編集やフォーリー音声加工を行う生成整流フローモデル。
+  date_added: '2026-12-01'
+  source: agent
+  arxiv_id: '2611.08695'
 - id: game-sound-effect-completion-with-event-level-transformation-690d60
   title: Game Sound-Effect Completion with Event-Level Transformation Hints
   area: audio
@@ -14122,6 +14148,27 @@ entries:
   source: agent
   arxiv_id: '2407.04051'
   repo: qwenaudio/cosyvoice
+- id: gpt-sovits-5e3e00
+  title: GPT-SoVITS
+  area: audio
+  task: voice-cloning
+  kind: oss
+  links:
+    github: https://github.com/bilibili/GPT-SoVITS
+  authors:
+  - bilibili
+  year: 2024
+  tags:
+  - few-shot
+  - gpt-tts
+  - vits
+  - voice-cloning
+  summary: A zero-shot and few-shot voice cloning framework combining GPT-based semantic token modeling with VITS acoustic synthesis to clone target voices using as little as 5 seconds of reference audio.
+  summary_ja: GPTベースのセマンティックトークンモデリングとVITSによる音響合成を組み合わせたゼロショット・フューショット音声クローニング枠組みであり、わずか5秒の参照音声から高品質な話者声を再構築する。
+  thumbnail: https://opengraph.githubassets.com/1/bilibili/gpt-sovits
+  date_added: '2026-12-01'
+  source: agent
+  repo: bilibili/gpt-sovits
 - id: maskgct-6e8729
   title: MaskGCT
   area: audio
@@ -16472,6 +16519,33 @@ entries:
   date_added: '2026-11-10'
   source: agent
   arxiv_id: '2311.17917'
+- id: avatarverse-high-quality-stable-3d-avatar-creation-from-text-88708c
+  title: 'AvatarVerse: High-quality & Stable 3D Avatar Creation from Text and Pose'
+  area: characters
+  task: avatar-generation
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2308.03610
+  authors:
+  - Huichao Zhang
+  - Bowen Chen
+  - Hao Yang
+  - Liao Qu
+  - Xu Wang
+  - Li Chen
+  - Chao Long
+  - Feida Zhu
+  year: 2023
+  tags:
+  - 3d-avatar
+  - character-generation
+  - densepose
+  - text-to-3d
+  summary: A generative framework that creates high-quality, expressive 3D avatars from textual descriptions and pose guidance using DensePose-conditioned diffusion priors and mesh optimization.
+  summary_ja: DensePoseで条件付けした拡散モデル事前分布とメッシュ最適化を活用し、テキスト説明とポーズ指定から高精度な3Dアバターを生成するフレームワーク。
+  date_added: '2026-12-01'
+  source: agent
+  arxiv_id: '2308.03610'
 - id: dreamavatar-text-and-shape-guided-3d-human-avatar-generation-a43a15
   title: 'DreamAvatar: Text-and-Shape Guided 3D Human Avatar Generation via Diffusion Models'
   area: characters
@@ -16603,6 +16677,32 @@ entries:
   source: seed
   arxiv_id: '2205.08535'
   repo: hongfz16/avatarclip
+- id: instantavatar-learning-avatars-from-monocular-video-in-60-se-8f34ca
+  title: 'InstantAvatar: Learning Avatars from Monocular Video in 60 Seconds'
+  area: characters
+  task: avatar-generation
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2212.10550
+    github: https://github.com/tijiang13/InstantAvatar
+  authors:
+  - Tianjian Jiang
+  - Xu Chen
+  - Jie Song
+  - Otmar Hilliges
+  year: 2022
+  tags:
+  - 3d-avatar
+  - monocular-video
+  - neural-fields
+  - real-time
+  summary: A fast neural rendering framework that reconstructs animatable 3D human avatars from a short monocular video clip in under 60 seconds.
+  summary_ja: 短い単眼ビデオクリップから60秒以内にアニメーション可能な3Dヒューマンアバターを再構成する高速ニューラルレンダリングフレームワーク。
+  thumbnail: https://opengraph.githubassets.com/1/tijiang13/instantavatar
+  date_added: '2026-12-01'
+  source: agent
+  arxiv_id: '2212.10550'
+  repo: tijiang13/instantavatar
 - id: dreamcharacter-1-from-3d-generative-foundation-models-to-pro-25b934
   title: 'DreamCharacter-1: From 3D Generative Foundation Models to Product-Ready Character Generation'
   area: characters
