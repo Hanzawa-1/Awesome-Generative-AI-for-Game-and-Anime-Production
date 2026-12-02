@@ -1126,6 +1126,7 @@ entries:
   - unreal-engine
   summary: Unreal Engine 5's high-performance audio engine and node-based DSP graph system, allowing game sound designers to create sample-accurate real-time procedural audio and dynamic sound sources.
   summary_ja: Unreal Engine 5に組み込まれた高精度オーディオシステム。ノードベースのDSPグラフにより、サンプル精度でリアルタイムなプロシージャル音響と動的サウンドソースの制作が可能。
+  thumbnail: https://dev.epicgames.com/community/api/documentation/image/meta_tag?path=en-us/unreal-engine/metasounds-the-next-generation-sound-sources-in-unreal-engine&application_version=5.8
   date_added: '2026-10-20'
   source: agent
 - id: elevenlabs-sound-effects-e4afb4
@@ -1608,6 +1609,7 @@ entries:
   - unreal-engine
   summary: MetaHuman is Epic Games' framework and creation tool for generating fully rigged, photorealistic digital human avatars within Unreal Engine. It enables real-time editing of facial features, body types, clothing, and grooms, natively outputting game-ready 3D character rigs.
   summary_ja: MetaHumanは、Unreal Engine内で完全リグ済みのリアルなデジタルヒューマンアバターを作成・編集できるEpic Gamesのフレームワークです。顔のパーツや体型、衣装をリアルタイムでカスタマイズし、ゲーム制作に適した3Dキャラクターリグを出力できます。
+  thumbnail: https://dev.epicgames.com/community/api/documentation/image/meta_tag?path=en-us/metahuman/metahuman-documentation&application_version=5.8
   date_added: '2026-10-13'
   source: agent
 - id: avaturn-d2c667
@@ -2146,6 +2148,24 @@ entries:
   summary_ja: 自然言語の指示で3Dオブジェクトの作成、マテリアル設定、ライティング調整、編集をブラウザ上で共同作業できるAIエージェント搭載3Dデザインツール。
   thumbnail: https://spline.design/_next/static/immutable/media/spline_image_banner.2at491x3fx670.png
   date_added: '2026-11-11'
+  source: agent
+- id: postshot-448b6c
+  title: Postshot
+  area: gen-3d
+  task: 3d-editing
+  kind: proprietary
+  links:
+    website: https://www.jawset.com/
+  year: 2023
+  tags:
+  - 3d-editing
+  - 3dgs
+  - desktop-app
+  - nerf
+  summary: A commercial Windows desktop application by Jawset for photorealistic 3D reconstruction and interactive scene selection and editing using 3D Gaussian Splatting and NeRF.
+  summary_ja: 3D Gaussian SplattingとNeRFを用いて、高品質な3D再構成およびインタラクティブなシーン編集・選択を行えるJawsetのWindows向け商用デスクトップアプリ。
+  thumbnail: https://static.jawset.com/website/psht/postshot-icon-180.png
+  date_added: '2026-12-02'
   source: agent
 - id: spline-ai-89a525
   title: Spline AI
@@ -5532,6 +5552,7 @@ entries:
   - unreal-engine
   summary: Epic Games' node-based visual scripting toolset for Unreal Engine 5 that enables technical artists to procedurally generate large-scale environments, biomes, foliage, and level layouts with real-time in-editor and runtime execution.
   summary_ja: Unreal Engine 5に搭載されたノードベースのビジュアルスクリプティングツールセットで、テクニカルアーティストが大規模な環境、バイオーム、植生、レベルレイアウトをリアルタイム編集および実行時に手続き型で自動生成できるようにします。
+  thumbnail: https://dev.epicgames.com/community/api/documentation/image/meta_tag?path=en-us/unreal-engine/procedural-content-generation-framework-in-unreal-engine&application_version=5.9
   date_added: '2026-11-01'
   source: agent
 - id: sidefx-houdini-for-game-development-a932b3

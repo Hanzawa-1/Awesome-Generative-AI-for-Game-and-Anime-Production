@@ -7944,6 +7944,7 @@ entries:
   - text-to-motion
   summary: A diffusion-based text-to-motion framework that supports fine-grained, flexible spatial conditioning across any joint at any time step during human motion synthesis.
   summary_ja: 人間モーション合成において、任意の関節および任意の時間ステップに対して柔軟な空間的制約を与えることができる、拡散モデルベースのテキスト to モーション制御手法。
+  thumbnail: https://opengraph.githubassets.com/1/neu-vi/omnicontrol
   date_added: '2026-11-30'
   source: agent
   arxiv_id: '2310.08580'
@@ -8634,6 +8635,7 @@ entries:
   - world-grounded
   summary: WHAC is a framework for recovering expressive 3D human meshes (SMPL-X) and camera trajectories in a world coordinate system from monocular video with accurate scale estimation.
   summary_ja: WHACは、単一カメラ動画から正確なスケール推定を用いて世界座標系における表現力豊かな3Dヒューマンメッシュ（SMPL-X）とカメラ軌道を復元するフレームワークです。
+  thumbnail: https://opengraph.githubassets.com/1/motrixlab/whac
   date_added: '2026-11-30'
   source: agent
   arxiv_id: '2403.12959'
@@ -18402,6 +18404,31 @@ entries:
   source: agent
   arxiv_id: '2508.19754'
   repo: tyrionwuyue/fastavatar
+- id: flexavatar-59d069
+  title: FlexAvatar
+  area: characters
+  task: face-head-3d
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2512.15599
+    github: https://github.com/tobias-kirschstein/flexavatar
+  authors:
+  - Tobias Kirschstein
+  - Simon Giebenhain
+  - Matthias Nießner
+  year: 2025
+  tags:
+  - 3d-head
+  - avatar
+  - monocular
+  - single-image-to-3d
+  summary: FlexAvatar addresses partial supervision and view-motion entanglement in monocular videos to construct complete, animatable 3D head avatars from single images.
+  summary_ja: FlexAvatarは、単眼動画における視点と運動の絡み合いや部分的な教師データの問題を解消し、単一画像から完全でアニメーション可能な3Dヘッドアバターを構築します。
+  thumbnail: https://opengraph.githubassets.com/1/tobias-kirschstein/flexavatar
+  date_added: '2026-12-02'
+  source: agent
+  arxiv_id: '2512.15599'
+  repo: tobias-kirschstein/flexavatar
 - id: gaussianavatar-editor-a3d1cb
   title: GaussianAvatar-Editor
   area: characters
@@ -18648,6 +18675,35 @@ entries:
   source: agent
   arxiv_id: '2412.17812'
   repo: weijielyu/facelift
+- id: fate-c3cee6
+  title: FATE
+  area: characters
+  task: face-head-3d
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2411.15604
+    github: https://github.com/zjwfufu/FateAvatar
+  authors:
+  - Jiawei Zhang
+  - Zijian Wu
+  - Zhiyang Liang
+  - Yicheng Gong
+  - Dongfang Hu
+  - Yao Yao
+  - Xun Cao
+  - Hao Zhu
+  year: 2024
+  tags:
+  - 3d-head
+  - flame
+  - gaussian-splatting
+  - video-to-3d
+  summary: FATE reconstructs animatable and texture-editable 3D full-head avatars from monocular video by leveraging a hybrid FLAME mesh and 3D Gaussian Splatting representation.
+  summary_ja: FATEは、単眼ビデオからFLAMEメッシュと3D Gaussian Splattingのハイブリッド表現を用いて、アニメーションおよびテクスチャ編集が可能な3Dフルヘッドアバターを構築します。
+  date_added: '2026-12-02'
+  source: agent
+  arxiv_id: '2411.15604'
+  repo: zjwfufu/fateavatar
 - id: gagavatar-generalizable-and-animatable-gaussian-head-avatar-964e07
   title: 'GAGAvatar: Generalizable and Animatable Gaussian Head Avatar'
   area: characters
@@ -21071,6 +21127,30 @@ entries:
   source: seed
   arxiv_id: '2403.08733'
   repo: activevisionlab/gaussctrl
+- id: gaussian-frosting-editable-complex-radiance-fields-with-real-934aa3
+  title: 'Gaussian Frosting: Editable Complex Radiance Fields with Real-Time Rendering'
+  area: gen-3d
+  task: 3d-editing
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2403.14554
+    github: https://github.com/Anttwo/Frosting
+  authors:
+  - Antoine Guédon
+  - Vincent Lepetit
+  year: 2024
+  tags:
+  - 3d-editing
+  - 3dgs
+  - gaussian-splatting
+  - mesh
+  summary: A mesh-based representation that extracts a base mesh from 3D Gaussians and builds an adaptive Gaussian layer around it, enabling real-time rendering and flexible 3D geometric editing.
+  summary_ja: 3D Gaussianからベースメッシュを抽出し、その周囲に適応的なGaussian層を構築することで、リアルタイムレンダリングと柔軟な3D幾何編集を可能にする手法。
+  thumbnail: https://opengraph.githubassets.com/1/anttwo/frosting
+  date_added: '2026-12-02'
+  source: agent
+  arxiv_id: '2403.14554'
+  repo: anttwo/frosting
 - id: gsedit-ee7989
   title: GSEdit
   area: gen-3d
@@ -21839,6 +21919,30 @@ entries:
   source: agent
   arxiv_id: '2602.16317'
   repo: zhemdi/cadevolve
+- id: cadfit-precise-mesh-to-cad-program-generation-with-hybrid-op-7e011c
+  title: 'CADFit: Precise Mesh-to-CAD Program Generation with Hybrid Optimization'
+  area: gen-3d
+  task: cad
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2605.01171
+    github: https://github.com/ghadinehme/CADFit
+  authors:
+  - Ghadi Nehme
+  - Eamon Whalen
+  - Faez Ahmed
+  year: 2026
+  tags:
+  - cad
+  - mesh-to-cad
+  - parametric
+  - reconstruction
+  summary: CADFit is a hybrid optimization framework that recovers precise, editable CAD construction programs (sketch-and-extrude sequences) from target 3D meshes or point clouds.
+  summary_ja: CADFitは、対象の3Dメッシュやポイントクラウドから、精密で編集可能なCAD構成プログラム（スケッチ＆押し出しシーケンス）を復元するハイブリッド最適化フレームワークです。
+  date_added: '2026-12-02'
+  source: agent
+  arxiv_id: '2605.01171'
+  repo: ghadinehme/cadfit
 - id: cadsmith-bf46d4
   title: CADSmith
   area: gen-3d
