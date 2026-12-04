@@ -7809,6 +7809,7 @@ entries:
   - whole-body
   summary: A text-driven whole-body motion generation framework that simultaneously synthesizes text-aligned body motions, hand gestures, and facial expressions.
   summary_ja: テキスト記述に同期した身体動作だけでなく、手のジェスチャーや顔の表情までを同時に一括生成するテキスト駆動型全身モーション生成モデル。
+  thumbnail: https://opengraph.githubassets.com/1/idea-research/humantomato
   date_added: '2026-11-30'
   source: agent
   arxiv_id: '2310.12978'
@@ -21939,6 +21940,7 @@ entries:
   - reconstruction
   summary: CADFit is a hybrid optimization framework that recovers precise, editable CAD construction programs (sketch-and-extrude sequences) from target 3D meshes or point clouds.
   summary_ja: CADFitは、対象の3Dメッシュやポイントクラウドから、精密で編集可能なCAD構成プログラム（スケッチ＆押し出しシーケンス）を復元するハイブリッド最適化フレームワークです。
+  thumbnail: https://opengraph.githubassets.com/1/ghadinehme/cadfit
   date_added: '2026-12-02'
   source: agent
   arxiv_id: '2605.01171'
@@ -40241,6 +40243,35 @@ entries:
   source: agent
   arxiv_id: '2503.10614'
   repo: 000linlin/consislora
+- id: duolora-6d0183
+  title: DuoLoRA
+  area: image-2d
+  task: style-transfer-lora
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2504.13206
+    github: https://github.com/aniket004/DuoLoRA
+  authors:
+  - Aniket Roy
+  - Shubhankar Borse
+  - Shreya Kadambi
+  - Debasmit Das
+  - Shweta Mahajan
+  - Risheek Garrepalli
+  - Hyojin Park
+  - Ankita Nayak
+  year: 2025
+  tags:
+  - disentanglement
+  - lora
+  - personalization
+  - style-transfer
+  summary: A content-style personalization framework that disentangles content and style ranks within LoRA adapters, enabling seamless merging of subject and style for text-to-image diffusion models.
+  summary_ja: LoRAアダプター内のコンテンツ領域とスタイル領域をランク解離させることで、テキスト画像生成モデルにおいて被写体とスタイルの合成を両立するカスタマイズフレームワーク。
+  date_added: '2026-12-04'
+  source: agent
+  arxiv_id: '2504.13206'
+  repo: aniket004/duolora
 - id: k-lora-unlocking-training-free-fusion-of-any-subject-and-sty-e87f7d
   title: 'K-LoRA: Unlocking Training-Free Fusion of Any Subject and Style LoRAs'
   area: image-2d
@@ -40445,6 +40476,25 @@ entries:
   source: agent
   arxiv_id: '2508.18966'
   repo: bytedance/uso
+- id: ai-toolkit-87346a
+  title: AI-Toolkit
+  area: image-2d
+  task: style-transfer-lora
+  kind: oss
+  links:
+    github: https://github.com/ostris/ai-toolkit
+  year: 2024
+  tags:
+  - fine-tuning
+  - flux
+  - lora
+  - training
+  summary: A widely used open-source training toolkit for fine-tuning diffusion models (such as FLUX.1 and SDXL) with Low-Rank Adaptation (LoRA) for custom artistic styles, characters, and concepts.
+  summary_ja: FLUX.1やSDXLなどの拡散モデルに対して、独自のスタイルやキャラクター、コンセプトを反映するLoRAを学習・微調整するためのオープンソースツールキット。
+  thumbnail: https://opengraph.githubassets.com/1/ostris/ai-toolkit
+  date_added: '2026-12-04'
+  source: agent
+  repo: ostris/ai-toolkit
 - id: csgo-e3f98c
   title: CSGO
   area: image-2d
