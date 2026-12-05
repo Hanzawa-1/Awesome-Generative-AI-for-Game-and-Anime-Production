@@ -18701,6 +18701,7 @@ entries:
   - video-to-3d
   summary: FATE reconstructs animatable and texture-editable 3D full-head avatars from monocular video by leveraging a hybrid FLAME mesh and 3D Gaussian Splatting representation.
   summary_ja: FATEは、単眼ビデオからFLAMEメッシュと3D Gaussian Splattingのハイブリッド表現を用いて、アニメーションおよびテクスチャ編集が可能な3Dフルヘッドアバターを構築します。
+  thumbnail: https://opengraph.githubassets.com/1/zjwfufu/fateavatar
   date_added: '2026-12-02'
   source: agent
   arxiv_id: '2411.15604'
@@ -40268,6 +40269,7 @@ entries:
   - style-transfer
   summary: A content-style personalization framework that disentangles content and style ranks within LoRA adapters, enabling seamless merging of subject and style for text-to-image diffusion models.
   summary_ja: LoRAアダプター内のコンテンツ領域とスタイル領域をランク解離させることで、テキスト画像生成モデルにおいて被写体とスタイルの合成を両立するカスタマイズフレームワーク。
+  thumbnail: https://opengraph.githubassets.com/1/aniket004/duolora
   date_added: '2026-12-04'
   source: agent
   arxiv_id: '2504.13206'
@@ -45517,6 +45519,29 @@ entries:
   date_added: '2026-11-14'
   source: agent
   repo: tohman233/yn-translation-workshop
+- id: mavl-787616
+  title: MAVL
+  area: text-design
+  task: localization
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2505.18614
+  authors:
+  - Woohyun Cho
+  - Youngmin Kim
+  - Sunghyun Lee
+  - Youngjae Yu
+  year: 2025
+  tags:
+  - anime-localization
+  - lyrics-translation
+  - multimodal
+  - song-translation
+  summary: A multimodal benchmark and dataset for translating singable lyrics in animated media, integrating text, audio, and visual cues to align rhythm, syllabic structure, and poetic style.
+  summary_ja: アニメ作品の歌唱歌詞翻訳を対象としたマルチモーダルベンチマーク。テキスト・音声・映像情報を統合し、リズムや音節構造に合わせたローカライズを実現。
+  date_added: '2026-12-05'
+  source: agent
+  arxiv_id: '2505.18614'
 - id: tower-647076
   title: Tower+
   area: text-design
@@ -46541,6 +46566,24 @@ entries:
   date_added: '2026-10-03'
   source: agent
   repo: subtitleedit/subtitleedit
+- id: linguagacha-05b8e0
+  title: LinguaGacha
+  area: text-design
+  task: localization
+  kind: oss
+  links:
+    github: https://github.com/neavo/LinguaGacha
+  tags:
+  - ai-agent
+  - game-translation
+  - llm
+  - localization
+  summary: An open-source AI translation harness for games, visual novels, manga, and audio/video media that preserves context and glossaries across multi-file translation pipelines.
+  summary_ja: ゲーム、ビジュアルノベル、マンガ、音声・動画の翻訳に対応したオープンソースのAI翻訳ハーネス。コンテキスト保持や用語集管理を備え多言語展開を支援。
+  thumbnail: https://opengraph.githubassets.com/1/neavo/linguagacha
+  date_added: '2026-12-05'
+  source: agent
+  repo: neavo/linguagacha
 - id: translumo-6884e3
   title: Translumo
   area: text-design
@@ -46827,6 +46870,31 @@ entries:
   date_added: '2026-07-18'
   source: agent
   repo: ilearn-lab/novelclaw
+- id: plotter-graph-based-reasoning-for-complex-narrative-generati-8524e4
+  title: 'PLOTTER: Graph-Based Reasoning for Complex Narrative Generation'
+  area: text-design
+  task: narrative-quest
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2604.21253
+    paper: https://arxiv.org/pdf/2604.21253
+  authors:
+  - Hanwen Gu
+  - Chao Guo
+  - Junle Wang
+  - Wenda Xie
+  - Yisheng Lv
+  year: 2026
+  tags:
+  - llm
+  - narrative-generation
+  - narrative-planning
+  - storytelling
+  summary: PLOTTER is a narrative generation framework that performs story planning on structural graph representations rather than direct sequential text, maintaining global narrative coherence, logical consistency, and dynamic character development.
+  summary_ja: PLOTTERは、直接的なテキスト生成ではなく構造的グラフ表現上で物語のプランニングを行うフレームワークであり、グローバルな物語の整合性、論理的一貫性、および動的なキャラクター展開を維持しながら複雑な物語を生成します。
+  date_added: '2026-12-05'
+  source: agent
+  arxiv_id: '2604.21253'
 - id: storycomposerai-supporting-human-ai-story-co-creation-throug-dff70b
   title: 'StoryComposerAI: Supporting Human-AI Story Co-Creation Through Decomposition and Linking'
   area: text-design
@@ -48038,6 +48106,32 @@ entries:
   date_added: '2026-06-13'
   source: agent
   arxiv_id: '2404.02039'
+- id: ditto-self-alignment-for-role-play-9e08af
+  title: 'Ditto: Self-Alignment for Role-Play'
+  area: text-design
+  task: npc-dialogue
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2401.12474
+    github: https://github.com/OFA-Sys/Ditto
+  authors:
+  - '"Keming Lu'
+  - '"Bowen Yu'
+  - '"Chang Zhou'
+  - '"Jingren Zhou'
+  year: 2024
+  tags:
+  - llm
+  - npc
+  - roleplay
+  - self-alignment
+  summary: A self-alignment method that leverages character knowledge in open-domain LLMs to synthesize persona-grounded conversation data, training models to execute consistent character role-play and NPC dialogue.
+  summary_ja: オープンドメインLLM内のキャラクター知識を活用してペルソナに基づく会話データを自動生成し、一貫したキャラクターロールプレイやNPC対話を実現するセルフアライメント手法。
+  thumbnail: https://opengraph.githubassets.com/1/ofa-sys/ditto
+  date_added: '2026-12-05'
+  source: agent
+  arxiv_id: '2401.12474'
+  repo: ofa-sys/ditto
 - id: gigax-e03f86
   title: Gigax
   area: text-design
