@@ -49885,6 +49885,35 @@ entries:
   date_added: '2026-07-19'
   source: agent
   repo: wan-video/wan2.1
+- id: cameractrl-e8e251
+  title: CameraCtrl
+  area: video
+  task: image-to-video
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2404.02101
+    github: https://github.com/hehao13/CameraCtrl
+  authors:
+  - Hao He
+  - Yinghao Xu
+  - Yuwei Guo
+  - Gordon Wetzstein
+  - Bo Dai
+  - Hongsheng Li
+  - Ceyuan Yang
+  year: 2024
+  tags:
+  - camera-control
+  - camera-trajectory
+  - image-to-video
+  - video-diffusion
+  summary: CameraCtrl enables precise 3D camera trajectory control for text-to-video and image-to-video diffusion models through a plug-and-play camera pose control module.
+  summary_ja: CameraCtrlは、プラグアンドプレイ型のカメラポーズ制御モジュールを通じて、Text-to-VideoおよびImage-to-Video拡散モデルにおける正確な3Dカメラ軌道制御を可能にします。
+  thumbnail: https://opengraph.githubassets.com/1/hehao13/cameractrl
+  date_added: '2026-12-06'
+  source: agent
+  arxiv_id: '2404.02101'
+  repo: hehao13/cameractrl
 - id: cogvideox-a54e37
   title: CogVideoX
   area: video
@@ -51689,6 +51718,31 @@ entries:
   source: seed
   arxiv_id: '2307.04725'
   repo: guoyww/animatediff
+- id: ar-edit-494f4d
+  title: AR-Edit
+  area: video
+  task: video-editing
+  kind: oss
+  links:
+    arxiv: http://arxiv.org/abs/2611.09795
+    github: https://github.com/marghovo/AR-Edit
+  authors:
+  - Hovhannes Margaryan
+  - Quentin Bammey
+  - Christian Sandor
+  - Vicky Kalogeiton
+  year: 2026
+  tags:
+  - autoregressive
+  - training-free
+  - video-editing
+  summary: AR-Edit is a training-free, inversion-free video editing framework for autoregressive video diffusion models, enabling real-time streaming video editing by leveraging asymmetric self-attention dynamics.
+  summary_ja: AR-Editは、自己回帰型動画拡散モデル向けの学習不要かつ反転処理不要な動画編集フレームワークであり、非対称セルフアテンション動態を活用してリアルタイムなストリーミング動画編集を実現します。
+  thumbnail: https://opengraph.githubassets.com/1/marghovo/ar-edit
+  date_added: '2026-12-06'
+  source: agent
+  arxiv_id: '2611.09795'
+  repo: marghovo/ar-edit
 - id: editctrl-disentangled-local-and-global-control-for-real-time-148456
   title: 'EditCtrl: Disentangled Local and Global Control for Real-Time Generative Video Editing'
   area: video
@@ -55099,6 +55153,35 @@ entries:
   source: agent
   arxiv_id: '2209.11224'
   repo: williamyang1991/vtoonify
+- id: interactive-video-stylization-using-few-shot-patch-based-tra-ffa6ef
+  title: Interactive Video Stylization Using Few-Shot Patch-Based Training
+  area: video
+  task: video-style-transfer
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2004.14489
+    github: https://github.com/OndrejTexler/Few-Shot-Patch-Based-Training
+  authors:
+  - Ondřej Texler
+  - David Futschik
+  - Michal Kučera
+  - Ondřej Jamriška
+  - Šárka Sochorová
+  - Menglei Chai
+  - Sergey Tulyakov
+  - Daniel Sýkora
+  year: 2020
+  tags:
+  - keyframe
+  - patch-based
+  - siggraph
+  - video-stylization
+  summary: A keyframe-driven video stylization approach (SIGGRAPH 2020) that learns semantic style propagation from a small set of user-painted keyframes using a neural patch-based network.
+  summary_ja: 少数の手描きキーフレームからニューラルパッチベースネットワークにより意図通りのセマンティクスを学習し、動画全体へスタイルを拡大伝播するキーフレーム型動画スタイル変換手法。
+  date_added: '2026-12-06'
+  source: agent
+  arxiv_id: '2004.14489'
+  repo: ondrejtexler/few-shot-patch-based-training
 - id: ebsynth-84dc79
   title: EbSynth
   area: video

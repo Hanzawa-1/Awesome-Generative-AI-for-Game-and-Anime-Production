@@ -6188,6 +6188,24 @@ entries:
   summary_ja: Adobe Firefly Video Modelは、Premiere Proの生成ビデオ編集機能を駆動し、動画クリップの自然な延長や欠落フレームの補完、ローカルな生成編集を実現します。
   date_added: '2026-11-15'
   source: agent
+- id: adobe-premiere-pro-generative-video-tools-821299
+  title: Adobe Premiere Pro (Generative Video Tools)
+  area: video
+  task: video-editing
+  kind: proprietary
+  links:
+    website: https://www.adobe.com/products/premiere.html
+  authors:
+  - Adobe Inc.
+  year: 2024
+  tags:
+  - adobe-firefly
+  - nle
+  - video-editing
+  summary: Adobe Premiere Pro integrates generative AI tools including Generative Extend, generative object removal, and scene insertion powered by Adobe Firefly, enabling seamless video timeline editing and extending clips.
+  summary_ja: Adobe Premiere Proは、Generative Extendやオブジェクト削除、シーン挿入などのAdobe Firefly駆動の生成AI機能を統合し、動画タイムライン編集の効率化とクリップ拡張を実現します。
+  date_added: '2026-12-06'
+  source: agent
 - id: capcut-505618
   title: CapCut
   area: video
@@ -6319,6 +6337,25 @@ entries:
   summary_ja: Runwayは、AIを活用した動画インペイント、オブジェクト削除、モーションコントロール、テキスト駆動のVideo-to-Video編集を提供するクラウド型生成動画編集スイートです。
   thumbnail: https://d3phaj0sisr2ct.cloudfront.net/site/assets/homepage-og-card-v3.webp
   date_added: '2026-11-15'
+  source: agent
+- id: runway-video-editor-inpainting-b9ae97
+  title: Runway Video Editor & Inpainting
+  area: video
+  task: video-editing
+  kind: proprietary
+  links:
+    website: https://runwayml.com/
+  authors:
+  - Runway AI, Inc.
+  year: 2024
+  tags:
+  - generative-video
+  - inpainting
+  - video-editing
+  summary: Runway is a Web-based AI generative video production suite offering text- and image-guided video editing, object removal, video-to-video style transformation, and inpainting tools for studio post-production.
+  summary_ja: Runwayは、テキストや画像による動画編集、オブジェクト削除、動画間スタイル変換、インペインティングツールを提供するWebベースの生成AI動画制作スイートです。
+  thumbnail: https://d3phaj0sisr2ct.cloudfront.net/site/assets/homepage-og-card-v3.webp
+  date_added: '2026-12-06'
   source: agent
 - id: runway-ai-magic-tools-d4fb7e
   title: Runway AI Magic Tools
