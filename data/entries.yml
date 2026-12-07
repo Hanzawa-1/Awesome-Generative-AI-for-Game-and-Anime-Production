@@ -1613,6 +1613,33 @@ entries:
   date_added: '2026-10-05'
   source: agent
   arxiv_id: '2606.27718'
+- id: repix-vfi-re-rendering-observed-pixels-for-video-frame-inter-78d863
+  title: 'RePix-VFI: Re-rendering Observed Pixels for Video Frame Interpolation with Generative Priors from One-Step Diffusion'
+  area: animation
+  task: inbetweening
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2611.33016
+    github: https://github.com/KAIST-VICLab/RePix-VFI
+    project: https://kaist-viclab.github.io/RePix-VFI_site/
+    paper: https://arxiv.org/pdf/2611.33016
+  authors:
+  - Dayeon Kim
+  - Jeonghyeok Do
+  - Munchurl Kim
+  year: 2026
+  tags:
+  - diffusion
+  - re-rendering
+  - vfi
+  - video-frame-interpolation
+  summary: RePix-VFI is a multi-frame video interpolation framework that couples draft-conditioned one-step video diffusion with optical-flow guided re-rendering of original keyframe pixels to maintain visual details across large temporal gaps.
+  summary_ja: RePix-VFIは、1ステップ動画拡散モデルによる下書き生成と、オプティカルフローによる元キーフレーム画素の再描画（Re-rendering）を組み合わせ、大きな時間間隔でも高品質かつ詳細を保持したフレーム補間を実現する手法です。
+  thumbnail: https://kaist-viclab.github.io/RePix-VFI_site/static/images/og.jpg
+  date_added: '2026-12-07'
+  source: agent
+  arxiv_id: '2611.33016'
+  repo: kaist-viclab/repix-vfi
 - id: snm-vfi-symmetric-nonlinear-motion-guided-generative-video-f-a1052a
   title: 'SNM-VFI: Symmetric Nonlinear Motion-Guided Generative Video Frame Interpolation'
   area: animation
@@ -5709,6 +5736,28 @@ entries:
   date_added: '2026-07-20'
   source: agent
   arxiv_id: '2604.20841'
+- id: dsd-learning-diverse-and-reusable-motor-skills-via-diffusion-1505bb
+  title: 'DSD: Learning Diverse and Reusable Motor Skills via Diffusion Skill Discovery'
+  area: animation
+  task: procedural-animation
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2609.17682
+    paper: https://arxiv.org/pdf/2609.17682
+  authors:
+  - Sun Woo Kim
+  - Xue Bin Peng
+  year: 2026
+  tags:
+  - character-control
+  - diffusion
+  - procedural
+  - skill-discovery
+  summary: A skill discovery framework using a diffusion model score-matching objective to train high-dimensional humanoid controllers with diverse and reusable motor behaviors for downstream game tasks.
+  summary_ja: 拡散モデルのスコアマッチング目的関数を用いて、ダウンストリームのゲームタスクで再利用可能な多様なモータースキルを学習する高次元ヒューマノイド制御フレームワーク。
+  date_added: '2026-12-07'
+  source: agent
+  arxiv_id: '2609.17682'
 - id: gpc-large-scale-generative-pretraining-for-transferable-moto-a9702d
   title: 'GPC: Large-Scale Generative Pretraining for Transferable Motor Control'
   area: animation
@@ -6848,6 +6897,33 @@ entries:
   source: agent
   arxiv_id: '2604.03799'
   repo: zhiwei-zzz/moscale
+- id: motioneva-real-time-streaming-text-to-motion-synthesis-with-fb59bd
+  title: 'MotionEVA: Real-Time Streaming Text-to-Motion Synthesis with Empirical Variational Autoencoders'
+  area: animation
+  task: text-to-motion
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2612.07664
+  authors:
+  - Riku Takahashi
+  - Ryugo Morita
+  - Stanislav Frolov
+  - Brian Bernhard Moser
+  - Ko Watanabe
+  - Andreas Dengel
+  - Jinjia Zhou
+  - Kaede Shiohara
+  year: 2026
+  tags:
+  - motion-synthesis
+  - real-time
+  - streaming
+  - text-to-motion
+  summary: A streaming-native text-to-motion synthesis approach leveraging empirical variational autoencoders (EVA) for low-latency, real-time sequential 3D motion generation driven by streaming text prompts.
+  summary_ja: 経験的変分オートエンコーダ（EVA）を活用し、ストリーミング入力されるテキストプロンプトから低遅延かつリアルタイムに3Dモーションをシームレス生成する配信ネイティブ型Text-to-Motion手法。
+  date_added: '2026-12-07'
+  source: agent
+  arxiv_id: '2612.07664'
 - id: motionhiflow-ab48b6
   title: MotionHiFlow
   area: animation
@@ -8527,6 +8603,35 @@ entries:
   source: agent
   arxiv_id: '2402.14654'
   repo: naver/multi-hmr
+- id: rohm-robust-human-motion-reconstruction-via-diffusion-6dfc12
+  title: 'RoHM: Robust Human Motion Reconstruction via Diffusion'
+  area: animation
+  task: video-mocap
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2401.08570
+    github: https://github.com/sanweiliti/RoHM
+  authors:
+  - Siwei Zhang
+  - Bharat Lal Bhatnagar
+  - Yuanlu Xu
+  - Alexander Winkler
+  - Petr Kadlecek
+  - Siyu Tang
+  - Federica Bogo
+  year: 2024
+  tags:
+  - 3d-pose
+  - diffusion
+  - human-mesh
+  - mocap
+  summary: RoHM uses diffusion models to reconstruct 3D human motion from monocular RGB(-D) video, robustly handling severe occlusions, noise, and missing frames.
+  summary_ja: RoHMは拡散モデルを用いて単眼RGB(-D)動画から3D人物モーションを復元し、遮蔽やノイズ、欠損フレームにも強固に対応します。
+  thumbnail: https://opengraph.githubassets.com/1/sanweiliti/rohm
+  date_added: '2026-12-07'
+  source: agent
+  arxiv_id: '2401.08570'
+  repo: sanweiliti/rohm
 - id: sapiens-7fc1b0
   title: Sapiens
   area: animation

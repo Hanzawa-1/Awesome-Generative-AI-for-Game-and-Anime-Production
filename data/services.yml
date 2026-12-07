@@ -51,6 +51,24 @@ entries:
   thumbnail: https://www.reallusion.com/iclone/includes/images/lipsync-animation/lipsync-animation-og.jpg
   date_added: '2026-10-19'
   source: agent
+- id: speech-graphics-43d2bd
+  title: Speech Graphics
+  area: animation
+  task: facial-lipsync
+  kind: proprietary
+  links:
+    website: https://www.speech-graphics.com/
+  year: 2024
+  tags:
+  - audio-driven
+  - facial-animation
+  - game-development
+  - lip-sync
+  summary: Industry-standard audio-driven facial animation software providing automated, high-precision lip sync and procedural facial expressions for AAA game production.
+  summary_ja: AAAゲーム開発で広く採用されている、音声データから高精度なリップシンクと表情アニメーションを自動生成する業界標準ソフトウェア。
+  thumbnail: https://static1.squarespace.com/static/61dd35c986eb6b1962491d18/t/61fd4fcda752003fdb9415f8/1644393166021/Speech-Graphics_newWave5_neg.png?format=1500w
+  date_added: '2026-12-07'
+  source: agent
 - id: rask-ai-ce082b
   title: Rask AI
   area: animation
