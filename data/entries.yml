@@ -9558,6 +9558,27 @@ entries:
   date_added: '2026-10-13'
   source: agent
   repo: ace-step/ace-step-1.5
+- id: ace-step-63fef0
+  title: ACE-Step
+  area: audio
+  task: music-bgm
+  kind: oss
+  links:
+    github: https://github.com/ace-step/ACE-Step
+    hf: https://huggingface.co/ACE-Step/Ace-Step1.5
+    website: https://ace-step.github.io/
+  year: 2025
+  tags:
+  - bgm
+  - music-generation
+  - open-source
+  - text-to-music
+  summary: An open-source music foundation model family designed for controllable text-to-music and BGM synthesis running efficiently on consumer GPUs.
+  summary_ja: コンシューマー向けGPUで効率的に動作し、制御可能なテキストからの音楽・BGM合成を実現するオープンソースの音楽基盤モデル。
+  thumbnail: https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ACE-Music/Ace-Step1.5.png
+  date_added: '2026-12-08'
+  source: agent
+  repo: ace-step/ace-step
 - id: ace-step-f69f91
   title: ACE-Step
   area: audio
@@ -9647,6 +9668,26 @@ entries:
   source: agent
   arxiv_id: '2503.01183'
   repo: aslp-lab/diffrhythm
+- id: heartmula-7551c5
+  title: HeartMuLa
+  area: audio
+  task: music-bgm
+  kind: oss
+  links:
+    github: https://github.com/HeartMuLa/heartlib
+    website: https://heartmula.com/
+  year: 2025
+  tags:
+  - audio
+  - audio-language-model
+  - bgm
+  - music-generation
+  summary: An open-source music language model suite supporting long-form song generation, instrumental BGM, cover creation, and neural audio tokenization.
+  summary_ja: 長尺の楽曲生成、インストBGM制作、カバー作成、ニューラルオーディオトークナイズに対応したオープンソース音楽言語モデル。
+  thumbnail: https://heartmula.com/home/heartmula-assets/heartmula-og-1200x630-20261115.png
+  date_added: '2026-12-08'
+  source: agent
+  repo: heartmula/heartlib
 - id: inspiremusic-fabe9f
   title: InspireMusic
   area: audio
@@ -11259,6 +11300,31 @@ entries:
   date_added: '2026-11-10'
   source: agent
   arxiv_id: '2108.07425'
+- id: differentiable-wavetable-synthesis-6efd31
+  title: Differentiable Wavetable Synthesis
+  area: audio
+  task: procedural-audio
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2111.10003
+    paper: https://arxiv.org/pdf/2111.10003
+  authors:
+  - Siyuan Shan
+  - Lamtharn Hantrakul
+  - Jitong Chen
+  - Matt Avent
+  - David Trevelyan
+  year: 2021
+  tags:
+  - ddsp
+  - neural-synthesis
+  - procedural-audio
+  - wavetable
+  summary: A neural sound synthesis framework that learns a dictionary of single-period wavetables end-to-end, enabling lightweight, controllable interactive audio synthesis and real-time pitch manipulations.
+  summary_ja: 単一周期のウェーブテーブル辞書をエンドツーエンドで学習し、軽量で制御可能なインタラクティブ音声合成やリアルタイムピッチ操作を実現するニューラルサウンド合成フレームワーク。
+  date_added: '2026-12-08'
+  source: agent
+  arxiv_id: '2111.10003'
 - id: godot-mixing-desk-f3b4d7
   title: Godot Mixing Desk
   area: audio
@@ -16470,6 +16536,35 @@ entries:
   source: agent
   arxiv_id: '2405.14869'
   repo: yuliangxiu/puzzleavatar
+- id: splattingavatar-realistic-real-time-human-avatars-with-mesh-c9ddac
+  title: 'SplattingAvatar: Realistic Real-Time Human Avatars with Mesh-Embedded Gaussian Splatting'
+  area: characters
+  task: avatar-generation
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2403.05087
+    github: https://github.com/initialneil/SplattingAvatar
+  authors:
+  - Zhijing Shao
+  - Zhaolong Wang
+  - Zhuang Li
+  - Duotun Wang
+  - Xiangru Lin
+  - Yu Zhang
+  - Mingming Fan
+  - Zeyu Wang
+  year: 2024
+  tags:
+  - avatar
+  - gaussian-splatting
+  - mesh
+  - real-time
+  summary: SplattingAvatar introduces a hybrid 3D human representation that embeds 3D Gaussian Splatting onto explicit triangle mesh geometry via barycentric coordinates, enabling real-time rendering of animatable human avatars at over 300 FPS.
+  summary_ja: SplattingAvatarは、重心座標を介して3D Gaussian Splattingを明示的な三角メッシュに埋め込むハイブリッド3Dアバター表現を提案し、300 FPS以上の高速でアニメーション可能な人間アバターをリアルタイム描画する。
+  date_added: '2026-12-08'
+  source: agent
+  arxiv_id: '2403.05087'
+  repo: initialneil/splattingavatar
 - id: ultravatar-73b1d8
   title: UltrAvatar
   area: characters
@@ -55283,6 +55378,7 @@ entries:
   - video-stylization
   summary: A keyframe-driven video stylization approach (SIGGRAPH 2020) that learns semantic style propagation from a small set of user-painted keyframes using a neural patch-based network.
   summary_ja: 少数の手描きキーフレームからニューラルパッチベースネットワークにより意図通りのセマンティクスを学習し、動画全体へスタイルを拡大伝播するキーフレーム型動画スタイル変換手法。
+  thumbnail: https://opengraph.githubassets.com/1/ondrejtexler/few-shot-patch-based-training
   date_added: '2026-12-06'
   source: agent
   arxiv_id: '2004.14489'
