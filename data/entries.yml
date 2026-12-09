@@ -16561,6 +16561,7 @@ entries:
   - real-time
   summary: SplattingAvatar introduces a hybrid 3D human representation that embeds 3D Gaussian Splatting onto explicit triangle mesh geometry via barycentric coordinates, enabling real-time rendering of animatable human avatars at over 300 FPS.
   summary_ja: SplattingAvatarは、重心座標を介して3D Gaussian Splattingを明示的な三角メッシュに埋め込むハイブリッド3Dアバター表現を提案し、300 FPS以上の高速でアニメーション可能な人間アバターをリアルタイム描画する。
+  thumbnail: https://opengraph.githubassets.com/1/initialneil/splattingavatar
   date_added: '2026-12-08'
   source: agent
   arxiv_id: '2403.05087'
@@ -19674,6 +19675,31 @@ entries:
   source: agent
   arxiv_id: '2203.14057'
   repo: lizhenwangt/faceverse
+- id: mica-towards-metrical-reconstruction-of-human-faces-365388
+  title: 'MICA: Towards Metrical Reconstruction of Human Faces'
+  area: characters
+  task: face-head-3d
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2204.06607
+    github: https://github.com/Zielon/MICA
+  authors:
+  - Wojciech Zielonka
+  - Timo Bolkart
+  - Justus Thies
+  year: 2022
+  tags:
+  - 3d-face
+  - 3dmm
+  - face-reconstruction
+  - flame
+  summary: MICA is a deep learning approach for metrical 3D face reconstruction from a single RGB image, accurately recovering metric-scale FLAME 3D mesh geometry independent of facial expression or pose.
+  summary_ja: MICAは、単一のRGB画像から表情やポーズの影響を受けずにメトリック精度（実寸大）のFLAME 3D顔メッシュ形状を推論・復元する深層学習手法です。
+  thumbnail: https://opengraph.githubassets.com/1/zielon/mica
+  date_added: '2026-12-09'
+  source: agent
+  arxiv_id: '2204.06607'
+  repo: zielon/mica
 - id: next3d-generative-neural-texture-rasterization-for-3d-aware-819ffc
   title: 'Next3D: Generative Neural Texture Rasterization for 3D-Aware Head Avatars'
   area: characters
@@ -20603,6 +20629,37 @@ entries:
   date_added: '2026-09-02'
   source: agent
   arxiv_id: '2608.11928'
+- id: steerslider-continuous-appearance-editing-of-3d-assets-5ebff4
+  title: 'SteerSlider: Continuous Appearance Editing of 3D Assets'
+  area: gen-3d
+  task: 3d-editing
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2612.01602
+    github: https://github.com/hyping111/SteerSlider
+    paper: https://arxiv.org/pdf/2612.01602
+  authors:
+  - Yiping Han
+  - Andrea Rigo
+  - Tao Wu
+  - Serkan Sulun
+  - Muhammad Atif Butt
+  - Luca Stornaiuolo
+  - Joost van de Weijer
+  - Alexandra Gomez-Villa
+  year: 2026
+  tags:
+  - 3d-assets
+  - 3d-editing
+  - appearance-control
+  - semantic-slider
+  summary: A semantic slider approach for 3D assets that provides continuous scalar control over specific attributes (such as rust level or material transformation) while preserving 3D consistency.
+  summary_ja: サビの度合いや素材変化などの特定属性に対して、3D一貫性を保ちながらスカラー値で連続的な見た目の調整を可能にするセマンティクスライダー手法。
+  thumbnail: https://opengraph.githubassets.com/1/hyping111/steerslider
+  date_added: '2026-12-09'
+  source: agent
+  arxiv_id: '2612.01602'
+  repo: hyping111/steerslider
 - id: svgs-a96361
   title: SVGS
   area: gen-3d
@@ -26336,6 +26393,31 @@ entries:
   source: seed
   arxiv_id: '2302.00190'
   repo: edward1997104/wavelet-generation
+- id: sugar-e5d40d
+  title: SuGaR
+  area: gen-3d
+  task: mesh-generation
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2311.12775
+    github: https://github.com/Anttwo/SuGaR
+    project: https://anttwo.github.io/sugar/
+  authors:
+  - Antoine Guédon
+  - Vincent Lepetit
+  year: 2023
+  tags:
+  - 3d-gaussian-splatting
+  - 3d-reconstruction
+  - mesh-extraction
+  - poisson-reconstruction
+  summary: A surface-aligned 3D Gaussian Splatting method that regularizes Gaussians onto object surfaces for fast Poisson mesh extraction while preserving realistic splat rendering.
+  summary_ja: 3D Gaussianを表面に整合させる正則化を行い、リアルタイム表示と高精度なPoissonメッシュ抽出を両立させる3D Gaussian Splatting手法。
+  thumbnail: https://opengraph.githubassets.com/1/anttwo/sugar
+  date_added: '2026-12-09'
+  source: agent
+  arxiv_id: '2311.12775'
+  repo: anttwo/sugar
 - id: xcube-b16594
   title: XCube
   area: gen-3d
