@@ -29003,6 +29003,33 @@ entries:
   date_added: '2026-08-20'
   source: agent
   arxiv_id: '2505.02836'
+- id: sceneweaver-all-in-one-3d-scene-synthesis-with-an-extensible-8e2cf4
+  title: 'SceneWeaver: All-in-One 3D Scene Synthesis with an Extensible and Self-Reflective Agent'
+  area: gen-3d
+  task: scene-generation
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2509.20414
+    github: https://github.com/Scene-Weaver/SceneWeaver
+    project: https://scene-weaver.github.io/
+  authors:
+  - Yandan Yang
+  - Baoxiong Jia
+  - Shujie Zhang
+  - Siyuan Huang
+  year: 2025
+  tags:
+  - 3d-scene
+  - agentic-ai
+  - indoor-synthesis
+  - llm-agent
+  summary: An agentic 3D scene synthesis framework featuring an extensible toolset and a self-reflective visual feedback loop for generating physically and semantically plausible 3D room environments.
+  summary_ja: 拡張可能なツール群と自己リフレクション付きビジュアルループを備え、物理的・意味的に妥当な3D室内環境を合成するエージェント型3Dシーン生成フレームワーク。
+  thumbnail: https://opengraph.githubassets.com/1/scene-weaver/sceneweaver
+  date_added: '2026-12-10'
+  source: agent
+  arxiv_id: '2509.20414'
+  repo: scene-weaver/sceneweaver
 - id: spatialgen-edb768
   title: SpatialGen
   area: gen-3d
@@ -29415,6 +29442,33 @@ entries:
   source: agent
   arxiv_id: '2408.13252'
   repo: 3dtopia/layerpano3d
+- id: lt3sd-latent-trees-for-3d-scene-diffusion-5b7c5c
+  title: 'LT3SD: Latent Trees for 3D Scene Diffusion'
+  area: gen-3d
+  task: scene-generation
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2409.08215
+    github: https://github.com/quan-meng/lt3sd
+    project: https://quan-meng.github.io/projects/lt3sd/
+  authors:
+  - Quan Meng
+  - Lei Li
+  - Matthias Nießner
+  - Angela Dai
+  year: 2024
+  tags:
+  - 3d-scene
+  - diffusion
+  - environment-generation
+  - latent-tree
+  summary: A latent 3D scene diffusion framework using a coarse-to-fine latent tree hierarchy to generate large-scale, high-fidelity 3D environments in a patch-by-patch fashion.
+  summary_ja: coarse-to-fineの階層的潜在ツリー構造を活用し、大規模かつ高精細な3D環境をパッチ単位で生成する3Dシーン拡散モデル。
+  thumbnail: https://opengraph.githubassets.com/1/quan-meng/lt3sd
+  date_added: '2026-12-10'
+  source: agent
+  arxiv_id: '2409.08215'
+  repo: quan-meng/lt3sd
 - id: midi-275798
   title: MIDI
   area: gen-3d
@@ -29726,6 +29780,33 @@ entries:
   source: agent
   arxiv_id: '2310.03602'
   repo: hkust-sail/ctrl-room
+- id: graphdreamer-compositional-3d-scene-synthesis-from-scene-gra-30a6ad
+  title: 'GraphDreamer: Compositional 3D Scene Synthesis from Scene Graphs'
+  area: gen-3d
+  task: scene-generation
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2312.00093
+    github: https://github.com/GGGHSL/GraphDreamer
+  authors:
+  - Gege Gao
+  - Weiyang Liu
+  - Anpei Chen
+  - Andreas Geiger
+  - Bernhard Schölkopf
+  year: 2023
+  tags:
+  - 3d-scene
+  - compositional-3d
+  - scene-graph
+  - score-distillation
+  summary: A framework that generates compositional 3D scenes from input scene graphs, disentangling multi-object identities and relationships to construct complex multi-entity environments.
+  summary_ja: 入力されたシーングラフから構成的な3Dシーンを合成し、複数物体の識別情報と位置関係を切り離すことで複雑なマルチエンティティ環境を構築するフレームワーク。
+  thumbnail: https://opengraph.githubassets.com/1/ggghsl/graphdreamer
+  date_added: '2026-12-10'
+  source: agent
+  arxiv_id: '2312.00093'
+  repo: ggghsl/graphdreamer
 - id: holodeck-e3f4ee
   title: Holodeck
   area: gen-3d
@@ -32490,6 +32571,32 @@ entries:
   date_added: '2026-09-24'
   source: agent
   arxiv_id: '2412.04470'
+- id: fantasia3d-ac4952
+  title: Fantasia3D
+  area: gen-3d
+  task: text-to-3d
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2303.13873
+    github: https://github.com/Gorilla-Lab-SCUT/Fantasia3D
+  authors:
+  - Rui Chen
+  - Yongwei Chen
+  - Ningxin Jiao
+  - Kui Jia
+  year: 2023
+  tags:
+  - dmtet
+  - geometry-appearance
+  - pbr-rendering
+  - text-to-3d
+  summary: A text-to-3D content creation framework that disentangles geometry and appearance generation, utilizing DMTet for explicit surface modeling and PBR rendering for detailed material synthesis.
+  summary_ja: 形状生成と外観生成を分離し、DMTetを用いた明示的表面モデリングとPBRレンダリングにより高品質な3Dモデルを生成するText-to-3Dフレームワーク。
+  thumbnail: https://opengraph.githubassets.com/1/gorilla-lab-scut/fantasia3d
+  date_added: '2026-12-10'
+  source: agent
+  arxiv_id: '2303.13873'
+  repo: gorilla-lab-scut/fantasia3d
 - id: gaussiandreamer-8985a2
   title: GaussianDreamer
   area: gen-3d
@@ -34078,6 +34185,31 @@ entries:
   date_added: '2026-07-16'
   source: agent
   arxiv_id: '2606.22445'
+- id: lcqremesh-loop-constrained-quad-remeshing-for-animation-282bd9
+  title: 'LCQRemesh: Loop-Constrained Quad Remeshing for Animation'
+  area: gen-3d
+  task: uv-retopology
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2612.14255
+    paper: https://arxiv.org/abs/2612.14255
+  authors:
+  - Egor Fokin
+  - Arya Faghihy
+  - Hou In Ivan Tam
+  - Manolis Savva
+  year: 2026
+  tags:
+  - 3d-graphics
+  - animation-mesh
+  - quad-remeshing
+  - retopology
+  summary: LCQRemesh converts dense, unstructured 3D triangle meshes into animation-ready quad meshes by enforcing topological edge-loop constraints around major deforming regions such as joints, eyes, and mouths.
+  summary_ja: LCQRemeshは、関節や目・口などの変形領域周辺にトポロジカルなエッジループ制約を課すことで、高密度かつ非構造な3D三角メッシュをアニメーション対応のクアッドメッシュへと変換します。
+  thumbnail: https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png
+  date_added: '2026-12-10'
+  source: agent
+  arxiv_id: '2612.14255'
 - id: meshquery-agentic-seam-planning-for-uv-parametrization-969d53
   title: 'MeshQuery: Agentic Seam Planning for UV Parametrization'
   area: gen-3d
@@ -34146,6 +34278,29 @@ entries:
   date_added: '2026-06-13'
   source: agent
   repo: fishwowater/open3dstudio
+- id: quadloom-agentic-edge-flow-planning-and-construction-for-qua-24630f
+  title: 'QuadLoom: Agentic Edge-Flow Planning and Construction for Quad Mesh Retopology'
+  area: gen-3d
+  task: uv-retopology
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2612.09587
+    paper: https://arxiv.org/abs/2612.09587
+  authors:
+  - Yuming Zhao
+  - Junhui Hou
+  year: 2026
+  tags:
+  - 3d-graphics
+  - agentic
+  - quad-mesh
+  - retopology
+  summary: QuadLoom uses an agentic framework to plan and construct edge-flow-guided quad meshes from dense 3D models, creating animation-ready retopology with clean feature alignment and structural quad connectivity.
+  summary_ja: QuadLoomはエージェントフレームワークを用いて高密度3Dモデルからエッジフローに沿ったクアッドメッシュを計画・構築し、構造的な四角形接続と特徴整列を備えたアニメーション用途に適したリトポロジーを生成します。
+  thumbnail: https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png
+  date_added: '2026-12-10'
+  source: agent
+  arxiv_id: '2612.09587'
 - id: seamflow-structure-aware-flow-matching-on-edge-probabilities-01ecdc
   title: 'SeamFlow: Structure-Aware Flow Matching on Edge Probabilities for Artist-Like UV Unwrapping'
   area: gen-3d
@@ -34633,6 +34788,34 @@ entries:
   source: agent
   arxiv_id: '2607.27348'
   repo: sparcai-inc/bunraku
+- id: see-through-single-image-layer-decomposition-for-anime-chara-8134ed
+  title: 'See-Through: Single-image Layer Decomposition for Anime Characters'
+  area: image-2d
+  task: anime-character-design
+  kind: oss
+  links:
+    github: https://github.com/shitagaki-lab/see-through
+  authors:
+  - Jian Lin
+  - Chengze Li
+  - Haoyun Qin
+  - Kwun Wang Chan
+  - Yanghua Jin
+  - Hanyuan Liu
+  - Stephen Chun Wang Choy
+  - Xueting Liu
+  year: 2026
+  tags:
+  - anime
+  - character-art
+  - editing
+  - layer-decomposition
+  summary: A framework for decomposing static 2D anime character illustrations into editable visual layers such as line art, colors, and overlapping elements.
+  summary_ja: 1枚の静止画アニメキャラクターイラストを線画や彩色、重複要素などの編集可能なレイヤー構造に自動分解するSIGGRAPH 2026発表のフレームワーク。
+  thumbnail: https://opengraph.githubassets.com/1/shitagaki-lab/see-through
+  date_added: '2026-12-10'
+  source: agent
+  repo: shitagaki-lab/see-through
 - id: see-through-single-image-layer-decomposition-for-anime-chara-cdcfb6
   title: 'See-through: Single-image Layer Decomposition for Anime Characters'
   area: image-2d
@@ -34839,6 +35022,27 @@ entries:
   date_added: '2026-09-24'
   source: agent
   repo: thetacursed/illustrious-noobai-style-explorer
+- id: kgen-dantaggen-49297e
+  title: KGen (DanTagGen)
+  area: image-2d
+  task: anime-character-design
+  kind: oss
+  links:
+    github: https://github.com/KohakuBlueleaf/KGen
+  authors:
+  - KohakuBlueleaf
+  year: 2024
+  tags:
+  - anime
+  - danbooru
+  - dantaggen
+  - prompt-engineering
+  summary: A prompt generation and tag completion engine based on DanTagGen models, designed to structure and enrich Danbooru-style tag prompts for precise anime character generation.
+  summary_ja: DanTagGenモデルをベースとしたプロンプト生成・タグ補完エンジン。Danbooruスタイルのタグ出力を拡張・最適化し、アニメキャラクターの生成精度を向上させる。
+  thumbnail: https://opengraph.githubassets.com/1/kohakublueleaf/kgen
+  date_added: '2026-12-10'
+  source: agent
+  repo: kohakublueleaf/kgen
 - id: lora-mix-37ec5d
   title: LoRA-Mix
   area: image-2d

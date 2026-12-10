@@ -2708,6 +2708,24 @@ entries:
   thumbnail: https://360hextile.com/static/images/og-image-1200x630.png?v=1787318162
   date_added: '2026-06-25'
   source: agent
+- id: scenario-skybox-generator-9a66e0
+  title: Scenario Skybox Generator
+  area: gen-3d
+  task: skybox-panorama
+  kind: proprietary
+  links:
+    website: https://www.scenario.com/features/generate-skyboxes
+  year: 2024
+  tags:
+  - '360'
+  - hdri
+  - panorama
+  - proprietary
+  - skybox
+  summary: Scenario Skybox Generator synthesizes customizable, game-ready 360-degree HDRI skyboxes and panoramic backgrounds in diverse artistic styles for Unity, Unreal Engine, and Blender.
+  summary_ja: Scenario Skybox Generatorは、Unity、Unreal Engine、Blenderなどで直接利用できるゲーム向けのカスタマイズ可能な360度HDRIスカイボックスおよびパノラマ背景を様々なスタイルで生成するツールです。
+  date_added: '2026-12-10'
+  source: agent
 - id: blockade-labs-skybox-ai-546be3
   title: Blockade Labs Skybox AI
   area: gen-3d
