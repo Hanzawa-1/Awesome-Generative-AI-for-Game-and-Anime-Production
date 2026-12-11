@@ -39893,6 +39893,29 @@ entries:
   date_added: '2026-10-16'
   source: agent
   arxiv_id: '2610.03512'
+- id: si-edit-toward-sketch-instruction-guided-local-image-editing-e95966
+  title: 'SI-Edit: Toward Sketch-Instruction Guided Local Image Editing with Pixel-Level Precision'
+  area: image-2d
+  task: sketch-to-image
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2608.09097
+  authors:
+  - Weixin Ye
+  - Wei Wang
+  - Hongguang Zhu
+  - Xuecheng Nie
+  year: 2026
+  tags:
+  - diffusion
+  - image-editing
+  - precision-control
+  - sketch-to-image
+  summary: A sketch-instruction guided local image editing method providing pixel-level precision for fine-grained local deformations and shape modifications based on input sketches.
+  summary_ja: スケッチ情報と指示文を組み合わせることで、入力スケッチに基づく細かな局所変形や形状修正をピクセル単位の精度で実現するスケッチ誘導型画像編集手法。
+  date_added: '2026-12-11'
+  source: agent
+  arxiv_id: '2608.09097'
 - id: sketchingreality-from-freehand-scene-sketches-to-photorealis-ec27dd
   title: 'SketchingReality: From Freehand Scene Sketches to Photorealistic Images'
   area: image-2d
@@ -39917,6 +39940,26 @@ entries:
   source: agent
   arxiv_id: '2602.14648'
   repo: ahmedbourouis/sketchingreality
+- id: sketchsense-learning-to-interpret-imperfect-sketch-guidance-9d3c2b
+  title: 'SketchSense: Learning to Interpret Imperfect Sketch Guidance for Image Inpainting'
+  area: image-2d
+  task: sketch-to-image
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2608.13186
+  authors:
+  - Zian Yang
+  year: 2026
+  tags:
+  - imperfect-sketch
+  - inpainting
+  - sketch-to-image
+  - structural-control
+  summary: A sketch-guided image inpainting model capable of robustly interpreting imperfect, noisy, or incomplete human sketches to control target shapes and structures during generation.
+  summary_ja: 不完全、ノイズ多め、または未完成のスケッチ指示を堅牢に解釈し、生成時の対象形状や構造を正確に制御するスケッチ誘導型画像インペインティングモデル。
+  date_added: '2026-12-11'
+  source: agent
+  arxiv_id: '2608.13186'
 - id: d-sketch-0d8838
   title: d-Sketch
   area: image-2d

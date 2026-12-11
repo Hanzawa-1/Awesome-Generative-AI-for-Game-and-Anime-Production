@@ -3594,6 +3594,24 @@ entries:
   thumbnail: https://imgv3.fotor.com/images/share/turn-girl-sketch-into-colorful-image-with-fotor-ai-sketch-tool.jpg
   date_added: '2026-08-07'
   source: agent
+- id: krea-realtime-sketch-to-image-108f38
+  title: Krea Realtime Sketch to Image
+  area: image-2d
+  task: sketch-to-image
+  kind: proprietary
+  links:
+    website: https://www.krea.ai/apps/sketch-to-image
+  year: 2024
+  tags:
+  - concept-art
+  - interactive-canvas
+  - realtime
+  - sketch-to-image
+  summary: Interactive canvas tool that generates high-resolution, photorealistic or artistic images from rough user sketches in real time using diffusion models.
+  summary_ja: ユーザーの大まかなスケッチから、ディフュージョンモデルを用いてリアルタイムで高解像度かつ高品質な画像を生成するインタラクティブなキャンバスツール。
+  thumbnail: https://www.krea.ai/api/og/krea-agent?src=https%3A%2F%2Fs.krea.ai%2Fnews_realtime_edit.webp
+  date_added: '2026-12-11'
+  source: agent
 - id: openart-sketch-to-image-e71dd5
   title: OpenArt Sketch to Image
   area: image-2d
@@ -3768,6 +3786,25 @@ entries:
   summary: An AI design platform offering sketch-to-render capabilities, enabling concept artists and product designers to transform line sketches and 3D wireframes into realistic visual renderings.
   summary_ja: 線画スケッチや3Dワイヤーフレームをリアルなレンダリング画像へと変換するスケッチレンダリング機能を備えたAIデザインプラットフォーム。
   date_added: '2026-11-06'
+  source: agent
+- id: leonardo-ai-elements-0aef24
+  title: Leonardo.ai Elements
+  area: image-2d
+  task: style-transfer-lora
+  kind: proprietary
+  links:
+    website: https://leonardo.ai/
+  authors:
+  - Leonardo.ai
+  year: 2024
+  tags:
+  - custom-lora
+  - fine-tuning
+  - game-assets
+  - style-adaptation
+  summary: Leonardo.ai Elements enables game artists to train custom LoRAs directly on style datasets or artwork collections to enforce consistent artistic aesthetics across generated 2D character, environment, and item assets.
+  summary_ja: Leonardo.ai Elementsは、独自のスタイル画像群を用いてカスタムLoRAを追加学習し、2Dキャラクター・背景・アイテムアセットの生成において統一感のある画風を一貫して適用できるプラットフォーム機能です。
+  date_added: '2026-12-11'
   source: agent
 - id: layer-ai-de7383
   title: Layer.ai
