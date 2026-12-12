@@ -4868,6 +4868,26 @@ entries:
   thumbnail: https://www.clipstudio.net/view/img/common/logo/ogp/ogp_en_202603.jpg?0008
   date_added: '2026-11-14'
   source: agent
+- id: clip-studio-paint-screentones-3d3745
+  title: Clip Studio Paint Screentones
+  area: manga
+  task: screentone
+  kind: proprietary
+  links:
+    website: https://www.clipstudio.net/en/comics-manga/tool/effects-tones/
+  authors:
+  - CELSYS
+  year: 2024
+  tags:
+  - clip-studio-paint
+  - halftone
+  - manga
+  - screentone
+  summary: Built-in manga tone tools in Clip Studio Paint for creating raster and vector screentone layers, customizing dot density and angles, and converting grays to halftones.
+  summary_ja: Clip Studio Paintに搭載されたマンガ用トーン機能。ラスタ・ベクター形式でのスクリーントーン層作成、線数や角度の調整、グレースケールのハーフトーン化が可能。
+  thumbnail: https://www.clipstudio.net/view/img/landing/og/og_image_manga.jpg
+  date_added: '2026-12-12'
+  source: agent
 - id: comicsai-manga-screentone-generator-6bb34b
   title: ComicsAI Manga Screentone Generator
   area: manga
@@ -5415,6 +5435,23 @@ entries:
   summary_ja: 自動化されたダンジョンマスターとして、リアルタイムにオープンワールドのストーリー、クエスト、プレイヤーの選択肢を動的生成するAIインタラクティブテキストアドベンチャープラットフォーム。
   thumbnail: https://latitude-standard-pull-zone-1.b-cdn.net/site_assets/aidungeon-landing/Pages/0ce07413-6623-4e8e-94ed-2d7cb5951a00.png
   date_added: '2026-10-24'
+  source: agent
+- id: articy-draft-1f61a6
+  title: articy:draft
+  area: text-design
+  task: narrative-quest
+  kind: proprietary
+  links:
+    website: https://www.articy.com/
+  tags:
+  - branching-story
+  - game-writing
+  - narrative-design
+  - quest-authoring
+  summary: An industry-standard visual narrative design and game writing software used by game studios to design branching storylines, complex quests, interactive dialogue trees, and character databases with engine integration.
+  summary_ja: ブランチ型ストーリーライン、複雑なクエスト、対話ツリー、キャラクターデータベースを視覚的に設計し、主要なゲームエンジンと連携できる業界標準のナラティブデザインソフトウェア。
+  thumbnail: https://www.articy.com/en/wp-content/uploads/2023/11/ArticyDraftXFree-1200x675.jpg
+  date_added: '2026-12-12'
   source: agent
 - id: loreguard-2854b6
   title: Loreguard

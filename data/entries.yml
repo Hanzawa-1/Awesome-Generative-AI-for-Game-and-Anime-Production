@@ -45473,6 +45473,27 @@ entries:
   date_added: '2026-06-27'
   source: agent
   arxiv_id: '2101.11111'
+- id: storyboarder-b1f56b
+  title: Storyboarder
+  area: manga
+  task: panel-layout
+  kind: oss
+  links:
+    github: https://github.com/wonderunit/storyboarder
+  authors:
+  - Wonder Unit
+  year: 2017
+  tags:
+  - drawing-tool
+  - panel-layout
+  - pre-production
+  - storyboard
+  summary: An open-source storyboarding tool designed for rapid visual storytelling, enabling artists to quickly sketch, arrange, and export panel sequences and shot layouts for comics and film.
+  summary_ja: コミックや映像制作において、コマの配置、スケッチ、ショットレイアウトの書き出しを迅速に行うためのオープンソースの絵コンテ・ストーリーボード作成ツール。
+  thumbnail: https://opengraph.githubassets.com/1/wonderunit/storyboarder
+  date_added: '2026-12-12'
+  source: agent
+  repo: wonderunit/storyboarder
 - id: inference-time-trajectory-optimization-for-manga-image-editi-51ccdb
   title: Inference-time Trajectory Optimization for Manga Image Editing
   area: manga
@@ -45981,6 +46002,27 @@ entries:
   date_added: '2026-11-14'
   source: agent
   arxiv_id: '2611.06010'
+- id: game-localizer-9e06a9
+  title: Game Localizer
+  area: text-design
+  task: localization
+  kind: oss
+  links:
+    github: https://github.com/AllenXiao95/Game-Localizer
+  authors:
+  - AllenXiao95
+  year: 2026
+  tags:
+  - game-localization
+  - llm
+  - qa
+  - translation-memory
+  summary: An open-source game localization pipeline combining resource scanning, translation memory, LLM-assisted translation, automated quality assurance gates, human review workflows, and multi-target artifact building.
+  summary_ja: リソーススキャン、翻訳メモリ、LLM支援翻訳、自動QAゲート、人間によるレビューワークフロー、マルチプラットフォーム向けビルドを統合したオープンソースのゲームローカライズパイプライン。
+  thumbnail: https://opengraph.githubassets.com/1/allenxiao95/game-localizer
+  date_added: '2026-12-12'
+  source: agent
+  repo: allenxiao95/game-localizer
 - id: meowth-gba-translator-07e063
   title: Meowth GBA Translator
   area: text-design
@@ -46098,6 +46140,37 @@ entries:
   date_added: '2026-11-14'
   source: agent
   arxiv_id: '2506.17080'
+- id: alma-r-contrastive-preference-optimization-for-machine-trans-66c2f8
+  title: 'ALMA-R: Contrastive Preference Optimization for Machine Translation'
+  area: text-design
+  task: localization
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2401.08417
+    github: https://github.com/fe1ixxu/ALMA
+    hf: https://huggingface.co/haoranxu/ALMA-7B-R
+  authors:
+  - Haoran Xu
+  - Amr Sharaf
+  - Yunmo Chen
+  - Weiting Tan
+  - Lingfeng Shen
+  - Benjamin Van Durme
+  - Kenton Murray
+  - Hieu Hoang
+  year: 2024
+  tags:
+  - cpo
+  - llm
+  - localization
+  - translation
+  summary: Introduces Contrastive Preference Optimization (CPO) to fine-tune LLM-based translation models (ALMA-R), enabling moderate-sized open models (7B-13B) to achieve translation quality competitive with GPT-4 across multiple language pairs.
+  summary_ja: 対照的嗜好最適化（CPO）を用いてLLMベースの翻訳モデル（ALMA-R）をファインチューニングし、7B〜13BのオープンモデルでGPT-4に匹敵する多言語翻訳精度を実現する手法。
+  thumbnail: https://cdn-thumbnails.huggingface.co/social-thumbnails/models/haoranxu/ALMA-7B-R.png
+  date_added: '2026-12-12'
+  source: agent
+  arxiv_id: '2401.08417'
+  repo: fe1ixxu/alma
 - id: aya-expanse-3bf43b
   title: Aya Expanse
   area: text-design
@@ -46186,6 +46259,28 @@ entries:
   date_added: '2026-11-28'
   source: agent
   arxiv_id: '2407.08978'
+- id: context-aware-machine-translation-with-source-coreference-ex-fa715f
+  title: Context-Aware Machine Translation with Source Coreference Explanation
+  area: text-design
+  task: localization
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2404.19505
+    paper: https://arxiv.org/pdf/2404.19505
+  authors:
+  - Huy Hien Vu
+  - Minh-Tien Nguyen
+  year: 2024
+  tags:
+  - context-aware
+  - dialogue
+  - localization
+  - translation
+  summary: Presents a context-aware machine translation framework that incorporates source coreference explanations to resolve pronoun ambiguities across document-level context, enhancing consistency for narrative text and dialogue.
+  summary_ja: 対話や物語テキストにおける代名詞の曖昧さを解消するため、照応関係の解説情報を活用してドキュメントレベルの翻訳一貫性を向上させる文脈考慮型機械翻訳手法。
+  date_added: '2026-12-12'
+  source: agent
+  arxiv_id: '2404.19505'
 - id: enhancing-entertainment-translation-for-indian-languages-usi-adf501
   title: Enhancing Entertainment Translation for Indian Languages using Adaptive Context, Style and LLMs
   area: text-design
@@ -47300,6 +47395,29 @@ entries:
   source: agent
   arxiv_id: '2604.25482'
   repo: anon-researcher-rpg/dependency-driven-prompt-pipeline
+- id: high-quality-generation-of-dynamic-game-content-via-small-la-6acfd9
+  title: 'High-quality generation of dynamic game content via small language models: A proof of concept'
+  area: text-design
+  task: narrative-quest
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2601.23206
+    paper: https://arxiv.org/pdf/2601.23206
+  authors:
+  - Morten I. K. Munk
+  - Arturo Valdivia
+  - Paolo Burelli
+  year: 2026
+  tags:
+  - dynamic-narrative
+  - game-ai
+  - real-time-storytelling
+  - slm
+  summary: A framework for dynamic game narrative generation using aggressively fine-tuned small language models (SLMs) and synthetic DAG-based narrative structures to enable local, low-latency storytelling under real-time engine constraints.
+  summary_ja: 微調整された小型言語モデル（SLM）と合成DAGベースのストーリー構造を使用し、リアルタイムのゲームエンジン制約下で低遅延の動的ゲームナラティブ生成を実現するフレームワーク。
+  date_added: '2026-12-12'
+  source: agent
+  arxiv_id: '2601.23206'
 - id: ivie-a-neuro-symbolic-approach-to-incremental-and-validated-1a65b8
   title: 'IVIE: A Neuro-symbolic Approach to Incremental and Validated Generation of Interactive Fiction Worlds'
   area: text-design
