@@ -49191,6 +49191,28 @@ entries:
   source: agent
   arxiv_id: '2603.07106'
   repo: pluto156/autoue
+- id: evolutionary-wave-function-collapse-2d21fd
+  title: Evolutionary Wave Function Collapse
+  area: text-design
+  task: pcg
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2607.02082
+  authors:
+  - Dipika Rajesh
+  - Ahmed Khalifa
+  - Julian Togelius
+  year: 2026
+  tags:
+  - evolutionary-algorithm
+  - level-generation
+  - pcg
+  - wave-function-collapse
+  summary: Combines Wave Function Collapse with evolutionary search by evolving small input examples rather than full levels, enabling targeted procedural level generation guided by domain-specific fitness functions.
+  summary_ja: Wave Function Collapseと進化計算を組み合わせ、レベル全体ではなく入力例自体を進化させることで、評価関数に基づく目的指向のプロシージャルレベル生成を可能にする手法。
+  date_added: '2026-12-13'
+  source: agent
+  arxiv_id: '2607.02082'
 - id: high-dimensional-procedural-content-generation-a92df2
   title: High Dimensional Procedural Content Generation
   area: text-design
@@ -51745,6 +51767,34 @@ entries:
   date_added: '2026-06-13'
   source: agent
   repo: gaomingqi/track-anything
+- id: video-instance-matting-f3f43e
+  title: Video Instance Matting
+  area: video
+  task: rotoscoping
+  kind: oss
+  links:
+    arxiv: http://arxiv.org/abs/2311.04212
+    github: https://github.com/SHI-Labs/VIM
+  authors:
+  - Jiachen Li
+  - Roberto Henschel
+  - Vidit Goel
+  - Marianna Ohanyan
+  - Shant Navasardyan
+  - Humphrey Shi
+  year: 2023
+  tags:
+  - instance-matting
+  - rotoscoping
+  - vfx
+  - video-matting
+  summary: Video Instance Matting (VIM) introduces frame-level instance-aware alpha matte estimation for multiple overlapping foreground subjects in video sequences without requiring trimaps.
+  summary_ja: Video Instance Matting（VIM）は、トリマップを必要とせずに、動画シーケンス内の重複する複数の前景色被写体に対してインスタンスレベルのアルファマットをフレーム単位で推定する手法です。
+  thumbnail: https://opengraph.githubassets.com/1/shi-labs/vim
+  date_added: '2026-12-13'
+  source: agent
+  arxiv_id: '2311.04212'
+  repo: shi-labs/vim
 - id: vitmatte-boosting-image-matting-with-pretrained-plain-vision-001eed
   title: 'ViTMatte: Boosting Image Matting with Pretrained Plain Vision Transformers'
   area: video
@@ -53361,6 +53411,36 @@ entries:
   source: agent
   arxiv_id: '2405.20325'
   repo: francis-rings/motionfollower
+- id: re-attentional-controllable-video-diffusion-editing-a79230
+  title: Re-Attentional Controllable Video Diffusion Editing
+  area: video
+  task: video-editing
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2412.11710
+    github: https://github.com/mdswyz/ReAtCo
+    paper: https://arxiv.org/abs/2412.11710
+  authors:
+  - Yuanzhi Wang
+  - Yong Li
+  - Mengyi Liu
+  - Xiaoya Zhang
+  - Xin Liu
+  - Zhen Cui
+  - Antoni B. Chan
+  year: 2024
+  tags:
+  - attention-mechanism
+  - controllable-generation
+  - diffusion-model
+  - video-editing
+  summary: ReAtCo introduces a re-attentional module for video diffusion models to enhance spatial controllability and prevent object mislocation or count errors during text-guided video editing.
+  summary_ja: ReAtCoは、テキスト指示に基づく動画編集において物体の位置ズレや個数エラーを防ぎ、空間的な制御性を向上させる再アテンションモジュールを備えた動画拡散編集手法です。
+  thumbnail: https://opengraph.githubassets.com/1/mdswyz/reatco
+  date_added: '2026-12-13'
+  source: agent
+  arxiv_id: '2412.11710'
+  repo: mdswyz/reatco
 - id: streaming-video-diffusion-svdiff-bd03f2
   title: Streaming Video Diffusion (SVDiff)
   area: video
@@ -54048,6 +54128,32 @@ entries:
   source: agent
   arxiv_id: '2212.11565'
   repo: showlab/tune-a-video
+- id: learning-joint-spatial-temporal-transformations-for-video-in-f08751
+  title: Learning Joint Spatial-Temporal Transformations for Video Inpainting
+  area: video
+  task: video-editing
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2007.10247
+    github: https://github.com/researchmm/STTN
+    paper: https://arxiv.org/abs/2007.10247
+  authors:
+  - Yanhong Zeng
+  - Jianlong Fu
+  - Hongyang Chao
+  year: 2020
+  tags:
+  - object-removal
+  - spatial-temporal
+  - transformer
+  - video-inpainting
+  summary: STTN (Spatial-Temporal Transformer Network) models video inpainting using joint spatial-temporal attention to fill missing frame regions with coherent spatial textures and temporal continuity.
+  summary_ja: STTN（空間時間トランスフォーマーネットワーク）は、空間と時間の両軸でのアテンションを同時に学習することで、欠損領域を自然なテクスチャと連続性で補元する動画インペインティング手法です。
+  thumbnail: https://opengraph.githubassets.com/1/researchmm/sttn
+  date_added: '2026-12-13'
+  source: agent
+  arxiv_id: '2007.10247'
+  repo: researchmm/sttn
 - id: duo-vsr-dual-stream-distillation-for-one-step-video-super-re-28eb6d
   title: 'DUO-VSR: Dual-Stream Distillation for One-Step Video Super-Resolution'
   area: video

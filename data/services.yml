@@ -5721,6 +5721,23 @@ entries:
   thumbnail: https://static.sidefx.com/images/apple-touch-icon.png
   date_added: '2026-07-26'
   source: agent
+- id: dungeon-architect-05329d
+  title: Dungeon Architect
+  area: text-design
+  task: pcg
+  kind: proprietary
+  links:
+    website: https://dungeonarchitect.dev/
+  tags:
+  - level-generation
+  - pcg
+  - unity
+  - unreal-engine
+  summary: A procedural level generation plugin for Unreal Engine and Unity that enables developers to build level layouts, dungeons, and cities using node-graph rules, themes, and room stitching.
+  summary_ja: Unreal EngineおよびUnity向けのプロシージャルレベル生成プラグイン。ノードグラフによるルール、テーマ、ルームの連結を用いて、プロシージャルなダンジョンや都市などのレベルレイアウトを自動生成する。
+  thumbnail: https://dungeonarchitect.dev/uploads/03-f5ea9a88.webp
+  date_added: '2026-12-13'
+  source: agent
 - id: haiper-af0b5e
   title: Haiper
   area: video
