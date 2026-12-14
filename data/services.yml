@@ -408,6 +408,25 @@ entries:
   thumbnail: https://plask.ai/api/og?tenant=plask&path=&locale=en
   date_added: '2026-11-30'
   source: agent
+- id: rokoko-studio-retargeting-b4fc2c
+  title: Rokoko Studio Retargeting
+  area: animation
+  task: motion-retargeting
+  kind: proprietary
+  links:
+    website: https://www.rokoko.com/products/studio
+  year: 2024
+  tags:
+  - blender
+  - mocap
+  - motion-retargeting
+  - unity
+  - unreal-engine
+  summary: Motion capture suite providing real-time and offline motion retargeting plugins for Blender, Maya, Unreal Engine, and Unity.
+  summary_ja: Blender、Maya、Unreal Engine、Unity向けにライブおよび録画モーションのリアルタイムリターゲティング機能を提供するモーションキャプチャ統合ソフトウェア。
+  thumbnail: https://cdn.prod.website-files.com/5e6b63ac3b6e253f11889f39/63931e106d8df4b4f49b6931_Rokoko%20Studio%20(1).jpg
+  date_added: '2026-12-14'
+  source: agent
 - id: unreal-engine-ik-retargeter-8501d8
   title: Unreal Engine IK Retargeter
   area: animation
@@ -532,6 +551,25 @@ entries:
   thumbnail: https://cascadeur.com/images/og-img.png
   date_added: '2026-06-13'
   source: seed
+- id: adobe-character-animator-ed4355
+  title: Adobe Character Animator
+  area: animation
+  task: pose-to-frame
+  kind: proprietary
+  links:
+    website: https://www.adobe.com/products/character-animator.html
+  authors:
+  - Adobe
+  year: 2024
+  tags:
+  - character-animation
+  - mocap
+  - pose-tracking
+  - puppeteering
+  summary: Adobe Character Animator is a real-time performance-based animation application that uses webcam body and face tracking to drive 2D vector and raster character puppets.
+  summary_ja: Adobe Character Animatorは、ウェブカメラによる体や顔のリアルタイムトラッキングを用いて2Dキャラクターパペットを直感的に動かす、パフォーマンスベースのアニメーション制作ツールです。
+  date_added: '2026-12-14'
+  source: agent
 - id: massive-prime-1be236
   title: Massive Prime
   area: animation
@@ -3785,6 +3823,7 @@ entries:
   - sketch-to-render
   summary: An AI design platform offering sketch-to-render capabilities, enabling concept artists and product designers to transform line sketches and 3D wireframes into realistic visual renderings.
   summary_ja: 線画スケッチや3Dワイヤーフレームをリアルなレンダリング画像へと変換するスケッチレンダリング機能を備えたAIデザインプラットフォーム。
+  thumbnail: https://statics3.promeai.pro/site/en/static/SEO/home.jpg
   date_added: '2026-11-06'
   source: agent
 - id: leonardo-ai-elements-0aef24

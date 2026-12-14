@@ -2443,6 +2443,32 @@ entries:
   source: agent
   arxiv_id: '2410.05651'
   repo: vibidsampler/vibid
+- id: vidim-video-interpolation-with-diffusion-models-00cc13
+  title: 'VIDIM: Video Interpolation with Diffusion Models'
+  area: animation
+  task: inbetweening
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2404.01203
+    project: https://vidim-interpolation.github.io/
+  authors:
+  - Siddhant Jain
+  - Daniel Watson
+  - Eric Tabellion
+  - Aleksander Hołyński
+  - Ben Poole
+  - Janne Kontkanen
+  year: 2024
+  tags:
+  - diffusion
+  - frame-interpolation
+  - inbetweening
+  - video-generation
+  summary: A generative video interpolation approach using cascaded diffusion models to synthesize high-fidelity intermediate frames for large and non-linear motions.
+  summary_ja: 段階的拡散モデルを用いて、大きく非線形な動きに対しても高精度な中間フレームを生成するGoogle Researchのビデオフレーム補間手法。
+  date_added: '2026-12-14'
+  source: agent
+  arxiv_id: '2404.01203'
 - id: amt-all-pairs-multi-field-transforms-for-efficient-frame-int-cbcab6
   title: 'AMT: All-Pairs Multi-Field Transforms for Efficient Frame Interpolation'
   area: animation
@@ -2498,6 +2524,28 @@ entries:
   source: agent
   arxiv_id: '2309.16643'
   repo: lisiyao21/animeinbet
+- id: biformer-bilateral-motion-estimation-via-bilateral-transform-24d2f6
+  title: 'BiFormer: Bilateral Motion Estimation via Bilateral Transformer for 4K Video Frame Interpolation'
+  area: animation
+  task: inbetweening
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2304.02225
+  authors:
+  - Junheum Park
+  - Jintae Kim
+  - Chang-Su Kim
+  year: 2023
+  tags:
+  - 4k
+  - frame-interpolation
+  - motion-estimation
+  - transformer
+  summary: A 4K video frame interpolation network featuring a bilateral transformer architecture for coarse-to-fine bilateral motion estimation and frame synthesis.
+  summary_ja: 双方向トランスフォーマーを用いて高精度な大域運動推定と局所修正を行い、4K高解像度動画の補間を実現するネットワーク。
+  date_added: '2026-12-14'
+  source: agent
+  arxiv_id: '2304.02225'
 - id: bridging-the-gap-sketch-aware-interpolation-network-for-high-61a5e5
   title: 'Bridging the Gap: Sketch-Aware Interpolation Network for High-Quality Animation Sketch Inbetweening'
   area: animation
@@ -2771,6 +2819,29 @@ entries:
   date_added: '2026-08-17'
   source: agent
   repo: n00mkrad/flowframes
+- id: deep-sketch-guided-cartoon-video-inbetweening-bc6668
+  title: Deep Sketch-guided Cartoon Video Inbetweening
+  area: animation
+  task: inbetweening
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2008.04149
+  authors:
+  - Xiaoyu Li
+  - Bo Zhang
+  - Jing Liao
+  - Pedro V. Sander
+  year: 2020
+  tags:
+  - cartoon-animation
+  - frame-interpolation
+  - inbetweening
+  - sketch-guided
+  summary: An animation inbetweening framework that propagates color information from boundary keyframes guided by user-supplied stroke sketches.
+  summary_ja: ユーザー指定のスケッチ線をガイドとして、両端のキーフレームからカラー情報を伝播させ中間アニメーションフレームを生成するフレームワーク。
+  date_added: '2026-12-14'
+  source: agent
+  arxiv_id: '2008.04149'
 - id: flavr-flow-agnostic-video-representations-for-fast-frame-int-67a5f3
   title: 'FLAVR: Flow-Agnostic Video Representations for Fast Frame Interpolation'
   area: animation
@@ -4506,6 +4577,29 @@ entries:
   date_added: '2026-07-13'
   source: agent
   arxiv_id: '2309.11351'
+- id: drop-dynamics-responses-from-human-motion-prior-and-projecti-27e09c
+  title: 'DROP: Dynamics Responses from Human Motion Prior and Projective Dynamics'
+  area: animation
+  task: physics-animation
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2309.13742
+  authors:
+  - Yifeng Jiang
+  - Jungdam Won
+  - Yuting Ye
+  - C. Karen Liu
+  year: 2023
+  tags:
+  - motion-prior
+  - physics-animation
+  - physics-simulation
+  - projective-dynamics
+  summary: DROP combines kinematics-based human motion diffusion priors with Projective Dynamics simulation to synthesize physically responsive character movements under environmental perturbations without requiring reinforcement learning policy retraining.
+  summary_ja: DROPは、キネマティクスベースの人体運動ディフュージョン事前分布とProjective Dynamicsシミュレーションを組み合わせ、強化学習ポリシーの再学習を必要とせずに、環境摂動に追従する物理的応答アニメーションを合成します。
+  date_added: '2026-12-14'
+  source: agent
+  arxiv_id: '2309.13742'
 - id: insactor-instruction-driven-physics-based-characters-7afbda
   title: 'InsActor: Instruction-driven Physics-based Characters'
   area: animation
@@ -6153,6 +6247,30 @@ entries:
   date_added: '2026-10-05'
   source: agent
   repo: genesis-embodied-ai/genesis-world
+- id: humanoidbench-simulated-humanoid-benchmark-for-whole-body-lo-45df58
+  title: 'HumanoidBench: Simulated Humanoid Benchmark for Whole-Body Locomotion and Manipulation'
+  area: animation
+  task: procedural-animation
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2403.10506
+  authors:
+  - Carmelo Sferrazza
+  - Dun-Ming Huang
+  - Xingyu Lin
+  - Youngwoon Lee
+  - Pieter Abbeel
+  year: 2024
+  tags:
+  - benchmark
+  - humanoid-control
+  - physics-simulation
+  - reinforcement-learning
+  summary: HumanoidBench is a high-dimensional simulated benchmark designed for training and evaluating whole-body humanoid locomotion, athletic behaviors, and procedural interaction skills in physics engines.
+  summary_ja: 物理エンジン上でヒューマノイドキャラクターの全身運動、アジャイルな歩行、環境インタラクション動作の学習および評価を行うためのハイディメンショナルなベンチマーク環境。
+  date_added: '2026-12-14'
+  source: agent
+  arxiv_id: '2403.10506'
 - id: learning-uniformly-distributed-embedding-clusters-of-stylist-88f4dd
   title: Learning Uniformly Distributed Embedding Clusters of Stylistic Skills for Physically Simulated Characters
   area: animation
