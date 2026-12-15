@@ -1272,6 +1272,7 @@ entries:
   - vst
   summary: An AI-based singing voice synthesis software developed by Techno-Speech, offering high-quality, realistic vocal generation with VSTi compatibility for DAW integration.
   summary_ja: テクノスピーチ社が開発したAI歌声合成ソフトウェア。DAWと連携可能なVSTiプラグインに対応し、極めてリアルで高品質なボーカル生成を提供します。
+  thumbnail: https://voisona.com/static/img/ogp.jpg
   date_added: '2026-06-13'
   source: agent
 - id: cevio-ai-55b690

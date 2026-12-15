@@ -12625,6 +12625,26 @@ entries:
   date_added: '2026-07-28'
   source: agent
   arxiv_id: '2411.17698'
+- id: yingsound-978d7a
+  title: YingSound
+  area: audio
+  task: sfx-foley
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2412.09168
+  authors:
+  - GiAnt AI Lab
+  year: 2024
+  tags:
+  - foley
+  - sfx
+  - sound-generation
+  - video-to-audio
+  summary: YingSound is a video-guided sound effect generation model that employs multimodal Chain-of-Thought controls to synthesize precise, synchronized foley and sound effects from video frames and text prompts in few-shot settings.
+  summary_ja: YingSoundは、マルチモーダルChain-of-Thought制御を用いて少量の学習データから動画フレームやテキストに正確に同期した効果音やフーレー音を生成するVideo-Guided Sound Effectモデルです。
+  date_added: '2026-12-15'
+  source: agent
+  arxiv_id: '2412.09168'
 - id: audiobox-c86a31
   title: Audiobox
   area: audio
