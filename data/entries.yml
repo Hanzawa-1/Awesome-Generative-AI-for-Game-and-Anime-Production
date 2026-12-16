@@ -22851,6 +22851,29 @@ entries:
   source: agent
   arxiv_id: '2511.22171'
   repo: bunnysocrazy/brepgpt
+- id: cad-coder-3820b6
+  title: CAD-Coder
+  area: gen-3d
+  task: cad
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2505.08686
+  authors:
+  - Changqi He
+  - Shuhan Zhang
+  - Liguo Zhang
+  - Jiajun Miao
+  year: 2025
+  tags:
+  - cad
+  - code-generation
+  - text-to-cad
+  - vlm
+  summary: A vision-language framework that converts natural language and visual instructions into executable Python script code to generate editable CAD files.
+  summary_ja: 自然言語や視覚的指示を実行可能なPythonスクリプトコードに変換し、編集可能なCADファイルを生成する視覚言語モデルフレームワーク。
+  date_added: '2026-12-16'
+  source: agent
+  arxiv_id: '2505.08686'
 - id: cad-coder-cd34f7
   title: CAD-Coder
   area: gen-3d
@@ -23471,6 +23494,32 @@ entries:
   date_added: '2026-08-26'
   source: agent
   repo: earthtojake/text-to-cad
+- id: text2cad-6b2f90
+  title: Text2CAD
+  area: gen-3d
+  task: cad
+  kind: oss
+  links:
+    github: https://github.com/SadilKhan/Text2CAD
+    paper: https://proceedings.neurips.cc/paper_files/paper/2024/file/0e5b96f97c1813bb75f6c28532c2ecc7-Paper-Conference.pdf
+  authors:
+  - Mohammad Sadil Khan
+  - Sankalp Sinha
+  - Talha Uddin Sheikh
+  - Didier Stricker
+  - Muhammad Zeshan Afzal
+  year: 2024
+  tags:
+  - cad
+  - neurips
+  - parametric-cad
+  - text-to-cad
+  summary: An AI framework presented at NeurIPS 2024 that generates sequential parametric CAD models from beginner-to-expert level text prompts.
+  summary_ja: 初心者からエキスパートレベルまでの自然言語プロンプトからパラメトリックなCADモデルシーケンスを生成するNeurIPS 2024発表のAIフレームワーク。
+  thumbnail: https://opengraph.githubassets.com/1/sadilkhan/text2cad
+  date_added: '2026-12-16'
+  source: agent
+  repo: sadilkhan/text2cad
 - id: text2cad-880d8e
   title: Text2CAD
   area: gen-3d

@@ -6447,6 +6447,7 @@ entries:
   - video-to-video
   summary: Runway AI Video Editor provides text-guided generative video editing capabilities, including video inpainting, background replacement, scene relighting, and object removal for creative video workflows.
   summary_ja: Runway AI Video Editorは、テキスト指示による生成的な動画編集機能を提供し、インペインティング、背景置換、リライティング、オブジェクト除去をサポートします。
+  thumbnail: https://d3phaj0sisr2ct.cloudfront.net/site/assets/homepage-og-card-v4.png
   date_added: '2026-11-08'
   source: agent
 - id: runway-gen-3-alpha-video-editing-tools-5eeb53
