@@ -28775,6 +28775,32 @@ entries:
   source: agent
   arxiv_id: '2603.29089'
   repo: princeton-computational-imaging/worldflow3d
+- id: worldmesh-generating-navigable-multi-room-3d-scenes-via-mesh-02f12c
+  title: 'WorldMesh: Generating Navigable Multi-Room 3D Scenes via Mesh-Conditioned Image Diffusion'
+  area: gen-3d
+  task: scene-generation
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2603.22972
+    github: https://github.com/mschneider456/worldmesh
+    paper: https://arxiv.org/pdf/2603.22972
+  authors:
+  - Mathias Schneider
+  - Angela Dai
+  - Matthias Nießner
+  year: 2026
+  tags:
+  - 3d-scene
+  - gaussian-splatting
+  - mesh-conditioned
+  - multi-room
+  summary: A geometry-first 3D scene generation framework that creates navigable multi-room environments by combining coarse mesh scaffolds with mesh-conditioned image diffusion and 3D Gaussian Splatting.
+  summary_ja: メッシュスキャフォールドと条件付き画像拡散、3D Gaussian Splattingを組み合わせて、探索可能なマルチルーム3D環境を構築するジオメトリ優先の3Dシーン生成フレームワーク。
+  thumbnail: https://opengraph.githubassets.com/1/mschneider456/worldmesh
+  date_added: '2026-12-17'
+  source: agent
+  arxiv_id: '2603.22972'
+  repo: mschneider456/worldmesh
 - id: bloomscene-2eb391
   title: BloomScene
   area: gen-3d
@@ -29248,6 +29274,33 @@ entries:
   source: agent
   arxiv_id: '2509.14981'
   repo: manycore-research/spatialgen
+- id: videoscene-distilling-video-diffusion-model-to-generate-3d-s-cfaf43
+  title: 'VideoScene: Distilling Video Diffusion Model to Generate 3D Scenes in One Step'
+  area: gen-3d
+  task: scene-generation
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2504.01956
+    github: https://github.com/THU-SI/VideoScene
+    paper: https://arxiv.org/pdf/2504.01956
+  authors:
+  - Hanyang Wang
+  - Fangfu Liu
+  - Jiawei Chi
+  - Yueqi Duan
+  year: 2025
+  tags:
+  - 3d-scene
+  - distillation
+  - one-step
+  - video-diffusion
+  summary: A framework that distills video diffusion models into a one-step generator for rapid 3D scene synthesis. By capturing spatiotemporal camera-conditioned priors, it bridges video generation and 3D scene reconstruction with single-step inference.
+  summary_ja: 動画拡散モデルを1ステップ生成器に蒸留し、高速な3Dシーン合成を実現するフレームワーク。カメラ条件付きの時空間事前分布を活用し、1ステップ推論で3Dシーンを構築する。
+  thumbnail: https://opengraph.githubassets.com/1/thu-si/videoscene
+  date_added: '2026-12-17'
+  source: agent
+  arxiv_id: '2504.01956'
+  repo: thu-si/videoscene
 - id: worldgrow-376a34
   title: WorldGrow
   area: gen-3d
@@ -30442,6 +30495,34 @@ entries:
   source: agent
   arxiv_id: '2510.11712'
   repo: insta360-research-team/dit360
+- id: jopano-3dcc7d
+  title: JoPano
+  area: gen-3d
+  task: skybox-panorama
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2512.06885
+    github: https://github.com/VIPL-GENUN/JoPano
+  authors:
+  - Wancheng Feng
+  - Chen An
+  - Zhenliang He
+  - Meina Kan
+  - Shiguang Shan
+  - Lukun Wang
+  year: 2025
+  tags:
+  - '360'
+  - autoregressive
+  - panorama
+  - skybox
+  summary: A unified panorama generation framework supporting text-to-panorama and view-to-panorama synthesis through joint modeling across cubemap faces to eliminate geometric distortion.
+  summary_ja: キューブマップの面間を結合モデリングすることで幾何学的歪みを排除し、テキストからパノラマおよび視点からのパノラマ合成を両立する統合パノラマ生成フレームワーク。
+  thumbnail: https://opengraph.githubassets.com/1/vipl-genun/jopano
+  date_added: '2026-12-17'
+  source: agent
+  arxiv_id: '2512.06885'
+  repo: vipl-genun/jopano
 - id: look-beyond-two-stage-scene-view-generation-via-panorama-and-397eae
   title: 'Look Beyond: Two-Stage Scene View Generation via Panorama and Video Diffusion'
   area: gen-3d
@@ -30701,6 +30782,30 @@ entries:
   source: agent
   arxiv_id: '2502.14799'
   repo: littlewhitesea/text-driven-pano-gen
+- id: videopanda-481552
+  title: VideoPanda
+  area: gen-3d
+  task: skybox-panorama
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2504.11389
+  authors:
+  - Jia-Wei Liu
+  - Jia-Wang Bian
+  - Jiahui Huang
+  - Sanja Fidler
+  - Zian Wang
+  year: 2025
+  tags:
+  - '360'
+  - diffusion
+  - panorama
+  - video-generation
+  summary: A video diffusion framework augmented with multi-view attention for generating immersive, consistent 360-degree panoramic videos from text prompts or single-view video inputs.
+  summary_ja: マルチビューアテンションを取り入れ、テキストプロンプトや単一ビュービデオ入力から没入型かつ一貫性のある360度パノラマ動画を生成するビデオ拡散フレームワーク。
+  date_added: '2026-12-17'
+  source: agent
+  arxiv_id: '2504.11389'
 - id: what-makes-for-text-to-360-degree-panorama-generation-with-s-cd8008
   title: What Makes for Text to 360-degree Panorama Generation with Stable Diffusion? (UniPano)
   area: gen-3d
@@ -32758,6 +32863,34 @@ entries:
   date_added: '2026-09-24'
   source: agent
   arxiv_id: '2412.04470'
+- id: dreamcraft3d-4c56e9
+  title: DreamCraft3D
+  area: gen-3d
+  task: text-to-3d
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2310.16818
+    github: https://github.com/deepseek-ai/DreamCraft3D
+  authors:
+  - Jingxiang Sun
+  - Bo Zhang
+  - Ruizhi Shao
+  - Lizhen Wang
+  - Wen Liu
+  - Zhenda Xie
+  - Yebin Liu
+  year: 2023
+  tags:
+  - diffusion-prior
+  - geometry-sculpting
+  - text-to-3d
+  summary: A hierarchical text-to-3D generation framework using a bootstrapped score distillation sampling strategy for coherent 3D geometry sculpting and photorealistic texture boosting.
+  summary_ja: ブートストラップ型スコア蒸留サンプリング戦略を用いて、一貫性のある3D形状のスカルプティングとリアルなテクスチャ強化を実現する階層的Text-to-3D生成フレームワーク。
+  thumbnail: https://opengraph.githubassets.com/1/deepseek-ai/dreamcraft3d
+  date_added: '2026-12-17'
+  source: agent
+  arxiv_id: '2310.16818'
+  repo: deepseek-ai/dreamcraft3d
 - id: fantasia3d-ac4952
   title: Fantasia3D
   area: gen-3d
@@ -35250,6 +35383,32 @@ entries:
   date_added: '2026-07-09'
   source: agent
   repo: guoriyue/lora-mix
+- id: nova-3d-non-overlapped-views-for-3d-anime-character-reconstr-39f816
+  title: 'NOVA-3D: Non-overlapped Views for 3D Anime Character Reconstruction'
+  area: image-2d
+  task: anime-character-design
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2405.12505
+  authors:
+  - Hongsheng Wang
+  - Nanjie Yao
+  - Xinrui Zhou
+  - Shengyu Zhang
+  - Huahao Xu
+  - Fei Wu
+  - Feng Lin
+  year: 2024
+  tags:
+  - 3d-reconstruction
+  - anime
+  - character-sheet
+  - concept-art
+  summary: NOVA-3D addresses the generation and reconstruction of 3D anime characters specifically from non-overlapped 2D front and back concept design sheets standard in animation production.
+  summary_ja: アニメ制作現場で用いられる重なりのない正面・背面デザイン画（キャラ設定図）から3Dアニメキャラクターを再構成するアプローチ。
+  date_added: '2026-12-17'
+  source: agent
+  arxiv_id: '2405.12505'
 - id: novelai-diffusion-v3-technical-report-6f412b
   title: NovelAI Diffusion V3 Technical Report
   area: image-2d

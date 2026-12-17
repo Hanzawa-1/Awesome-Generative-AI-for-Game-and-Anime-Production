@@ -2889,6 +2889,24 @@ entries:
   thumbnail: https://www.bitethebytes.com/assets/og/og-world-creator.jpg
   date_added: '2026-06-25'
   source: agent
+- id: rodin-b2c49e
+  title: Rodin
+  area: gen-3d
+  task: text-to-3d
+  kind: proprietary
+  links:
+    website: https://hyper3d.ai/
+  year: 2024
+  tags:
+  - game-ready
+  - pbr-materials
+  - proprietary
+  - text-to-3d
+  summary: A commercial AI 3D model generator by Deemos Technologies that transforms text prompts and images into production-ready 3D assets with clean mesh topology and PBR materials.
+  summary_ja: Deemos Technologiesが提供する商用AI 3Dモデルジェネレーター。テキストプロンプトや画像から、整ったメッシュトポロジーとPBRマテリアルを備えた制作対応3Dアセットを速やかに生成する。
+  thumbnail: https://storage.deemos.dev/features/agentic/b7faa93dd63010643d74db337da0f2ee03b365ea.webp
+  date_added: '2026-12-17'
+  source: agent
 - id: sloyd-ai-466359
   title: Sloyd AI
   area: gen-3d
