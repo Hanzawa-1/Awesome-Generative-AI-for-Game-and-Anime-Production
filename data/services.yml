@@ -3484,6 +3484,22 @@ entries:
   thumbnail: https://storyblok-cdn.photoroom.com/f/191576/2400x1260/5c12e4c46c/photoroom-og-generic.webp/m/1200x0/filters:format(jpeg):quality(80):no_upscale()
   date_added: '2026-08-21'
   source: agent
+- id: cleanup-pictures-ceedc5
+  title: Cleanup.pictures
+  area: image-2d
+  task: image-editing
+  kind: proprietary
+  links:
+    website: https://cleanup.pictures/
+  tags:
+  - inpainting
+  - object-removal
+  - web-tool
+  summary: A web-based commercial object removal tool powered by AI inpainting, allowing users to quickly erase unwanted objects, text, defects, or people from photos.
+  summary_ja: AIインペインティング技術を活用し、写真から不要な人物やオブジェクト、文字、傷などを素早く消去できるWebベースの商用編集ツール。
+  thumbnail: https://cleanup.pictures/preview.jpg
+  date_added: '2026-12-18'
+  source: agent
 - id: clip-studio-paint-ai-colorize-b7e89d
   title: Clip Studio Paint AI Colorize
   area: image-2d

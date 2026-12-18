@@ -37979,6 +37979,35 @@ entries:
   date_added: '2026-06-13'
   source: agent
   repo: alimama-creative/flux-controlnet-inpainting
+- id: hq-edit-40a7bf
+  title: HQ-Edit
+  area: image-2d
+  task: image-editing
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2404.09990
+    project: https://thefllood.github.io/HQEdit_web/
+    paper: https://arxiv.org/pdf/2404.09990
+  authors:
+  - Mude Hui
+  - Siwei Yang
+  - Bingchen Zhao
+  - Yichun Shi
+  - Heng Wang
+  - Peng Wang
+  - Yuyin Zhou
+  - Cihang Xie
+  year: 2024
+  tags:
+  - diffusion
+  - gpt-4v
+  - image-editing
+  - instruction-tuning
+  summary: A framework and high-quality dataset of 200k edit pairs generated via GPT-4V and DALL-E 3, enabling precise text-guided visual editing and attribute manipulation.
+  summary_ja: GPT-4VとDALL-E 3を組み合わせて構築された約20万件の高品質な指示ベース画像編集データセットおよび手法。テキストプロンプトに応じた緻密な視覚的編集を実現する。
+  date_added: '2026-12-18'
+  source: agent
+  arxiv_id: '2404.09990'
 - id: ic-light-19f1b8
   title: IC-Light
   area: image-2d
@@ -40439,6 +40468,30 @@ entries:
   source: agent
   arxiv_id: '2404.07987'
   repo: liming-ai/controlnet_plus_plus
+- id: haifit-human-to-ai-fashion-image-translation-32d8e1
+  title: 'HAIFIT: Human-to-AI Fashion Image Translation'
+  area: image-2d
+  task: sketch-to-image
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2403.08651
+    paper: https://arxiv.org/pdf/2403.08651
+  authors:
+  - Jianan Jiang
+  - Xinglin Li
+  - Weiren Yu
+  - Di Wu
+  year: 2024
+  tags:
+  - fashion
+  - image-synthesis
+  - sketch-to-image
+  - stroke-preservation
+  summary: A cross-modal sketch-to-image framework that preserves fine stroke details and texture nuances to turn fashion and garment sketches into realistic rendered clothing images.
+  summary_ja: ストロークやテクスチャの細部を保持しながら、ファッションや衣装のスケッチからリアルなレンダリング画像を生成するクロスモーダルSketch-to-Image手法。
+  date_added: '2026-12-18'
+  source: agent
+  arxiv_id: '2403.08651'
 - id: it-s-all-about-your-sketch-democratising-sketch-control-in-d-ca978e
   title: 'It''s All About Your Sketch: Democratising Sketch Control in Diffusion Models'
   area: image-2d
@@ -40542,6 +40595,27 @@ entries:
   date_added: '2026-11-20'
   source: agent
   repo: kaist-cvml/scribble-guided-diffusion
+- id: scribblearchitect-954515
+  title: ScribbleArchitect
+  area: image-2d
+  task: sketch-to-image
+  kind: oss
+  links:
+    github: https://github.com/s-du/ScribbleArchitect
+  authors:
+  - s-du
+  year: 2024
+  tags:
+  - controlnet
+  - scribble
+  - sketch-to-image
+  - stable-diffusion
+  summary: An interactive application that transforms rough scribbles into detailed design renders using Stable Diffusion, ControlNet Scribble, and IP-Adapter conditioning.
+  summary_ja: ラフな落書きスケッチからStable Diffusion、ControlNet Scribble、IP-Adapterを組み合わせて詳細なデザインレンダリングを生成するインタラクティブツール。
+  thumbnail: https://opengraph.githubassets.com/1/s-du/scribblearchitect
+  date_added: '2026-12-18'
+  source: agent
+  repo: s-du/scribblearchitect
 - id: sketch-guided-image-inpainting-with-partial-discrete-diffusi-1444c1
   title: Sketch-guided Image Inpainting with Partial Discrete Diffusion Process
   area: image-2d
@@ -41223,6 +41297,27 @@ entries:
   source: agent
   arxiv_id: '2506.09916'
   repo: tilemahosaravanis/only-style
+- id: scadapter-069eea
+  title: SCAdapter
+  area: image-2d
+  task: style-transfer-lora
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2512.12963
+  authors:
+  - Tuan-Anh Trinh
+  - Viet-Anh Nguyen
+  year: 2025
+  tags:
+  - adapter
+  - clip
+  - diffusion
+  - style-transfer
+  summary: SCAdapter disentangles content and style representations within diffusion models using CLIP image space and style-transfer consistency objectives, enabling photo-realistic style adaptation without content artifact leakage.
+  summary_ja: SCAdapterは、CLIP画像空間とスタイル転送整合性損失を用いて拡散モデル内のコンテンツとスタイル表現を分離し、不要なコンテンツの漏れを防ぎながら高精度なスタイル適応を実現する手法です。
+  date_added: '2026-12-18'
+  source: agent
+  arxiv_id: '2512.12963'
 - id: splitflux-learning-to-decouple-content-and-style-from-a-sing-18639b
   title: 'SplitFlux: Learning to Decouple Content and Style from a Single Image'
   area: image-2d
@@ -41442,6 +41537,27 @@ entries:
   date_added: '2026-06-26'
   source: agent
   repo: modelscope/diffsynth-studio
+- id: hicast-ea11d2
+  title: HiCAST
+  area: image-2d
+  task: style-transfer-lora
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2401.05870
+  authors:
+  - Haohan Wang
+  - Jian Zhang
+  year: 2024
+  tags:
+  - adapter
+  - arbitrary-style
+  - diffusion
+  - style-transfer
+  summary: HiCAST is an adapter-enhanced diffusion framework for arbitrary style transfer that injects reference artistic features while maintaining structural content fidelity across images and video frames.
+  summary_ja: HiCASTは、アダプター強化型拡散モデルを用いた任意スタイル転送フレームワークであり、画像や動画フレーム間で構造的コンテンツの忠実性を維持しつつ参照アートのスタイル特徴を注入します。
+  date_added: '2026-12-18'
+  source: agent
+  arxiv_id: '2401.05870'
 - id: implicit-style-content-separation-using-b-lora-3a2a30
   title: Implicit Style-Content Separation using B-LoRA
   area: image-2d
@@ -42279,6 +42395,25 @@ entries:
   source: agent
   arxiv_id: '2412.03017'
   repo: csslc/pisa-sr
+- id: s3diff-1083da
+  title: S3Diff
+  area: image-2d
+  task: super-resolution
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2409.17058
+    paper: https://arxiv.org/pdf/2409.17058
+  year: 2024
+  tags:
+  - diffusion
+  - one-step
+  - sd-turbo
+  - super-resolution
+  summary: A single-step diffusion super-resolution model leveraging generative priors from SD-Turbo to achieve real-world image restoration with low inference latency.
+  summary_ja: SD-Turboの生成事前知識を活用し、低い推論遅延で高精細な実世界画像復元を実現する1ステップ拡散超解像モデル。
+  date_added: '2026-12-18'
+  source: agent
+  arxiv_id: '2409.17058'
 - id: sed-1eff71
   title: SeD
   area: image-2d
