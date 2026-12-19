@@ -5050,6 +5050,26 @@ entries:
   thumbnail: https://www.clipstudio.net/view/img/common/logo/ogp/ogp_en_202603.jpg?0006
   date_added: '2026-06-13'
   source: agent
+- id: clip-studio-paint-screentone-tools-74d783
+  title: Clip Studio Paint (Screentone Tools)
+  area: manga
+  task: screentone
+  kind: proprietary
+  links:
+    website: https://www.clipstudio.net/en/
+  authors:
+  - CELSYS
+  year: 2012
+  tags:
+  - celsys
+  - clip-studio
+  - manga
+  - screentone
+  summary: Industry-standard digital painting software widely used for professional manga production, providing procedural screentone layer creation, line-frequency adjustments, tone scraping, and halftone pattern masks.
+  summary_ja: プロの漫画制作で広く利用されている業界標準のデジタル作画ソフト。動的なスクリーントーンレイヤーの生成、線数や角度の調整、トーン削り、模様トーンなどの機能を備える。
+  thumbnail: https://www.clipstudio.net/view/img/common/logo/ogp/ogp_en_202603.jpg?0008
+  date_added: '2026-12-19'
+  source: agent
 - id: game-localizer-ai-96392b
   title: game-localizer.ai
   area: text-design
@@ -5402,6 +5422,23 @@ entries:
   summary_ja: インタラクティブなストーリーテリングやゲームシナリオ執筆のための、共同編集対応のクラウド型ビジュアルナラティブデザインプラットフォーム。コンテンツ生成、分類、品質保証を行う統合AIアシスタントを搭載し、Unity、Unreal、Godot向けのネイティブインテグレーションを提供します。
   thumbnail: https://arcweave.com/images/meta-cover.png
   date_added: '2026-06-27'
+  source: agent
+- id: hidden-door-3d8c2c
+  title: Hidden Door
+  area: text-design
+  task: narrative-quest
+  kind: proprietary
+  links:
+    website: https://www.hiddendoor.co/
+  year: 2024
+  tags:
+  - narrative
+  - procedural
+  - quest
+  - rpg
+  summary: Hidden Door is a narrative AI platform that transforms world lore and fictional IP into procedurally generated interactive quests, dynamic storytelling, and roleplaying experiences for digital games.
+  summary_ja: Hidden Doorは、世界観やIPの設定資料をプロシージャルに生成されたインタラクティブなクエストや動的な物語体験へと変換するナラティブAIプラットフォームです。
+  date_added: '2026-12-19'
   source: agent
 - id: rpggo-661074
   title: RPGGO

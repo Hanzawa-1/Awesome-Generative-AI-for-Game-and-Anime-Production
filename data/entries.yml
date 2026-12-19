@@ -46483,6 +46483,33 @@ entries:
   date_added: '2026-11-14'
   source: agent
   arxiv_id: '2611.06010'
+- id: expressive-subtitle-translation-llm-7ad51a
+  title: Expressive Subtitle Translation LLM
+  area: text-design
+  task: localization
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2602.01068
+    paper: https://arxiv.org/pdf/2602.01068
+  authors:
+  - Chaoqun Cui
+  - Shijing Wang
+  - Liangbin Huang
+  - Qingqing Gu
+  - Zhaolong Huang
+  - Xiao Zeng
+  - Wenji Mao
+  year: 2026
+  tags:
+  - llm
+  - localization
+  - subtitle
+  - translation
+  summary: Proposes an adaptive local preference optimization approach to train expressive and vivid large language models for domain-customized visual media subtitle translation.
+  summary_ja: 映像メディアの字幕翻訳に向けて、表現豊かで生き生きとしたテキストを出力するよう大規模言語モデルを適応的ローカル選好最適化で学習する手法。
+  date_added: '2026-12-19'
+  source: agent
+  arxiv_id: '2602.01068'
 - id: game-localizer-9e06a9
   title: Game Localizer
   area: text-design
@@ -48678,6 +48705,35 @@ entries:
   date_added: '2026-09-26'
   source: agent
   arxiv_id: '2405.13042'
+- id: unbounded-a-generative-infinite-game-of-character-life-simul-e45628
+  title: 'Unbounded: A Generative Infinite Game of Character Life Simulation'
+  area: text-design
+  task: narrative-quest
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2410.18975
+    project: https://generative-infinite-game.github.io/
+    paper: https://arxiv.org/pdf/2410.18975
+  authors:
+  - Jialu Li
+  - Yuanzhen Li
+  - Neal Wadhwa
+  - Yael Pritch
+  - David E. Jacobs
+  - Michael Rubinstein
+  - Mohit Bansal
+  - Nataniel Ruiz
+  year: 2024
+  tags:
+  - interactive-storytelling
+  - llm
+  - narrative
+  - quest
+  summary: Unbounded introduces a generative infinite game framework where a specialized distilled LLM dynamically generates open-ended game mechanics, narratives, and character interactions in real-time.
+  summary_ja: Unboundedは、蒸留された軽量LLMがリアルタイムでオープンエンドなゲームメカニクス、物語、キャラクターのやり取りを動的に生成する、生成型インフィニットゲームのフレームワークです。
+  date_added: '2026-12-19'
+  source: agent
+  arxiv_id: '2410.18975'
 - id: what-if-exploring-branching-narratives-by-meta-prompting-lar-a697c1
   title: 'WHAT-IF: Exploring Branching Narratives by Meta-Prompting Large Language Models'
   area: text-design
