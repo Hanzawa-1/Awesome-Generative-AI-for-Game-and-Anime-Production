@@ -51641,6 +51641,27 @@ entries:
   source: seed
   arxiv_id: '2311.15127'
   repo: stability-ai/generative-models
+- id: rotoai-1e2dd9
+  title: RotoAI
+  area: video
+  task: rotoscoping
+  kind: oss
+  links:
+    github: https://github.com/sPappalard/RotoAI
+  authors:
+  - '"Salvatore Pappalardo"'
+  year: 2026
+  tags:
+  - gui
+  - rotoscoping
+  - sam2
+  - video-segmentation
+  summary: RotoAI is an open-source studio application for prompt-driven video segmentation and rotoscoping powered by SAM 2 and Grounding DINO.
+  summary_ja: RotoAIは、SAM 2とGrounding DINOをベースにした、プロンプト駆動で動画のセグメンテーションやロトスコープを行えるオープンソースのスタジオツールです。
+  thumbnail: https://opengraph.githubassets.com/1/spappalard/rotoai
+  date_added: '2026-12-20'
+  source: agent
+  repo: spappalard/rotoai
 - id: sam2matting-fbcffa
   title: SAM2Matting
   area: video
@@ -51667,6 +51688,34 @@ entries:
   source: agent
   arxiv_id: '2606.27339'
   repo: fudancvl/sam2matting
+- id: snapmat-bd333b
+  title: SnapMat
+  area: video
+  task: rotoscoping
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2611.37667
+    website: https://snapmat.github.io/
+  authors:
+  - '"Shijun Li"'
+  - '"Yixin Yang"'
+  - '"Yiheng Lin"'
+  - '"Siyu Jiao"'
+  - '"Zixin Ma"'
+  - '"Yao Zhao"'
+  - '"Yunchao Wei"'
+  year: 2026
+  tags:
+  - 4k-matting
+  - sam2
+  - sparse-refinement
+  - video-matting
+  summary: SnapMat is a native-resolution video matting framework that uses context-guided sparse refinement and SAM 2 propagation to extract high-quality alpha mattes from 4K videos efficiently.
+  summary_ja: SnapMatは、コンテキストガイド型のスパース精細化とSAM 2の伝播技術を組み合わせ、4K動画から効率的かつ高精度にアルファマットを抽出するフレームワークです。
+  thumbnail: https://snapmat.github.io/assets/snapmat-apple-touch.png?v=snapmat-s
+  date_added: '2026-12-20'
+  source: agent
+  arxiv_id: '2611.37667'
 - id: videomama-482767
   title: VideoMaMa
   area: video
@@ -53948,6 +53997,26 @@ entries:
   source: agent
   arxiv_id: '2405.20325'
   repo: francis-rings/motionfollower
+- id: movie-e3b380
+  title: MoViE
+  area: video
+  task: video-editing
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2412.06578
+  authors:
+  - '"MoViE Team"'
+  year: 2024
+  tags:
+  - diffusion
+  - distillation
+  - mobile
+  - video-editing
+  summary: A mobile-optimized video editing framework using a compact autoencoder and one-step adversarial distillation to perform fast, controllable video editing directly on mobile devices.
+  summary_ja: 軽量オートエンコーダと1ステップ敵対的蒸留を用いて、モバイル端末上で直接高速かつ制御可能な動画編集を行うモバイル最適化動画編集フレームワーク。
+  date_added: '2026-12-20'
+  source: agent
+  arxiv_id: '2412.06578'
 - id: re-attentional-controllable-video-diffusion-editing-a79230
   title: Re-Attentional Controllable Video Diffusion Editing
   area: video
