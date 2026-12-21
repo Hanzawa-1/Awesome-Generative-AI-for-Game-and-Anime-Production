@@ -1829,6 +1829,31 @@ entries:
   source: agent
   arxiv_id: '2406.17256'
   repo: jhlew/momo
+- id: non-linear-motion-from-two-frames-cubic-hermite-trajectories-6d4157
+  title: 'Non-Linear Motion from Two Frames: Cubic Hermite Trajectories for Video Frame Interpolation'
+  area: animation
+  task: inbetweening
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2611.34143
+    paper: https://arxiv.org/pdf/2611.34143
+  authors:
+  - Md Rifat Ur Rahman
+  - Md Abtahi Majeed Chowdhury
+  - Md Sakib Hossain Shovon
+  - Jaesik Choi
+  - Mohammad Ali Moni
+  year: 2025
+  tags:
+  - frame-interpolation
+  - hermite
+  - motion-modeling
+  - video-inbetweening
+  summary: Introduces HermiteVFI, replacing traditional linear motion assumptions with pixel-wise continuous cubic Hermite trajectories to accurately interpolate non-linear video motion.
+  summary_ja: 従来の直線的な運動仮定をピクセルごとの連続3次エルミート軌道に置き換え、非線形な映像の動きを正確に補間するHermiteVFI。
+  date_added: '2026-12-21'
+  source: agent
+  arxiv_id: '2611.34143'
 - id: posefuse3d-ki-controllable-human-centric-keyframe-interpolat-96483b
   title: 'PoseFuse3D-KI: Controllable Human-centric Keyframe Interpolation with Generative Prior'
   area: animation
@@ -6427,6 +6452,32 @@ entries:
   source: agent
   arxiv_id: '2305.02195'
   repo: nvlabs/calm
+- id: composite-motion-learning-with-task-control-04a9b0
+  title: Composite Motion Learning with Task Control
+  area: animation
+  task: procedural-animation
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2305.03286
+    github: https://github.com/xupei0610/CompositeMotion
+  authors:
+  - Pei Xu
+  - Xiumin Shang
+  - Victor Zordan
+  - Ioannis Karamouzas
+  year: 2023
+  tags:
+  - character-control
+  - physics-based-animation
+  - reinforcement-learning
+  - task-driven
+  summary: A deep reinforcement learning framework for task-driven motion control of physically simulated characters, learning decoupled body-part motions from multiple reference clips using adversarial discriminators.
+  summary_ja: 敵対的ディスクリミネータを用いて複数の参照クリップから分離された身体部位の動作を学習し、物理シミュレーションされたキャラクターのタスク駆動型動作制御を実現する深層強化学習フレームワーク。
+  thumbnail: https://opengraph.githubassets.com/1/xupei0610/compositemotion
+  date_added: '2026-12-21'
+  source: agent
+  arxiv_id: '2305.03286'
+  repo: xupei0610/compositemotion
 - id: diffmimic-32f80f
   title: DiffMimic
   area: animation
@@ -6510,6 +6561,35 @@ entries:
   date_added: '2026-10-12'
   source: agent
   arxiv_id: '2302.00883'
+- id: interscene-4a10f6
+  title: InterScene
+  area: animation
+  task: procedural-animation
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2308.09036
+    github: https://github.com/liangpan99/InterScene
+  authors:
+  - Liang Pan
+  - Jingbo Wang
+  - Buzhen Huang
+  - Junyu Zhang
+  - Haofan Wang
+  - Xu Tang
+  - Yangang Wang
+  year: 2023
+  tags:
+  - 3d-scene
+  - human-scene-interaction
+  - physics-based-animation
+  - reinforcement-learning
+  summary: A physics-based character control framework using reinforcement learning to synthesize physically plausible, long-term human-scene interactions in multi-object 3D environments.
+  summary_ja: 強化学習を用いて、マルチオブジェクト3D環境において物理的に妥当な長期的な人間とシーンの相互作用動作を合成する物理ベースのキャラクター制御フレームワーク。
+  thumbnail: https://opengraph.githubassets.com/1/liangpan99/interscene
+  date_added: '2026-12-21'
+  source: agent
+  arxiv_id: '2308.09036'
+  repo: liangpan99/interscene
 - id: maaip-multi-agent-adversarial-interaction-priors-72ac7c
   title: 'MAAIP: Multi-Agent Adversarial Interaction Priors'
   area: animation
@@ -8279,6 +8359,36 @@ entries:
   source: agent
   arxiv_id: '2603.15603'
   repo: yangtiming/fast-sam-3d-body
+- id: flowhmr-28dcdc
+  title: FlowHMR
+  area: animation
+  task: video-mocap
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2610.03691
+    github: https://github.com/flowhmr/flowhmr
+  authors:
+  - Zhanke Wang
+  - Chengfeng Zhao
+  - Qing Shuai
+  - Jingzhong Lin
+  - Heng Li
+  - Zeyu Ling
+  - Yuxin Wen
+  - Jing Li
+  year: 2026
+  tags:
+  - 3d-pose
+  - human-mesh-recovery
+  - mocap
+  - smpl
+  summary: A generative flow-based framework for recovering physically plausible 3D human body mesh motion and global trajectory from monocular video inputs.
+  summary_ja: 単眼ビデオ入力から物理的に妥当な3D人体メッシュモーションとグローバルトラジェクトリを復元する生成フローベースのフレームワーク。
+  thumbnail: https://opengraph.githubassets.com/1/flowhmr/flowhmr
+  date_added: '2026-12-21'
+  source: agent
+  arxiv_id: '2610.03691'
+  repo: flowhmr/flowhmr
 - id: mocapanything-v2-2a9248
   title: MoCapAnything V2
   area: animation
