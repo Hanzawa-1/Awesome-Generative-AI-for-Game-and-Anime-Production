@@ -10304,6 +10304,29 @@ entries:
   source: agent
   arxiv_id: '2409.02845'
   repo: karchkha/mt-musicldm
+- id: musicmagus-zero-shot-text-to-music-editing-via-diffusion-mod-399de2
+  title: 'MusicMagus: Zero-Shot Text-to-Music Editing via Diffusion Models'
+  area: audio
+  task: music-bgm
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2402.06178
+    github: https://github.com/ldzhangyx/MusicMagus
+  authors:
+  - Yixiao Zhang
+  year: 2024
+  tags:
+  - audio-editing
+  - diffusion
+  - music-editing
+  - text-to-music
+  summary: A diffusion-based text-to-music framework for fine-grained music editing, enabling genre transfer, instrument modification, and stem manipulation.
+  summary_ja: ジャンル変換、楽器変更、ステム操作などの詳細な音楽編集をテキスト指示で実現する拡散モデルベースの音楽編集フレームワーク。
+  thumbnail: https://opengraph.githubassets.com/1/ldzhangyx/musicmagus
+  date_added: '2026-12-22'
+  source: agent
+  arxiv_id: '2402.06178'
+  repo: ldzhangyx/musicmagus
 - id: sonique-845a53
   title: SONIQUE
   area: audio
@@ -16784,6 +16807,34 @@ entries:
   source: agent
   arxiv_id: '2405.14869'
   repo: yuliangxiu/puzzleavatar
+- id: simavatar-simulation-ready-avatars-with-layered-hair-and-clo-4ad3d1
+  title: 'SimAvatar: Simulation-Ready Avatars with Layered Hair and Clothing'
+  area: characters
+  task: avatar-generation
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2412.09545
+    project: https://nvlabs.github.io/SimAvatar/
+  authors:
+  - Xueting Li
+  - Ye Yuan
+  - Shalini De Mello
+  - Gilles Daviet
+  - Jonathan Leaf
+  - Miles Macklin
+  - Jan Kautz
+  - Umar Iqbal
+  year: 2024
+  tags:
+  - 3d-avatar
+  - gaussian-splatting
+  - metahuman
+  - physics-simulation
+  summary: An NVIDIA framework that generates simulation-ready clothed 3D human avatars with layered hair and clothing from text prompts for physics-based rendering engines.
+  summary_ja: テキストプロンプトからレイヤー化された髪や衣類を持つシミュレーション可能な3Dヒューマンアバターを生成する、NVIDIAのフレームワーク。
+  date_added: '2026-12-22'
+  source: agent
+  arxiv_id: '2412.09545'
 - id: splattingavatar-realistic-real-time-human-avatars-with-mesh-c9ddac
   title: 'SplattingAvatar: Realistic Real-Time Human Avatars with Mesh-Embedded Gaussian Splatting'
   area: characters
