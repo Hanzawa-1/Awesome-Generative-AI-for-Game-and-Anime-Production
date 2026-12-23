@@ -2188,6 +2188,25 @@ entries:
   thumbnail: https://static1.squarespace.com/static/6441e9dfea6ac843d83c1bac/t/6926a7474728d3103ba9938b/1740032356901/MPX+-+Main+Image+-+Social.jpg?format=1500w
   date_added: '2026-10-21'
   source: agent
+- id: meshy-ai-3d-model-editor-f2356c
+  title: Meshy AI 3D Model Editor
+  area: gen-3d
+  task: 3d-editing
+  kind: proprietary
+  links:
+    website: https://www.meshy.ai/
+  authors:
+  - Meshy
+  year: 2024
+  tags:
+  - 3d-editing
+  - mesh-editing
+  - pbr
+  - text-to-3d
+  summary: Meshy is a cloud-based 3D generative AI suite that enables localized mesh editing, retexturing, and multi-format export for game assets and digital 3D models via text instructions.
+  summary_ja: Meshyは、テキスト指示を通じてゲームアセットやデジタル3Dモデルの局所的メッシュ編集、テクスチャ変更、複数フォーマットでのエクスポートを可能にするクラウド型3D生成AIスイートです。
+  date_added: '2026-12-23'
+  source: agent
 - id: spline-3d-editor-ai-agent-a03907
   title: Spline 3D Editor & AI Agent
   area: gen-3d
@@ -2381,6 +2400,24 @@ entries:
   summary_ja: 自然言語のプロンプトから、高精度で完全に編集可能なB-rep CADモデルを生成する、Zoo Design Studioに組み込まれた対話型CADエージェント。
   thumbnail: https://zoo.dev/meta-images/page-zookeeper.png
   date_added: '2026-07-22'
+  source: agent
+- id: zoo-zookeeper-text-to-cad-daf85d
+  title: Zoo Zookeeper (Text-to-CAD)
+  area: gen-3d
+  task: cad
+  kind: proprietary
+  links:
+    website: https://zoo.dev/zookeeper
+  year: 2024
+  tags:
+  - commercial
+  - kcl
+  - parametric
+  - text-to-cad
+  summary: A commercial conversational AI agent and geometry engine platform that generates editable 3D CAD models, STEP files, and KCL code from text prompts.
+  summary_ja: テキストプロンプトから編集可能な3D CADモデル、STEPファイル、およびKCLコードを生成する商用会話型AIエージェントおよび幾何エンジンプラットフォーム。
+  thumbnail: https://zoo.dev/meta-images/page-zookeeper.png
+  date_added: '2026-12-23'
   source: agent
 - id: leo-ai-fd3ab8
   title: Leo AI
@@ -4276,6 +4313,7 @@ entries:
   - web-app
   summary: An online AI-powered manga colorization and translation tool built specifically for manga and comics. It utilizes specialized image models to add rich, consistent colors while preserving original line art and panel layouts, and offers automated translation into over 15 languages.
   summary_ja: 漫画やコミック専用に構築された、AI搭載のオンライン漫画着色・翻訳ツール。特化型画像モデルを利用して、オリジナルの線画やコマ割りを維持しながら豊かで一貫した色を追加し、15以上の言語への自動翻訳機能も提供します。
+  thumbnail: https://mangacolorizer.com/og.png
   date_added: '2026-06-13'
   source: agent
 - id: morph-ai-manga-colorizer-dbfb36

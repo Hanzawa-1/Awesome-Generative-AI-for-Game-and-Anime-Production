@@ -20188,6 +20188,31 @@ entries:
   source: agent
   arxiv_id: '2603.23194'
   repo: zju3dv/physskin
+- id: pis-pose-interpolation-smoothness-for-skinning-weight-refine-ae73c2
+  title: 'PIS: Pose-Interpolation Smoothness for Skinning Weight Refinement'
+  area: characters
+  task: skinning
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2612.10443
+    github: https://github.com/Fugtemypt123/PIS
+  authors:
+  - Shaofeng Yin
+  - Ting Lei
+  - Yang Liu
+  year: 2026
+  tags:
+  - lbs
+  - mesh-deformation
+  - skinning
+  - weight-painting
+  summary: A self-supervised, training-free test-time refinement algorithm for linear blend skinning weights that reduces volume collapse and twisting artifacts by matching cross-pose interpolation smoothness.
+  summary_ja: リニアブレンドスキニングのウェイトを事前学習なしでテスト時にリファインする自己教師あり手法。ポーズ間補間の滑らかさを整合させることで、関節曲げ時のメッシュ潰れや捩れを低減する。
+  thumbnail: https://opengraph.githubassets.com/1/fugtemypt123/pis
+  date_added: '2026-12-23'
+  source: agent
+  arxiv_id: '2612.10443'
+  repo: fugtemypt123/pis
 - id: skin-tokens-a-learned-compact-representation-for-unified-aut-999448
   title: 'Skin Tokens: A Learned Compact Representation for Unified Autoregressive Rigging'
   area: characters
@@ -22052,6 +22077,32 @@ entries:
   source: agent
   arxiv_id: '2403.10050'
   repo: slothfulxtx/texture-gs
+- id: tiger-text-instructed-3d-gaussian-retrieval-and-coherent-edi-1836d2
+  title: 'TIGER: Text-Instructed 3D Gaussian Retrieval and Coherent Editing'
+  area: gen-3d
+  task: 3d-editing
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2405.14455
+    paper: https://arxiv.org/pdf/2405.14455
+  authors:
+  - Teng Xu
+  - Jiamin Chen
+  - Peng Chen
+  - Youjia Zhang
+  - Junqing Yu
+  - Wei Yang
+  year: 2024
+  tags:
+  - 3d-editing
+  - gaussian-splatting
+  - retrieval
+  - text-guided
+  summary: TIGER introduces a unified framework for text-instructed target object retrieval and localized multi-view coherent editing within 3D Gaussian Splatting representations.
+  summary_ja: TIGERは、3D Gaussian Splatting表現において、テキスト指示に基づく対象オブジェクトの検索と局所的な多視点整合編集を統合したフレームワークです。
+  date_added: '2026-12-23'
+  source: agent
+  arxiv_id: '2405.14455'
 - id: tip-editor-68af82
   title: TIP-Editor
   area: gen-3d
