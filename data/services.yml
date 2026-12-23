@@ -5970,6 +5970,22 @@ entries:
   thumbnail: https://assets.viggle.ai/pub/20241016-135707.jpeg
   date_added: '2026-06-14'
   source: agent
+- id: modelrush-5ca0ec
+  title: ModelRush
+  area: video
+  task: image-to-video
+  kind: proprietary
+  links:
+    website: https://modelrush.ai/
+  tags:
+  - api
+  - first-last-frame
+  - image-to-video
+  summary: A hosted developer API that runs image-to-video models such as Wan 3, Seedance 2.6 and HappyWan with one key. Several models accept a first and last frame. Video is billed per second from prepaid credit.
+  summary_ja: 1つのAPIキーでWan 3、Seedance 2.6、HappyWanなどの画像→動画モデルを利用できる開発者向けAPI。一部のモデルは開始フレームと終了フレームの指定に対応。動画は秒単位の従量課金で、前払いクレジットを使用します。
+  thumbnail: https://modelrush.ai/icon.png
+  date_added: '2026-12-23'
+  source: manual
 - id: beeble-ai-9027c9
   title: Beeble AI
   area: video
