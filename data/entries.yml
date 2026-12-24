@@ -30707,6 +30707,34 @@ entries:
   source: agent
   arxiv_id: '2510.11712'
   repo: insta360-research-team/dit360
+- id: dreamcube-3d-panorama-generation-via-multi-plane-synchroniza-dd952e
+  title: 'DreamCube: 3D Panorama Generation via Multi-plane Synchronization'
+  area: gen-3d
+  task: skybox-panorama
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2506.17206
+    github: https://github.com/Yukun-Huang/DreamCube
+    paper: https://arxiv.org/pdf/2506.17206
+  authors:
+  - Yukun Huang
+  - Yanning Zhou
+  - Jianan Wang
+  - Kaiyi Huang
+  - Xihui Liu
+  year: 2025
+  tags:
+  - 3d-scene
+  - panorama
+  - rgb-d
+  - skybox
+  summary: A multi-plane RGB-D diffusion model that generates 360° panoramas with paired depth maps using multi-plane feature synchronization, facilitating immersive 3D scene reconstruction and background creation.
+  summary_ja: 多平面特徴量の同期メカニズムを備えたRGB-D拡散モデルにより、深さ情報を持つ高精度な360度パノラマおよびキューブマップを生成する手法。
+  thumbnail: https://opengraph.githubassets.com/1/yukun-huang/dreamcube
+  date_added: '2026-12-24'
+  source: agent
+  arxiv_id: '2506.17206'
+  repo: yukun-huang/dreamcube
 - id: jopano-3dcc7d
   title: JoPano
   area: gen-3d
@@ -35670,6 +35698,29 @@ entries:
   source: agent
   arxiv_id: '2412.03685'
   repo: chenganhsieh/sprite-sheet-diffusion
+- id: anifacedrawing-anime-portrait-exploration-during-your-sketch-b52afe
+  title: 'AniFaceDrawing: Anime Portrait Exploration during Your Sketching'
+  area: image-2d
+  task: anime-character-design
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2306.07476
+  authors:
+  - Zhengyu Huang
+  - Haoran Xie
+  - Tsukasa Fukusato
+  - Kazunori Miyata
+  year: 2023
+  tags:
+  - anime
+  - character-design
+  - portrait
+  - sketch-to-image
+  summary: An interactive AI system that assists users in anime portrait creation by dynamically converting stroke-by-stroke incomplete freehand sketches into high-quality colored anime character artwork.
+  summary_ja: ユーザーのストローク描画に合わせて不完全な手描きスケッチをリアルタイムで高品質なカラーアニメポートレートへと変換・補全する制作支援AIシステム。
+  date_added: '2026-12-24'
+  source: agent
+  arxiv_id: '2306.07476'
 - id: human-machine-co-creation-a-complementary-cognitive-approach-dcd092
   title: 'Human Machine Co-Creation: A Complementary Cognitive Approach to Creative Character Design Process Using GANs'
   area: image-2d
