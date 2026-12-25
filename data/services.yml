@@ -3611,6 +3611,26 @@ entries:
   thumbnail: https://www.copainter.ai/images/hero.webp
   date_added: '2026-07-24'
   source: agent
+- id: clip-studio-paint-ex-lt-conversion-e1b1f8
+  title: Clip Studio Paint EX (LT Conversion)
+  area: image-2d
+  task: lineart-extraction
+  kind: proprietary
+  links:
+    website: https://www.clipstudio.net/
+  authors:
+  - '"CELSYS"'
+  year: 2023
+  tags:
+  - clip-studio
+  - lineart
+  - lt-conversion
+  - manga
+  summary: Clip Studio Paint EX provides built-in LT conversion and line art extraction features that transform 3D models and color photographs into clean multi-layer 2D line drawings and screentones for manga and anime production.
+  summary_ja: Clip Studio Paint EXは、3Dモデルや写真から多層の2D線画やトーンを自動抽出する「LT変換」機能を備え、マンガやアニメの制作ワークフローで広く活用されています。
+  thumbnail: https://www.clipstudio.net/view/img/common/logo/ogp/ogp_ja_202603.jpg?0008
+  date_added: '2026-12-25'
+  source: agent
 - id: sketchedge-204c82
   title: SketchEdge
   area: image-2d

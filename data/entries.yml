@@ -38342,6 +38342,33 @@ entries:
   source: agent
   arxiv_id: '2402.17113'
   repo: lllyasviel/layerdiffuse
+- id: magic-insert-style-aware-drag-and-drop-bdf996
+  title: 'Magic Insert: Style-Aware Drag-and-Drop'
+  area: image-2d
+  task: image-editing
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2407.02489
+    project: https://magicinsert.github.io/
+  authors:
+  - Nataniel Ruiz
+  - Yuanzhen Li
+  - Neal Wadhwa
+  - Yael Pritch
+  - Michael Rubinstein
+  - David E. Jacobs
+  - Shlomi Fruchter
+  year: 2024
+  tags:
+  - diffusion
+  - image-editing
+  - inpainting
+  - style-transfer
+  summary: A framework for dragging and dropping subjects from one image into a target image with a vastly different visual style while matching style and physics seamlessly.
+  summary_ja: ソース画像から抽出した被写体を、異なる画風のターゲット画像へスタイルや物理的矛盾なくドラッグ＆ドロップ挿入するスタイル対応インペインティング手法。
+  date_added: '2026-12-25'
+  source: agent
+  arxiv_id: '2407.02489'
 - id: magicquill-ec3794
   title: MagicQuill
   area: image-2d
@@ -38372,6 +38399,31 @@ entries:
   source: agent
   arxiv_id: '2411.09703'
   repo: ant-research/magicquill
+- id: objectdrop-bootstrapping-counterfactuals-for-photorealistic-f55f38
+  title: 'ObjectDrop: Bootstrapping Counterfactuals for Photorealistic Object Removal and Insertion'
+  area: image-2d
+  task: image-editing
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2403.18818
+  authors:
+  - Daniel Winter
+  - Matan Cohen
+  - Shlomi Fruchter
+  - Yael Pritch
+  - Alex Rav-Acha
+  - Yedid Hoshen
+  year: 2024
+  tags:
+  - diffusion
+  - inpainting
+  - object-insertion
+  - object-removal
+  summary: A diffusion model approach for photorealistic object removal and insertion that models object-scene interactions like shadows, reflections, and occlusions via counterfactual data bootstrapping.
+  summary_ja: 反事実データのブートストラップを通じて、影や反射、遮蔽などのオブジェクトと背景の複雑な相互作用をモデル化し、リアルなオブジェクト除去・挿入を実現する拡散モデル手法。
+  date_added: '2026-12-25'
+  source: agent
+  arxiv_id: '2403.18818'
 - id: omniedit-76db59
   title: OmniEdit
   area: image-2d
@@ -39100,6 +39152,30 @@ entries:
   source: agent
   arxiv_id: '2201.09865'
   repo: andreas128/repaint
+- id: smartbrush-text-and-shape-guided-object-inpainting-with-diff-158a1c
+  title: 'SmartBrush: Text and Shape Guided Object Inpainting with Diffusion Model'
+  area: image-2d
+  task: image-editing
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2212.05034
+  authors:
+  - Shaoan Xie
+  - Zhifei Zhang
+  - Zhe Lin
+  - Tobias Hinz
+  - Kun Zhang
+  year: 2022
+  tags:
+  - diffusion
+  - inpainting
+  - shape-guided
+  - text-guided
+  summary: A text- and shape-conditioned diffusion model for targeted object inpainting that controls object generation using both textual descriptions and precise shape masks.
+  summary_ja: テキスト指示と形状マスクの両方をコンディショニングとして用いることで、周囲の背景を維持しながら指定領域に目的のオブジェクトを高精度に補完・生成する拡散モデル。
+  date_added: '2026-12-25'
+  source: agent
+  arxiv_id: '2212.05034'
 - id: lama-84a26f
   title: LaMa
   area: image-2d
@@ -39234,6 +39310,35 @@ entries:
   date_added: '2026-06-13'
   source: agent
   arxiv_id: '2603.25357'
+- id: iroha-iterative-refinement-guided-by-line-typed-context-for-ef1f1c
+  title: 'Iroha: Iterative Refinement Guided by Line-Typed Context for Anime Paint-Bucket Colorization'
+  area: image-2d
+  task: lineart-colorization
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2612.19348
+    github: https://github.com/Akisui/IrohaPBC
+  authors:
+  - Zhiheng Zhang
+  - Mujie Xu
+  - Yuedong Zhang
+  - Yuxin Zhao
+  - Ding Xia
+  - Akinobu Maejima
+  - Takeo Igarashi
+  year: 2026
+  tags:
+  - anime
+  - cel-animation
+  - colorization
+  - lineart
+  summary: An automated anime cel colorization framework that uses line-typed context and iterative region matching to transfer flat palette colors from keyframes to in-between frames.
+  summary_ja: アニメ制作のバケツ塗り工程に向け、色トレス線などの線種コンテキストと領域照合によりキーフレームから動画の原画・動画枠へ平塗り配色を反復伝播する自動着色手法。
+  thumbnail: https://opengraph.githubassets.com/1/akisui/irohapbc
+  date_added: '2026-12-25'
+  source: agent
+  arxiv_id: '2612.19348'
+  repo: akisui/irohapbc
 - id: omnicolor-c5b2e1
   title: OmniColor
   area: image-2d
@@ -41629,6 +41734,30 @@ entries:
   source: agent
   arxiv_id: '2507.11986'
   repo: wonhark/wccv_style-composition-within-distinct-lora-modules-for-traditional-art
+- id: styleblend-enhancing-style-specific-content-creation-in-text-bfcd7d
+  title: 'StyleBlend: Enhancing Style-Specific Content Creation in Text-to-Image Diffusion Models'
+  area: image-2d
+  task: style-transfer-lora
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2502.09064
+    github: https://github.com/zichongc/StyleBlend
+  authors:
+  - Zichong Chen
+  - Shenghua Gao
+  - Jia-Bin Huang
+  year: 2025
+  tags:
+  - diffusion
+  - fine-tuning
+  - style-transfer
+  summary: A fine-tuning framework for text-to-image diffusion models that decomposes artistic style into composition and texture components to achieve robust style-specific content generation.
+  summary_ja: テキストから画像への拡散モデルにおいて、芸術的スタイルを構成とテクスチャの2つのコンポーネントに分解して学習し、スタイルの一貫性とテキスト適合性を高める手法。
+  thumbnail: https://opengraph.githubassets.com/1/zichongc/styleblend
+  date_added: '2026-12-25'
+  source: agent
+  arxiv_id: '2502.09064'
+  repo: zichongc/styleblend
 - id: stylekeeper-prevent-content-leakage-using-negative-visual-qu-28e3e6
   title: 'StyleKeeper: Prevent Content Leakage using Negative Visual Query Guidance'
   area: image-2d
