@@ -4722,6 +4722,26 @@ entries:
   thumbnail: https://d2m8mb8j2pbvhs.cloudfront.net/images/og.webp
   date_added: '2026-06-13'
   source: agent
+- id: clip-studio-paint-frame-border-tool-ee9ec8
+  title: Clip Studio Paint Frame Border Tool
+  area: manga
+  task: panel-layout
+  kind: proprietary
+  links:
+    website: https://www.clipstudio.net/en/
+  authors:
+  - CELSYS
+  year: 2024
+  tags:
+  - clip-studio-paint
+  - manga
+  - panel-layout
+  - studio-tool
+  summary: An industry-standard comic and manga production software featuring specialized Frame Border tools for splitting pages into arbitrary panel shapes, adjusting gutters, and managing isolated per-panel layer folders.
+  summary_ja: ページを任意のコマ形状に分割し、コマ間隔（ガター）の調整やコマごとの独立したレイヤーフォルダー管理を可能にする専門的なコマ枠ツールを備えた業界標準の漫画・コミック制作ソフトウェア。
+  thumbnail: https://www.clipstudio.net/view/img/common/logo/ogp/ogp_en_202603.jpg?0008
+  date_added: '2026-12-26'
+  source: agent
 - id: comic-life-4-b1f2b9
   title: Comic Life 4
   area: manga

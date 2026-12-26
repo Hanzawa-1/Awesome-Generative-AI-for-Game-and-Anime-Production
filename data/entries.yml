@@ -48126,6 +48126,24 @@ entries:
   date_added: '2026-10-17'
   source: agent
   repo: ramjke/translumo
+- id: youdub-desktop-0cab3c
+  title: YouDub-Desktop
+  area: text-design
+  task: localization
+  kind: oss
+  links:
+    github: https://github.com/liuzhao1225/YouDub-Desktop
+  tags:
+  - dubbing
+  - subtitles
+  - video-translation
+  - voice-cloning
+  summary: YouDub-Desktop is an open-source video localization pipeline that combines speech recognition, LLM-based translation, voice cloning, and audio mixing to automatically translate and dub video content.
+  summary_ja: YouDub-Desktopは、音声認識、LLMベースの翻訳、音声クローニング、音声ミキシングを組み合わせて動画コンテンツの翻訳と吹き替えを自動化するオープンソースの動画ローカライズパイプラインです。
+  thumbnail: https://opengraph.githubassets.com/1/liuzhao1225/youdub-desktop
+  date_added: '2026-12-26'
+  source: agent
+  repo: liuzhao1225/youdub-desktop
 - id: ai-native-games-a-survey-and-roadmap-0ac5c4
   title: 'AI Native Games: A Survey and Roadmap'
   area: text-design
@@ -48595,6 +48613,28 @@ entries:
   date_added: '2026-07-04'
   source: agent
   repo: speeditidious/codi
+- id: collaborative-storytelling-and-llm-a-linguistic-analysis-of-4d61ac
+  title: 'Collaborative Storytelling and LLM: A Linguistic Analysis of Automatically-Generated Role-Playing Game Sessions'
+  area: text-design
+  task: narrative-quest
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2503.20623
+    paper: https://arxiv.org/abs/2503.20623
+  authors:
+  - Alessandro Maisto
+  year: 2025
+  tags:
+  - llm
+  - narrative
+  - rpg
+  - storytelling
+  summary: An empirical investigation analyzing the linguistic features and structural coherence of automatically generated RPG narrative sessions and quest lines.
+  summary_ja: 自動生成されたRPGの物語セッションおよびクエストラインの言語的特徴と構造的一貫性を分析した実証的研究。
+  thumbnail: https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png
+  date_added: '2026-12-26'
+  source: agent
+  arxiv_id: '2503.20623'
 - id: drama-llama-931cf0
   title: Drama Llama
   area: text-design
