@@ -6599,6 +6599,24 @@ entries:
   thumbnail: https://d3phaj0sisr2ct.cloudfront.net/site/assets/homepage-og-card-v4.png
   date_added: '2026-11-08'
   source: agent
+- id: runway-ai-video-tools-adef5a
+  title: Runway AI Video Tools
+  area: video
+  task: video-editing
+  kind: proprietary
+  links:
+    website: https://runway.com/product/ai-video-generator
+  year: 2024
+  tags:
+  - cloud-tool
+  - generative-video
+  - inpainting
+  - video-editing
+  summary: Runway provides a cloud-based suite of generative AI video editing tools, enabling text-guided video-to-video editing, object removal and inpainting, frame expansion, and style modification for creative production.
+  summary_ja: Runwayは、テキスト指導による動画変換、オブジェクト除去・インペインティング、フレーム拡張、スタイル変更などを含むクラウドベースの生成AI動画編集ツールスイートを提供しています。
+  thumbnail: https://d3phaj0sisr2ct.cloudfront.net/site/images/sanity/2026/12/runway-og-card-1920x1080-37193f01-70da-444d-976f-94ced0009190.jpg
+  date_added: '2026-12-27'
+  source: agent
 - id: runway-gen-3-alpha-video-editing-tools-5eeb53
   title: Runway Gen-3 Alpha & Video Editing Tools
   area: video

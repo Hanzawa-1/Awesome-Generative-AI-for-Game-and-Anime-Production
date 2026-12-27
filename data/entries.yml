@@ -50654,6 +50654,33 @@ entries:
   source: agent
   arxiv_id: '2406.08751'
   repo: sustechgameai/text-to-building-in-minecraft
+- id: chatgpt4pcg-2-competition-prompt-engineering-for-science-bir-e70709
+  title: 'ChatGPT4PCG 2 Competition: Prompt Engineering for Science Birds Level Generation'
+  area: text-design
+  task: pcg
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2403.02610
+    paper: https://arxiv.org/abs/2403.02610
+  authors:
+  - Pittawat Taveekitworachai
+  - Febri Abdullah
+  - Mury F. Dewantoro
+  - Yi Xia
+  - Pratchaya Leepijan
+  - Ruck Thawonmas
+  year: 2024
+  tags:
+  - level-generation
+  - llm
+  - pcg
+  - prompt-engineering
+  summary: A benchmark and competition framework examining prompt engineering techniques with large language models for procedural level generation in Science Birds.
+  summary_ja: Science Birdsのプロシージャルレベル生成において、大規模言語モデルを用いたプロンプトエンジニアリング手法を検証・評価するベンチマーク基盤。
+  thumbnail: https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png
+  date_added: '2026-12-27'
+  source: agent
+  arxiv_id: '2403.02610'
 - id: chatpcg-large-language-model-driven-reward-design-for-proced-a4bd87
   title: 'ChatPCG: Large Language Model-Driven Reward Design for Procedural Content Generation'
   area: text-design
@@ -54841,6 +54868,64 @@ entries:
   source: agent
   arxiv_id: '2308.14749'
   repo: magic-research/magic-edit
+- id: make-a-protagonist-generic-video-editing-with-an-ensemble-of-4b5dd4
+  title: 'Make-A-Protagonist: Generic Video Editing with An Ensemble of Experts'
+  area: video
+  task: video-editing
+  kind: oss
+  links:
+    arxiv: http://arxiv.org/abs/2305.08850v2
+    github: https://github.com/HeliosZhao/Make-A-Protagonist
+    paper: https://arxiv.org/pdf/2305.08850v2
+  authors:
+  - Yuyang Zhao
+  - Enze Xie
+  - Lanqing Hong
+  - Zhenguo Li
+  - Gim Hee Lee
+  year: 2023
+  tags:
+  - diffusion
+  - expert-ensemble
+  - protagonist
+  - video-editing
+  summary: Make-A-Protagonist performs video editing by combining visual prompts and text descriptions using an ensemble of vision and diffusion experts to edit characters and backgrounds with high fidelity.
+  summary_ja: Make-A-Protagonistは、視覚プロンプトとテキスト記述を組み合わせ、視覚言語モデルおよび拡散モデルのエキスパート群を利用して動画内のキャラクターや背景を高精度に編集・置換する手法です。
+  thumbnail: https://opengraph.githubassets.com/1/helioszhao/make-a-protagonist
+  date_added: '2026-12-27'
+  source: agent
+  arxiv_id: '2305.08850'
+  repo: helioszhao/make-a-protagonist
+- id: motioneditor-editing-video-motion-via-content-aware-diffusio-102c88
+  title: 'MotionEditor: Editing Video Motion via Content-Aware Diffusion'
+  area: video
+  task: video-editing
+  kind: oss
+  links:
+    arxiv: http://arxiv.org/abs/2311.18830v1
+    github: https://github.com/Francis-Rings/MotionEditor
+    paper: https://arxiv.org/pdf/2311.18830v1
+  authors:
+  - Shuyuan Tu
+  - Qi Dai
+  - Zhi-Qi Cheng
+  - Han Hu
+  - Xintong Han
+  - Zuxuan Wu
+  - Yu-Gang Jiang
+  year: 2023
+  tags:
+  - controlnet
+  - diffusion
+  - motion-editing
+  - video-editing
+  summary: MotionEditor incorporates a content-aware motion adapter into ControlNet to modify subject motion trajectories in videos while retaining original character appearance and temporal background consistency.
+  summary_ja: MotionEditorは、ControlNetにコンテンツ認識型のモーションアダプタを導入し、原画像の人物の外観や背景の一貫性を維持したまま、動画内のサブジェクトの運動軌跡を編集する拡散モデルです。
+  thumbnail: https://opengraph.githubassets.com/1/francis-rings/motioneditor
+  date_added: '2026-12-27'
+  source: agent
+  arxiv_id: '2311.18830'
+  repo: francis-rings/motioneditor
 - id: pix2video-video-editing-using-image-diffusion-6954b0
   title: 'Pix2Video: Video Editing using Image Diffusion'
   area: video
@@ -56919,6 +57004,31 @@ entries:
   source: agent
   arxiv_id: '2312.00330'
   repo: gongyeliu/stylecrafter
+- id: wait-8575e8
+  title: WAIT
+  area: video
+  task: video-style-transfer
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2310.04901
+  authors:
+  - Samet Hicsonmez
+  - Nermin Samet
+  - Fidan Samet
+  - Oguz Bakir
+  - Emre Akbas
+  - Pinar Duygulu
+  year: 2023
+  tags:
+  - animation-to-illustration
+  - feature-warping
+  - gan
+  - style-transfer
+  summary: WAIT introduces feature warping for translating animation videos to illustration styles using GANs guided by an unordered set of target illustration images.
+  summary_ja: WAITは、無順序なイラスト画像セットをスタイル参照として用い、特徴量のワーピングとGANを組み合わせてアニメーション動画を絵本風イラストに変換する動画スタイル変換手法です。
+  date_added: '2026-12-27'
+  source: agent
+  arxiv_id: '2310.04901'
 - id: vtoonify-5ab6f6
   title: VToonify
   area: video
