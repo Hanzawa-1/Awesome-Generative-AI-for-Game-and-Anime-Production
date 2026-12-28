@@ -5927,6 +5927,33 @@ entries:
   date_added: '2026-11-23'
   source: agent
   arxiv_id: '2611.11517'
+- id: lyric-language-driven-physics-based-character-control-for-co-44a3c9
+  title: 'LYRIC: Language-Driven Physics-Based Character Control for Contact-Rich Whole-Body Object Interaction'
+  area: animation
+  task: procedural-animation
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2609.19688
+  authors:
+  - Zeyu Han
+  - Zichong Meng
+  - Julian Tanke
+  - Minami Matsumoto
+  - Sergey Bashkirov
+  - Yingruo Fan
+  - Selim Engin
+  - Dongseok Shim
+  year: 2026
+  tags:
+  - character-control
+  - flow-matching
+  - physics-animation
+  - text-to-motion
+  summary: LYRIC is a generative flow-matching controller for language-driven physics-based character animation, enabling 3D humanoids to execute contact-rich, whole-body object interactions directly from natural language prompts.
+  summary_ja: LYRICは自然言語指示から、物理的かつ全身の接触を伴う物体操作を制御可能にする、生成フローマッチングを用いたキャラクターアニメーション制御技術。
+  date_added: '2026-12-28'
+  source: agent
+  arxiv_id: '2609.19688'
 - id: maskadapt-5ad98f
   title: MaskAdapt
   area: animation

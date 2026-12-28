@@ -212,6 +212,26 @@ entries:
   summary_ja: トラック数千件のゲームダイアログ音声から自然でローカライズされた顔アニメーションとリップシンクを自動生成する、業界標準のプロシージャルフェイシャルアニメーションプラットフォーム。
   date_added: '2026-10-12'
   source: agent
+- id: smoothvideo-project-svp-6d198a
+  title: SmoothVideo Project (SVP)
+  area: animation
+  task: inbetweening
+  kind: proprietary
+  links:
+    website: https://www.svp-team.com/
+  authors:
+  - SVP Team
+  year: 2024
+  tags:
+  - anime-interpolation
+  - frame-interpolation
+  - proprietary
+  - real-time
+  summary: A real-time frame rate conversion tool that leverages optical flow, RIFE, and TensorRT hardware acceleration to interpolate 2D anime and video playback up to 60 FPS or higher.
+  summary_ja: オプティカルフローやRIFE、TensorRTなどのハードウェアアクセラレーションを活用し、2Dアニメや動画の再生をリアルタイムで60fps以上に補間するフレームレート変換ツール。
+  thumbnail: https://www.svp-team.com/wp-content/uploads/2019/10/cropped-Logo-v4_4_YRB-aquarel_512-180x180.png
+  date_added: '2026-12-28'
+  source: agent
 - id: topaz-video-56d0d5
   title: Topaz Video
   area: animation
@@ -353,6 +373,24 @@ entries:
   summary: An industry-standard 3D character animation software used for virtual cinematography, motion capture editing, and real-time motion retargeting onto complex character rigs.
   summary_ja: バーチャルシネマトグラフィ、モーションキャプチャ編集、および複雑なキャラクターリグへのリアルタイムモーションリターゲットに使用される、業界標準の3Dキャラクターアニメーションソフトウェア。
   date_added: '2026-06-22'
+  source: agent
+- id: cascadeur-auto-retargeting-802b47
+  title: Cascadeur Auto-Retargeting
+  area: animation
+  task: motion-retargeting
+  kind: proprietary
+  links:
+    website: https://cascadeur.com/
+  year: 2024
+  tags:
+  - cascadeur
+  - keyframe-animation
+  - motion-retargeting
+  - physics-ai
+  summary: AI-assisted 3D keyframe animation and motion capture software featuring automated motion retargeting between humanoid and quadruped character rigs with distinct skeletal structures.
+  summary_ja: 骨格構造やプロポーションが異なるヒューマノイドや四足歩行キャラクターリグ間での自動モーションリターゲティング機能を備えた、AI補助型3Dキーフレームアニメーション・モカップ編集ソフトウェア。
+  thumbnail: https://cascadeur.com/storage/seo/images/seo_pic.png
+  date_added: '2026-12-28'
   source: agent
 - id: cascadeur-retargeting-4af08f
   title: Cascadeur Retargeting
@@ -669,6 +707,24 @@ entries:
   summary_ja: モーションキャプチャ設備なしで、テキストやパラメーター指定からプロダクション品質の3D動作を生成するUnreal Engine対応AIアニメーションツール。
   thumbnail: https://www.motorica.com/OG.png
   date_added: '2026-10-19'
+  source: agent
+- id: quickmagic-05629c
+  title: QuickMagic
+  area: animation
+  task: text-to-motion
+  kind: proprietary
+  links:
+    website: https://www.quickmagic.ai/
+  year: 2024
+  tags:
+  - 3d-animation
+  - character-animation
+  - game-dev
+  - text-to-motion
+  summary: A commercial AI tool that turns text descriptions into editable 3D character motions with export support for Maya, Blender, Unity, and Unreal Engine.
+  summary_ja: テキスト記述を編集可能な3Dキャラクターモーションに変換し、Maya、Blender、Unity、Unreal Engineへの直接エクスポートを支援する商用AIツール。
+  thumbnail: https://www.quickmagic.ai/og-share.png
+  date_added: '2026-12-28'
   source: agent
 - id: saymotion-3d9fad
   title: SayMotion
