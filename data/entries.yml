@@ -12383,6 +12383,31 @@ entries:
   source: agent
   arxiv_id: '2506.21448'
   repo: funaudiollm/thinksound
+- id: action2sound-88a185
+  title: Action2Sound
+  area: audio
+  task: sfx-foley
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2406.09272
+    github: https://github.com/ChanganVR/action2sound
+  authors:
+  - Changan Chen
+  - Ruohan Gao
+  - Paul Pu Liang
+  year: 2024
+  tags:
+  - action-sound
+  - foley
+  - sfx
+  - video-to-audio
+  summary: An ambient-aware video-to-audio generation model that disentangles foreground action sounds from background noise for realistic foley synthesis.
+  summary_ja: 背景環境音と手元の動作音を分離学習することで、映像内の様々なアクションに対して自然で同期した擬音を生成するオーディオ生成モデル。
+  thumbnail: https://opengraph.githubassets.com/1/changanvr/action2sound
+  date_added: '2026-12-29'
+  source: agent
+  arxiv_id: '2406.09272'
+  repo: changanvr/action2sound
 - id: audiolcm-fc7b8c
   title: AudioLCM
   area: audio
@@ -12413,6 +12438,32 @@ entries:
   source: agent
   arxiv_id: '2406.00356'
   repo: text-to-audio/audiolcm
+- id: auffusion-bd749d
+  title: Auffusion
+  area: audio
+  task: sfx-foley
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2401.01044
+    github: https://github.com/happylittlecat2333/Auffusion
+  authors:
+  - Jinlong Xue
+  - Yaoxun Xu
+  - Yuanke Peng
+  - Jiakai Zhang
+  year: 2024
+  tags:
+  - diffusion
+  - sfx
+  - sound-effects
+  - text-to-audio
+  summary: A text-to-audio generation framework that adapts image diffusion architectures to synthesize high-quality audio and sound effects with precise cross-modal alignment.
+  summary_ja: 画像拡散モデルのアーキテクチャをオーディオ合成に適応させ、テキスト記述に沿った高品質な効果音や音響を生成するText-to-Audioモデル。
+  thumbnail: https://opengraph.githubassets.com/1/happylittlecat2333/auffusion
+  date_added: '2026-12-29'
+  source: agent
+  arxiv_id: '2401.01044'
+  repo: happylittlecat2333/auffusion
 - id: ezaudio-3073cd
   title: EzAudio
   area: audio
@@ -12864,6 +12915,30 @@ entries:
   date_added: '2026-10-06'
   source: agent
   arxiv_id: '2301.12503'
+- id: condfoleygen-eaa597
+  title: CondFoleyGen
+  area: audio
+  task: sfx-foley
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2304.08490
+    github: https://github.com/XYPB/CondFoleyGen
+  authors:
+  - Yue Xi
+  - Yong Man Ro
+  year: 2023
+  tags:
+  - foley
+  - impact-sound
+  - sfx
+  - video-to-audio
+  summary: A video-conditioned audio generation framework that uses foley analogies to synthesize realistic impact and action sounds matched to video events.
+  summary_ja: Foleyアナロジーを用いて、ビデオ内の衝突やアクションイベントに合致したリアルな擬音・効果音を生成する映像駆動型オーディオ生成手法。
+  thumbnail: https://opengraph.githubassets.com/1/xypb/condfoleygen
+  date_added: '2026-12-29'
+  source: agent
+  arxiv_id: '2304.08490'
+  repo: xypb/condfoleygen
 - id: diff-foley-49a767
   title: Diff-Foley
   area: audio
@@ -16892,6 +16967,34 @@ entries:
   source: agent
   arxiv_id: '2403.05087'
   repo: initialneil/splattingavatar
+- id: text2avatar-text-to-3d-human-avatar-generation-with-codebook-ab4581
+  title: 'Text2Avatar: Text to 3D Human Avatar Generation with Codebook-Driven Body Controllable Attribute'
+  area: characters
+  task: avatar-generation
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2401.00711
+    paper: https://arxiv.org/pdf/2401.00711
+  authors:
+  - Chaoqun Gong
+  - Yuqin Dai
+  - Ronghui Li
+  - Achun Bao
+  - Jun Li
+  - Jian Yang
+  - Yachao Zhang
+  - Xiu Li
+  year: 2024
+  tags:
+  - avatar-generation
+  - codebook
+  - digital-human
+  - text-to-3d
+  summary: Generates realistic 3D human avatars from text prompts using a discrete codebook intermediate representation to disentangle facial and body attributes.
+  summary_ja: 離散コードブックの中間表現を利用して顔や体の属性を分離し、テキストプロンプトからリアルな3Dヒューマンアバターを生成する手法。
+  date_added: '2026-12-29'
+  source: agent
+  arxiv_id: '2401.00711'
 - id: ultravatar-73b1d8
   title: UltrAvatar
   area: characters
@@ -17103,6 +17206,32 @@ entries:
   source: agent
   arxiv_id: '2304.00916'
   repo: yukangcao/dreamavatar
+- id: dreamhuman-animatable-3d-avatars-from-text-d02096
+  title: 'DreamHuman: Animatable 3D Avatars from Text'
+  area: characters
+  task: avatar-generation
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2306.09329
+    paper: https://arxiv.org/pdf/2306.09329
+  authors:
+  - Nikos Kolotouros
+  - Thiemo Alldieck
+  - Andrei Zanfir
+  - Eduard Gabriel Bazavan
+  - Mihai Fieraru
+  - Cristian Sminchisescu
+  year: 2023
+  tags:
+  - animatable
+  - avatar-generation
+  - nerf
+  - text-to-3d
+  summary: Generates realistic animatable 3D human avatars solely from textual descriptions by integrating 2D text-to-image diffusion priors with a neural radiance field conditioned on deformable body models.
+  summary_ja: テキスト記述からアニメーション可能なリアル3Dアバターを生成する手法。2D拡散モデルの事前知識と変形可能ボディモデルに基づくNeRFを統合しています。
+  date_added: '2026-12-29'
+  source: agent
+  arxiv_id: '2306.09329'
 - id: gaussianavatar-towards-realistic-human-avatar-modeling-from-474aa5
   title: 'GaussianAvatar: Towards Realistic Human Avatar Modeling from a Single Video via Animatable 3D Gaussians'
   area: characters
