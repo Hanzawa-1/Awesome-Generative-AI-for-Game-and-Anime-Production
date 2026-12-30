@@ -19775,6 +19775,34 @@ entries:
   source: agent
   arxiv_id: '2404.05680'
   repo: lhyfst/spherehead
+- id: strandhead-707e31
+  title: StrandHead
+  area: characters
+  task: face-head-3d
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2412.11586
+    github: https://github.com/XiaokunSun/StrandHead
+    website: https://xiaokunsun.github.io/StrandHead.github.io/
+  authors:
+  - Xiaokun Sun
+  - Zeyu Cai
+  - Ying Tai
+  - Jian Yang
+  - Zhenyu Zhang
+  year: 2024
+  tags:
+  - 3d-head
+  - avatar
+  - hair-generation
+  - text-to-3d
+  summary: StrandHead generates 3D head avatars with disentangled strand-level hair from text prompts by distilling human-centric 2D diffusion priors.
+  summary_ja: StrandHeadは、人間中心の2D拡散事前知識を蒸留することで、テキストプロンプトから分離されたストランド単位の髪を持つ3Dヘッドアバターを生成します。
+  thumbnail: https://opengraph.githubassets.com/1/xiaokunsun/strandhead
+  date_added: '2026-12-30'
+  source: agent
+  arxiv_id: '2412.11586'
+  repo: xiaokunsun/strandhead
 - id: cvthead-one-shot-controllable-head-avatar-with-vertex-featur-4f2b49
   title: 'CVTHead: One-shot Controllable Head Avatar with Vertex-feature Transformer'
   area: characters
@@ -20078,6 +20106,34 @@ entries:
   source: agent
   arxiv_id: '2304.12483'
   repo: aashishrai3799/towards-realistic-generative-3d-face-models
+- id: dad-3dheads-211bbf
+  title: DAD-3DHeads
+  area: characters
+  task: face-head-3d
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2204.03688
+    github: https://github.com/PinataFarms/DAD-3DHeads
+  authors:
+  - Tetiana Martyniuk
+  - Orest Kupyn
+  - Yana Kurliak
+  - Igor Krashenyi
+  - Jiri Matas
+  - Viktoriia Sharmanska
+  year: 2022
+  tags:
+  - 3d-head
+  - 3d-reconstruction
+  - dense-alignment
+  - flame
+  summary: DAD-3DHeads provides a large-scale dense 3D head alignment dataset and DAD-3DNet for robust monocular 3D FLAME head mesh reconstruction.
+  summary_ja: DAD-3DHeadsは、単一画像から頑健な3D FLAMEヘッドメッシュ再構成を行うDAD-3DNetモデルと大規模な高密度3Dヘッドアライメントデータセットを提供します。
+  thumbnail: https://opengraph.githubassets.com/1/pinatafarms/dad-3dheads
+  date_added: '2026-12-30'
+  source: agent
+  arxiv_id: '2204.03688'
+  repo: pinatafarms/dad-3dheads
 - id: emoca-emotion-driven-monocular-face-capture-and-animation-5e4904
   title: 'EMOCA: Emotion Driven Monocular Face Capture and Animation'
   area: characters
@@ -20232,6 +20288,34 @@ entries:
   source: seed
   arxiv_id: '2112.07945'
   repo: nvlabs/eg3d
+- id: 3ddfa-v2-ca9809
+  title: 3DDFA_V2
+  area: characters
+  task: face-head-3d
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2009.09960
+    github: https://github.com/cleardusk/3DDFA_V2
+  authors:
+  - Jianzhu Guo
+  - Xiangyu Zhu
+  - Yang Yang
+  - Fan Yang
+  - Zhen Lei
+  - Stan Z. Li
+  year: 2020
+  tags:
+  - 3d-face-alignment
+  - 3dmm
+  - face-reconstruction
+  - pose-estimation
+  summary: 3DDFA_V2 is a fast and lightweight 3D dense face alignment and monocular 3D face reconstruction framework using dynamic landmark tracking.
+  summary_ja: 3DDFA_V2は、動的ランドマークトラッキングを活用し、高速かつ軽量に単眼3D顔アライメントと3D顔再構成を行うフレームワークです。
+  thumbnail: https://opengraph.githubassets.com/1/cleardusk/3ddfa_v2
+  date_added: '2026-12-30'
+  source: agent
+  arxiv_id: '2009.09960'
+  repo: cleardusk/3ddfa_v2
 - id: deca-b48c31
   title: DECA
   area: characters
@@ -20284,6 +20368,28 @@ entries:
   date_added: '2026-08-26'
   source: agent
   arxiv_id: '2608.11272'
+- id: gradrig-differentiable-weights-for-skinned-gaussian-splat-de-43659c
+  title: 'GradRig: Differentiable Weights for Skinned Gaussian Splat Deformation'
+  area: characters
+  task: skinning
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2609.05127
+    paper: https://arxiv.org/pdf/2609.05127
+  authors:
+  - Nina Vesseron
+  - Élie Michel
+  year: 2026
+  tags:
+  - differentiable-rendering
+  - gaussian-splatting
+  - skinning
+  - weights
+  summary: A differentiable skinning weight framework that incorporates spatial weight gradients into 3D Gaussian Splatting, preserving volume and preventing stretching artifacts during skeletal animation.
+  summary_ja: 3D Gaussian Splattingに空間ウェイト勾配を取り入れ、骨格アニメーション時の体積保持と伸縮アーティファクトの防止を実現する微分可能なスキニングウェイトフレームワーク。
+  date_added: '2026-12-30'
+  source: agent
+  arxiv_id: '2609.05127'
 - id: physkin-physics-based-bone-driven-neural-garment-simulation-1c207f
   title: 'PhySkin: Physics-based Bone-driven Neural Garment Simulation'
   area: characters
@@ -21890,6 +21996,33 @@ entries:
   source: agent
   arxiv_id: '2403.14554'
   repo: anttwo/frosting
+- id: gsdeformer-direct-cage-based-deformation-for-3d-gaussian-spl-39a61c
+  title: 'GSDeformer: Direct Cage-based Deformation for 3D Gaussian Splatting'
+  area: gen-3d
+  task: 3d-editing
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2405.15491
+    github: https://github.com/jhuangBU/gsdeformer-code-cage
+    paper: https://arxiv.org/pdf/2405.15491
+  authors:
+  - Jiawei Huang
+  - Haikael A. Xu
+  - Super Boubekeur
+  - Tiberiu Popa
+  year: 2024
+  tags:
+  - 3d-editing
+  - 3dgs
+  - cage-deformation
+  - gaussian-splatting
+  summary: GSDeformer bridges cage-based deformation with 3D Gaussian Splatting via a proxy point cloud representation, enabling direct and real-time free-form editing of 3DGS scenes without re-optimization.
+  summary_ja: プロキシポイントクラウド表現を介してケージベースの変形を3D Gaussian Splattingに適用し、再最適化なしで直感的かつリアルタイムな自由形状の3DGS編集を可能にする手法。
+  thumbnail: https://opengraph.githubassets.com/1/jhuangbu/gsdeformer-code-cage
+  date_added: '2026-12-30'
+  source: agent
+  arxiv_id: '2405.15491'
+  repo: jhuangbu/gsdeformer-code-cage
 - id: gsedit-ee7989
   title: GSEdit
   area: gen-3d
@@ -22167,6 +22300,33 @@ entries:
   date_added: '2026-10-21'
   source: agent
   arxiv_id: '2401.17895'
+- id: sketch-guided-cage-based-3d-gaussian-splatting-deformation-64c064
+  title: Sketch-guided Cage-based 3D Gaussian Splatting Deformation
+  area: gen-3d
+  task: 3d-editing
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2411.12168
+    github: https://github.com/tianhaoxie/gs_cage_deform
+    paper: https://arxiv.org/pdf/2411.12168
+  authors:
+  - Tianhao Xie
+  - Eugene Belilovsky
+  - Sudhir Mudur
+  - Tiberiu Popa
+  year: 2024
+  tags:
+  - 3d-editing
+  - 3dgs
+  - gaussian-splatting
+  - sketch-guided
+  summary: A 3D Gaussian Splatting deformation framework that combines cage-based deformations with Neural Jacobian Fields and ControlNet, enabling intuitive 3D scene deformation guided by user-drawn 2D sketches.
+  summary_ja: ケージベース変形とNeural Jacobian FieldsおよびControlNetを組み合わせ、ユーザーの2Dスケッチに基づいて直感的な3Dガウススプラッティング変形を実現するフレームワーク。
+  thumbnail: https://opengraph.githubassets.com/1/tianhaoxie/gs_cage_deform
+  date_added: '2026-12-30'
+  source: agent
+  arxiv_id: '2411.12168'
+  repo: tianhaoxie/gs_cage_deform
 - id: splatviz-d38420
   title: splatviz
   area: gen-3d
@@ -22342,6 +22502,33 @@ entries:
   source: agent
   arxiv_id: '2403.11868'
   repo: yuxuan-w/vcedit
+- id: dragd3d-vertex-based-editing-for-realistic-mesh-deformations-d8cf48
+  title: 'DragD3D: Vertex-based Editing for Realistic Mesh Deformations using 2D Diffusion Priors'
+  area: gen-3d
+  task: 3d-editing
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2310.04561
+    github: https://github.com/tianhaoxie/DragD3D
+    paper: https://arxiv.org/pdf/2310.04561
+  authors:
+  - Tianhao Xie
+  - Eugene Belilovsky
+  - Sudhir Mudur
+  - Tiberiu Popa
+  year: 2023
+  tags:
+  - 3d-editing
+  - diffusion-prior
+  - drag-editing
+  - mesh-editing
+  summary: DragD3D is a vertex-based 3D mesh deformation framework that leverages 2D diffusion priors to perform realistic, point-guided drag editing while maintaining rigidity and surface geometry.
+  summary_ja: 2D拡散モデルの事前知識を活用し、剛性と表面形状を保持しながら点指定のドラッグ操作でリアルな3Dメッシュ変形を実現するフレームワーク。
+  thumbnail: https://opengraph.githubassets.com/1/tianhaoxie/dragd3d
+  date_added: '2026-12-30'
+  source: agent
+  arxiv_id: '2310.04561'
+  repo: tianhaoxie/dragd3d
 - id: dreameditor-36d830
   title: DreamEditor
   area: gen-3d
@@ -26867,6 +27054,37 @@ entries:
   source: seed
   arxiv_id: '2301.11445'
   repo: 1zb/3dshape2vecset
+- id: flexicubes-flexible-isosurface-extraction-for-gradient-based-351d96
+  title: 'FlexiCubes: Flexible Isosurface Extraction for Gradient-Based Mesh Optimization'
+  area: gen-3d
+  task: mesh-generation
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2308.05371
+    github: https://github.com/nv-tlabs/FlexiCubes
+    project: https://research.nvidia.com/labs/toronto-ai/flexicubes/
+  authors:
+  - Tianchang Shen
+  - Jacob Munkberg
+  - Jon Hasselgren
+  - Kangxue Yin
+  - Zian Wang
+  - Wenzheng Chen
+  - Zan Gojcic
+  - Sanja Fidler
+  year: 2023
+  tags:
+  - differentiable-rendering
+  - isosurface
+  - mesh
+  - optimization
+  summary: NVIDIA's differentiable isosurface representation designed for gradient-based mesh optimization, producing high-quality meshes with adaptive topology for geometric and visual optimization.
+  summary_ja: 勾配ベースのメッシュ最適化に特化したNVIDIAの微分可能等値面表現。適応的トポロジーを備えた高品質メッシュの抽出・最適化を可能にする。
+  thumbnail: https://opengraph.githubassets.com/1/nv-tlabs/flexicubes
+  date_added: '2026-12-30'
+  source: agent
+  arxiv_id: '2308.05371'
+  repo: nv-tlabs/flexicubes
 - id: functional-diffusion-ce369e
   title: Functional Diffusion
   area: gen-3d
