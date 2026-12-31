@@ -30853,6 +30853,33 @@ entries:
   source: agent
   arxiv_id: '2608.23238'
   repo: zhonghaoyi/mover360
+- id: panova-1-0-a-foundation-model-for-panoramic-image-generation-574427
+  title: 'Panova 1.0: A Foundation Model for Panoramic Image Generation'
+  area: gen-3d
+  task: skybox-panorama
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2612.26631
+    paper: https://arxiv.org/abs/2612.26631
+  authors:
+  - Xinliang Wang
+  - Yifeng Shi
+  - Mingwei Xing
+  - Weiwei Tan
+  - Zhenjia Li
+  - Jinrang Jia
+  year: 2026
+  tags:
+  - 360-image
+  - foundation-model
+  - panorama
+  - skybox
+  summary: A foundation model trained on one million curated equirectangular projection panoramas with ERP-aware post-training for generating high-resolution 360-degree panoramic imagery.
+  summary_ja: 100万枚の正距円筒図法（ERP）パノラマ画像で学習された基礎モデルであり、ERP認識ポストトレーニングにより高解像度な360度パノラマ画像を生成する。
+  thumbnail: https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png
+  date_added: '2026-12-31'
+  source: agent
+  arxiv_id: '2612.26631'
 - id: panoworld-a-generative-spatial-world-model-for-consistent-wh-653067
   title: 'PanoWorld: A Generative Spatial World Model for Consistent Whole-House Panorama Synthesis'
   area: gen-3d
@@ -33560,6 +33587,31 @@ entries:
   source: agent
   arxiv_id: '2310.08529'
   repo: hustvl/gaussiandreamer
+- id: gsgen-text-to-3d-using-gaussian-splatting-aaaeec
+  title: 'GSGEN: Text-to-3D using Gaussian Splatting'
+  area: gen-3d
+  task: text-to-3d
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2309.16585
+    github: https://github.com/gsgen3d/gsgen
+  authors:
+  - Zilong Chen
+  - Feng Wang
+  - Yikai Wang
+  - Huaping Liu
+  year: 2023
+  tags:
+  - gaussian-splatting
+  - score-distillation
+  - text-to-3d
+  summary: GSGEN utilizes 3D Gaussian Splatting with a progressive geometry optimization and appearance refinement strategy to synthesize 3D objects with fine-grained textures and accurate geometry.
+  summary_ja: GSGENは、3D Gaussian Splattingを用いて段階的な形状最適化と外観洗練を行い、緻密なテクスチャと正確な幾何形状を持つ3Dオブジェクトをテキストから生成します。
+  thumbnail: https://opengraph.githubassets.com/1/gsgen3d/gsgen
+  date_added: '2026-12-31'
+  source: agent
+  arxiv_id: '2309.16585'
+  repo: gsgen3d/gsgen
 - id: luciddreamer-interval-score-matching-358c45
   title: LucidDreamer (Interval Score Matching)
   area: gen-3d
@@ -33832,6 +33884,35 @@ entries:
   source: agent
   arxiv_id: '2604.11006'
   repo: yx345kw/emissiongen
+- id: ultratex-unleashing-2k-multi-view-diffusion-for-3d-texturing-7c889f
+  title: 'UltraTex: Unleashing 2K Multi-View Diffusion for 3D Texturing'
+  area: gen-3d
+  task: texture-pbr
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2609.23169
+    github: https://github.com/yiboz2001/UltraTex
+  authors:
+  - Yibo Zhang
+  - Ze Yuan
+  - Nan Cao
+  - Li Zhang
+  - Yan-Pei Cao
+  - Yuan-Chen Guo
+  - Rui Ma
+  year: 2026
+  tags:
+  - 2k
+  - diffusion
+  - pbr
+  - texture
+  summary: UltraTex is a multi-view diffusion framework capable of synthesizing high-frequency 2K UV PBR texture maps for 3D assets from single reference images.
+  summary_ja: UltraTexは、単一のリファレンス画像から3Dアセット向けに高解像度な2K UV PBRテクスチャマップを合成するマルチビューディフュージョンフレームワークです。
+  thumbnail: https://opengraph.githubassets.com/1/yiboz2001/ultratex
+  date_added: '2026-12-31'
+  source: agent
+  arxiv_id: '2609.23169'
+  repo: yiboz2001/ultratex
 - id: videoneumat-06efb2
   title: VideoNeuMat
   area: gen-3d
@@ -35035,6 +35116,34 @@ entries:
   source: agent
   arxiv_id: '2312.13913'
   repo: opentexture/paint3d
+- id: text2tex-text-driven-texture-synthesis-via-diffusion-models-81c68b
+  title: 'Text2Tex: Text-driven Texture Synthesis via Diffusion Models'
+  area: gen-3d
+  task: texture-pbr
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2303.11396
+    github: https://github.com/daveredrum/Text2Tex
+    project: https://daveredrum.github.io/Text2Tex/
+  authors:
+  - Dave Zhenyu Chen
+  - Ruoshi Liu
+  - Yin Sheng
+  - Yufan Zhou
+  - Angela Dai
+  year: 2023
+  tags:
+  - 3d
+  - diffusion
+  - pbr
+  - texture
+  summary: Text2Tex is an ICCV 2023 framework for text-driven 3D texture synthesis that progressively generates high-resolution UV texture maps by combining view-aware inpainting with depth-guided diffusion models.
+  summary_ja: Text2Texは、深度認識ディフュージョンモデルとビュー依存のインペインティングを組み合わせて高解像度UVテクスチャマップを段階的に生成する、テキスト駆動3Dテクスチャ合成フレームワーク（ICCV 2023）です。
+  thumbnail: https://opengraph.githubassets.com/1/daveredrum/text2tex
+  date_added: '2026-12-31'
+  source: agent
+  arxiv_id: '2303.11396'
+  repo: daveredrum/text2tex
 - id: dream-textures-ffce07
   title: Dream Textures
   area: gen-3d
