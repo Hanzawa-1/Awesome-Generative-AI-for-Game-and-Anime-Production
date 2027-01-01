@@ -38494,6 +38494,25 @@ entries:
   source: agent
   arxiv_id: '2412.10316'
   repo: tencentarc/brushedit
+- id: brushedit-51b1ef
+  title: BrushEdit
+  area: image-2d
+  task: image-editing
+  kind: oss
+  links:
+    github: https://github.com/TencentARC/BrushEdit
+  year: 2024
+  tags:
+  - diffusion
+  - image-editing
+  - inpainting
+  - mllm
+  summary: An all-in-one image inpainting and editing framework that integrates multimodal LLMs with dual-branch diffusion inpainting models for automated and interactive editing.
+  summary_ja: マルチモーダルLLMとデュアルブランチの拡散インペインティングモデルを統合し、自動およびインタラクティブな画像編集・補修を実現するオールインワンフレームワーク。
+  thumbnail: https://opengraph.githubassets.com/1/tencentarc/brushedit
+  date_added: '2027-01-01'
+  source: agent
+  repo: tencentarc/brushedit
 - id: brushnet-d9bab7
   title: BrushNet
   area: image-2d
@@ -44464,6 +44483,36 @@ entries:
   source: agent
   arxiv_id: '2405.08748'
   repo: tencent-hunyuan/hunyuandit
+- id: hyper-sd-trajectory-segmented-consistency-model-for-efficien-f7a190
+  title: 'Hyper-SD: Trajectory Segmented Consistency Model for Efficient Image Synthesis'
+  area: image-2d
+  task: text-to-image
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2404.13686
+    hf: https://huggingface.co/ByteDance/Hyper-SD
+    website: https://hyper-sd.github.io/
+  authors:
+  - Yuxi Ren
+  - Xin Xia
+  - Yanzuo Lu
+  - Jiacheng Zhang
+  - Jie Wu
+  - Pan Xie
+  - Xing Wang
+  - Xuefeng Xiao
+  year: 2024
+  tags:
+  - diffusion
+  - distillation
+  - fast-inference
+  - text-to-image
+  summary: Hyper-SD is a diffusion model acceleration framework by ByteDance that uses trajectory-segmented consistency distillation to achieve high-quality text-to-image generation in 1 to 8 steps.
+  summary_ja: Hyper-SDは、軌跡分割一貫性蒸留手法を用いることで、1〜8ステップの極小ステップ数で高品質なテキスト画像生成を実現する拡散モデル高速化フレームワークです。
+  thumbnail: https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ByteDance/Hyper-SD.png
+  date_added: '2027-01-01'
+  source: agent
+  arxiv_id: '2404.13686'
 - id: infinity-scaling-bitwise-autoregressive-modeling-for-high-re-e72c2f
   title: 'Infinity: Scaling Bitwise AutoRegressive Modeling for High-Resolution Image Synthesis'
   area: image-2d

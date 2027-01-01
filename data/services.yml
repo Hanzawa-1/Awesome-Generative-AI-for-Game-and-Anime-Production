@@ -3474,6 +3474,25 @@ entries:
   thumbnail: https://cdn.readme.io/og-image/create?type=docs&title=Generate%20Images%20Using%20Image%20Guidance&projectTitle=Leonardo.Ai&description=This%20feature%20allows%20for%20uploaded%20or%20generated%20Images%20as%20reference%2C%20apply%20ControlNet%20and%20add%20finer%20adjustments%20to%20your%20image%20appearance.&logoUrl=https%3A%2F%2Ffiles.readme.io%2Fee0c3494e112bcdbb489cb500d5a74930b1f6ee7463b75aca1ed72567ffac716-Leonardo_Wordmark_Canvas_White.png&color=%236e60ee&variant=light
   date_added: '2026-10-16'
   source: agent
+- id: scenario-composition-control-b77814
+  title: Scenario Composition Control
+  area: image-2d
+  task: controlnet
+  kind: proprietary
+  links:
+    website: https://www.scenario.com/
+  authors:
+  - Scenario
+  year: 2023
+  tags:
+  - conditioning
+  - controlnet
+  - game-art
+  - workflow
+  summary: Scenario is a game-focused generative AI platform featuring Composition Control, enabling artists to combine custom-trained style models with ControlNet depth, Canny edge, pose, and segmentation guidance.
+  summary_ja: Scenarioは、カスタム学習されたスタイルモデルとControlNetの深度、Cannyエッジ、ポーズ、セグメンテーションガイドを組み合わせられるComposition Control機能を備えたゲーム制作向け生成AIプラットフォームです。
+  date_added: '2027-01-01'
+  source: agent
 - id: adobe-firefly-generative-fill-81cbd2
   title: Adobe Firefly Generative Fill
   area: image-2d
