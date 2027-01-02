@@ -50254,6 +50254,35 @@ entries:
   date_added: '2026-06-13'
   source: agent
   arxiv_id: '2404.02039'
+- id: character-is-destiny-can-role-playing-language-agents-make-p-9f7caa
+  title: 'Character is Destiny: Can Role-Playing Language Agents Make Persona-Driven Decisions?'
+  area: text-design
+  task: npc-dialogue
+  kind: oss
+  links:
+    arxiv: https://arxiv.org/abs/2404.12138
+    paper: https://arxiv.org/pdf/2404.12138
+  authors:
+  - Rui Xu
+  - Xintao Wang
+  - Jiangjie Chen
+  - Siyu Yuan
+  - Xinfeng Yuan
+  - Jiaqing Liang
+  - Zulong Chen
+  - Xiaoqing Dong
+  - Yanghua Xiao
+  year: 2024
+  tags:
+  - llm
+  - npc-dialogue
+  - persona
+  - role-playing
+  summary: Investigates whether role-playing LLM agents can make persona-consistent decisions and generate dynamic, backstory-grounded character dialogue across complex narrative scenarios.
+  summary_ja: Role-Playing LLMエージェントがペルソナに一貫した意思決定を行い、複雑な物語シナリオにおいてバックストーリーに沿った動的なキャラクター対話を生成できるかを検証・評価した研究。
+  date_added: '2027-01-02'
+  source: agent
+  arxiv_id: '2404.12138'
 - id: ditto-self-alignment-for-role-play-9e08af
   title: 'Ditto: Self-Alignment for Role-Play'
   area: text-design
