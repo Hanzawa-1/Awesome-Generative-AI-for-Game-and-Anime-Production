@@ -1,4 +1,22 @@
 entries:
+- id: martllm-mcp-marketplace
+  title: MartLLM
+  area: video
+  task: text-to-video
+  kind: proprietary
+  links:
+    website: https://martllm.com/docs/mcp
+  year: 2026
+  tags:
+  - api
+  - mcp
+  - marketplace
+  - multi-model
+  summary: MartLLM is a hosted marketplace and MCP server that routes text-to-video and other media generation across many third-party models, quoting the maximum cost of a call before running it so a batch is priced ahead of time.
+  summary_ja: MartLLMは、多数のサードパーティ製モデルを横断してテキスト→動画などのメディア生成を行うホスト型マーケットプレイス兼MCPサーバーであり、実行前に呼び出しの最大コストを見積もることでバッチの費用を事前に確定できる。
+  thumbnail: https://martllm.com/og/home.png
+  date_added: '2026-12-25'
+  source: manual
 - id: infinitetalk-196cdb
   title: InfiniteTalk
   area: animation
